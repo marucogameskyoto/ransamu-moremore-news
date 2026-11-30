@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T04:18:47.629667+00:00",
+  "updated_at": "2026-11-30T19:30:04.109606+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -2168,7 +2168,7 @@
           "canonical_url": "https://www.yamato-hd.co.jp/important/info_261125_1.html",
           "official_host": "www.yamato-hd.co.jp",
           "first_seen_at": "2026-11-25T11:29:47.295544+00:00",
-          "last_seen_at": "2026-11-30T04:18:11.398112+00:00"
+          "last_seen_at": "2026-11-30T19:29:22.195206+00:00"
         }
       ],
       "reported_org": "ヤマト運輸株式会社",
@@ -4161,7 +4161,7 @@
           "canonical_url": "https://rizap.co.jp/news/RUDfG2p4",
           "official_host": "rizap.co.jp",
           "first_seen_at": "2026-11-19T15:53:16.058281+00:00",
-          "last_seen_at": "2026-11-30T04:18:11.398112+00:00"
+          "last_seen_at": "2026-11-30T19:29:22.195206+00:00"
         }
       ],
       "reported_org": "RIZAP",
@@ -12729,7 +12729,7 @@
           "canonical_url": "https://www.crypton.co.jp/cfm/news/2026/10/20info",
           "official_host": "www.crypton.co.jp",
           "first_seen_at": "2026-10-20T00:21:52.870Z",
-          "last_seen_at": "2026-11-30T04:18:11.398112+00:00"
+          "last_seen_at": "2026-11-30T19:29:22.195206+00:00"
         }
       ]
     },
@@ -16261,8 +16261,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 4,
     "official_links_found": 853,
-    "official_pages_verified": 13,
-    "new_records": 13,
+    "official_pages_verified": 0,
+    "new_records": 0,
     "warnings": [
       "SmartScope 情報漏洩・不正アクセス一覧: robots.txt disallows this URL",
       "Rocket Boys 情報漏えい事案まとめ: robots.txt disallows this URL",
