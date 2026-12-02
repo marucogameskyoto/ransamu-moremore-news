@@ -7,6 +7,7 @@ on:
   schedule:
     - cron: "17 3,6,9,12,15,23 * * *" # 08:17, 12:17, 15:17, 18:17, 21:17, 00:17 JST
     - cron: "37 3,6,9,12,15,23 * * *" # Retry at :37 JST if the scheduled refresh has not succeeded if needed
+    - cron: "57 3,6,9,12,15,23 * * *" # Final retry at :57 JST when earlier scheduled starts were missed
 
 permissions:
   actions: read
