@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:34:49.039726+00:00",
+  "updated_at": "2026-12-06T03:56:05.836730+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -8,6 +8,265 @@
     "warnings": []
   },
   "incidents": [
+    {
+      "id": "62cfab5f6868e1e9a200",
+      "event_key": null,
+      "event_scope": "",
+      "name": "不正アクセスによる情報漏洩のお詫びとお知らせ｜登記簿図書館",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-05",
+      "posted_at": "2026-12-06T03:56:05.836730+00:00",
+      "status": "official",
+      "source": "不正アクセスによる情報漏洩のお詫びとお知らせ｜登記簿図書館",
+      "issuer": "不正アクセスによる情報漏洩のお詫びとお知らせ｜登記簿図書館",
+      "reported_org": "不正アクセスによる情報漏洩のお詫びとお知らせ｜登記簿図書館",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "不正アクセスによる情報漏洩のお詫びとお知らせ｜登記簿図書館 2026年12月5日（第5版） 不正アクセスによる情報漏洩のお詫びとお知らせ 平素よりJTNマップならびに登記簿図書館をご利用いただき、誠にありがとうございます。※2026年11月30日時点で、漏洩した情報が悪用されるなどの二次被害並びに登記情報の取得履歴等の漏洩は現時点での調査では確認されておりません。",
+      "source_url": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html",
+      "official_host": "xn--lcss68alvlysfomtekv.com",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-06T03:56:05.836730+00:00",
+      "updated_at": "2026-12-06T03:56:05.836730+00:00",
+      "reports": [
+        {
+          "title": "不正アクセスによる情報漏洩のお詫びとお知らせ｜登記簿図書館",
+          "date": "2026-12-05",
+          "source": "不正アクセスによる情報漏洩のお詫びとお知らせ｜登記簿図書館",
+          "issuer": "不正アクセスによる情報漏洩のお詫びとお知らせ｜登記簿図書館",
+          "source_url": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html",
+          "canonical_url": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html",
+          "official_host": "xn--lcss68alvlysfomtekv.com",
+          "first_seen_at": "2026-12-06T03:56:05.836730+00:00",
+          "last_seen_at": "2026-12-06T03:56:05.836730+00:00"
+        }
+      ]
+    },
+    {
+      "id": "24b66d5bf2d8a755bb22",
+      "event_key": null,
+      "event_scope": "",
+      "name": "外部委託先への不正アクセスについて（第2報） | ニュース | 株式会社PHONE APPLI",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-04",
+      "posted_at": "2026-12-06T03:56:05.836730+00:00",
+      "status": "official",
+      "source": "外部委託先への不正アクセスについて（第2報） | ニュース | 株式会社PHONE APPLI",
+      "issuer": "外部委託先への不正アクセスについて（第2報） | ニュース | 株式会社PHONE APPLI",
+      "reported_org": "外部委託先への不正アクセスについて（第2報） | ニュース | 株式会社PHONE APPLI",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "1. 調査結果 初報では、漏えいした恐れがある情報として、KARTEに連携していたデータ全体（約126,600件）をお知らせしていました。その後の調査により、漏えいした情報は、お客様のユーザー識別ID（数字のみ）446件であることが判明しました。",
+      "source_url": "https://phoneappli.net/2026/12/20261204-news.html",
+      "official_host": "phoneappli.net",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-06T03:56:05.836730+00:00",
+      "updated_at": "2026-12-06T03:56:05.836730+00:00",
+      "reports": [
+        {
+          "title": "外部委託先への不正アクセスについて（第2報） | ニュース | 株式会社PHONE APPLI",
+          "date": "2026-12-04",
+          "source": "外部委託先への不正アクセスについて（第2報） | ニュース | 株式会社PHONE APPLI",
+          "issuer": "外部委託先への不正アクセスについて（第2報） | ニュース | 株式会社PHONE APPLI",
+          "source_url": "https://phoneappli.net/2026/12/20261204-news.html",
+          "canonical_url": "https://phoneappli.net/2026/12/20261204-news.html",
+          "official_host": "phoneappli.net",
+          "first_seen_at": "2026-12-06T03:56:05.836730+00:00",
+          "last_seen_at": "2026-12-06T03:56:05.836730+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6b190e3fdcdbe8529a4e",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【１０９シネマズ】12月7日（月）休館に関するお知らせ | 東急レクリエーション",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-04",
+      "posted_at": "2026-12-06T03:56:05.836730+00:00",
+      "status": "official",
+      "source": "【１０９シネマズ】12月7日（月）休館に関するお知らせ | 東急レクリエーション",
+      "issuer": "【１０９シネマズ】12月7日（月）休館に関するお知らせ | 東急レクリエーション",
+      "reported_org": "【１０９シネマズ】12月7日（月）休館に関するお知らせ | 東急レクリエーション",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "公式発表ページで不正アクセスまたは情報漏えいに関する事案を公表。",
+      "source_url": "https://www.tokyu-rec.co.jp/news/6083",
+      "official_host": "www.tokyu-rec.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-06T03:56:05.836730+00:00",
+      "updated_at": "2026-12-06T03:56:05.836730+00:00",
+      "reports": [
+        {
+          "title": "【１０９シネマズ】12月7日（月）休館に関するお知らせ | 東急レクリエーション",
+          "date": "2026-12-04",
+          "source": "【１０９シネマズ】12月7日（月）休館に関するお知らせ | 東急レクリエーション",
+          "issuer": "【１０９シネマズ】12月7日（月）休館に関するお知らせ | 東急レクリエーション",
+          "source_url": "https://www.tokyu-rec.co.jp/news/6083",
+          "canonical_url": "https://www.tokyu-rec.co.jp/news/6083",
+          "official_host": "www.tokyu-rec.co.jp",
+          "first_seen_at": "2026-12-06T03:56:05.836730+00:00",
+          "last_seen_at": "2026-12-06T03:56:05.836730+00:00"
+        }
+      ]
+    },
+    {
+      "id": "127792f190ed33109e54",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社サービス「manaable」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第1報） | manaable",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-02",
+      "posted_at": "2026-12-06T03:56:05.836730+00:00",
+      "status": "official",
+      "source": "当社サービス「manaable」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第1報） | manaable",
+      "issuer": "当社サービス「manaable」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第1報） | manaable",
+      "reported_org": "当社サービス「manaable」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第1報） | manaable",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "3. 漏えいした可能性のある情報 会員・受講者の皆様がご登録されていた項目のうち、以下の情報が漏えいした可能性があります。4. 二次被害について 2026年12月2日時点で、漏えいした可能性のある情報が悪用されるなどの二次被害は確認されておりません。",
+      "source_url": "https://corp.manaable.com/news/2026/news20261202.html",
+      "official_host": "corp.manaable.com",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-06T03:56:05.836730+00:00",
+      "updated_at": "2026-12-06T03:56:05.836730+00:00",
+      "reports": [
+        {
+          "title": "当社サービス「manaable」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第1報） | manaable",
+          "date": "2026-12-02",
+          "source": "当社サービス「manaable」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第1報） | manaable",
+          "issuer": "当社サービス「manaable」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ（第1報） | manaable",
+          "source_url": "https://corp.manaable.com/news/2026/news20261202.html",
+          "canonical_url": "https://corp.manaable.com/news/2026/news20261202.html",
+          "official_host": "corp.manaable.com",
+          "first_seen_at": "2026-12-06T03:56:05.836730+00:00",
+          "last_seen_at": "2026-12-06T03:56:05.836730+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7feb6bdab276b94fc331",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報等の流出のおそれに関するお詫びとサービス一部再開のお知らせ（第二報）",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-02",
+      "posted_at": "2026-12-06T03:56:05.836730+00:00",
+      "status": "official",
+      "source": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報等の流出のおそれに関するお詫びとサービス一部再開のお知らせ（第二報）",
+      "issuer": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報等の流出のおそれに関するお詫びとサービス一部再開のお知らせ（第二報）",
+      "reported_org": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報等の流出のおそれに関するお詫びとサービス一部再開のお知らせ（第二報）",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報等の流出のおそれに関するお詫びとサービス一部再開のお知らせ（第二報） Menu 私たちについて 事業・サービス 会社情報 私たちの想い ニュース JP | EN 採 用 情 報 採 用 情 報 open_in_new お 問 い 合 わ せ お 問 い 合 わ せ arrow_right_alt arrow_right_alt News お知らせ Top chevron_right ニュース chevr。",
+      "source_url": "https://appleworld.co.jp/news/3lykpchjc",
+      "official_host": "appleworld.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-06T03:56:05.836730+00:00",
+      "updated_at": "2026-12-06T03:56:05.836730+00:00",
+      "reports": [
+        {
+          "title": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報等の流出のおそれに関するお詫びとサービス一部再開のお知らせ（第二報）",
+          "date": "2026-12-02",
+          "source": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報等の流出のおそれに関するお詫びとサービス一部再開のお知らせ（第二報）",
+          "issuer": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報等の流出のおそれに関するお詫びとサービス一部再開のお知らせ（第二報）",
+          "source_url": "https://appleworld.co.jp/news/3lykpchjc",
+          "canonical_url": "https://appleworld.co.jp/news/3lykpchjc",
+          "official_host": "appleworld.co.jp",
+          "first_seen_at": "2026-12-06T03:56:05.836730+00:00",
+          "last_seen_at": "2026-12-06T03:56:05.836730+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4075bcf3af1bf4e790fe",
+      "event_key": null,
+      "event_scope": "",
+      "name": "ごうつ防災メールの不正アクセスに伴うご報告について - 江津市ホームページ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-02",
+      "posted_at": "2026-12-06T03:56:05.836730+00:00",
+      "status": "official",
+      "source": "ごうつ防災メールの不正アクセスに伴うご報告について - 江津市ホームページ",
+      "issuer": "ごうつ防災メールの不正アクセスに伴うご報告について - 江津市ホームページ",
+      "reported_org": "ごうつ防災メールの不正アクセスに伴うご報告について - 江津市ホームページ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "メニューを飛ばして本文へ 閲覧補助・検索 メニュー 本文へ Foreign language 文字サイズ・背景色変更 文字サイズ 標準 拡大 背景色変更 白 黒 青 閉じる キーワードでさがす くらし・手続き 子育て・教育 しごと・産業 観光 市政情報 トップページ 組織で探す 総務課 ごうつ防災メールの不正アクセスに伴うご報告について 本文 ごうつ防災メールの不正アクセスに伴うご報告について 印刷用ページを表示する 掲載日：2026年12月2日更新 Tweet ＜外部リンク＞ ごうつ防災メールの不正アクセスに関。",
+      "source_url": "https://www.city.gotsu.lg.jp/soshiki/4/43109.html",
+      "official_host": "www.city.gotsu.lg.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-06T03:56:05.836730+00:00",
+      "updated_at": "2026-12-06T03:56:05.836730+00:00",
+      "reports": [
+        {
+          "title": "ごうつ防災メールの不正アクセスに伴うご報告について - 江津市ホームページ",
+          "date": "2026-12-02",
+          "source": "ごうつ防災メールの不正アクセスに伴うご報告について - 江津市ホームページ",
+          "issuer": "ごうつ防災メールの不正アクセスに伴うご報告について - 江津市ホームページ",
+          "source_url": "https://www.city.gotsu.lg.jp/soshiki/4/43109.html",
+          "canonical_url": "https://www.city.gotsu.lg.jp/soshiki/4/43109.html",
+          "official_host": "www.city.gotsu.lg.jp",
+          "first_seen_at": "2026-12-06T03:56:05.836730+00:00",
+          "last_seen_at": "2026-12-06T03:56:05.836730+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2bd8ae3ff63ccd4a7ca8",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報流出のおそれに関するお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-11-13",
+      "posted_at": "2026-12-06T03:56:05.836730+00:00",
+      "status": "official",
+      "source": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報流出のおそれに関するお詫びとお知らせ",
+      "issuer": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報流出のおそれに関するお詫びとお知らせ",
+      "reported_org": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報流出のおそれに関するお詫びとお知らせ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報流出のおそれに関するお詫びとお知らせ Menu 私たちについて 事業・サービス 会社情報 私たちの想い ニュース JP | EN 採 用 情 報 採 用 情 報 open_in_new お 問 い 合 わ せ お 問 い 合 わ せ arrow_right_alt arrow_right_alt News お知らせ Top chevron_right ニュース chevron_right 当社が運営する。",
+      "source_url": "https://appleworld.co.jp/news/cp6xtywu279",
+      "official_host": "appleworld.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-06T03:56:05.836730+00:00",
+      "updated_at": "2026-12-06T03:56:05.836730+00:00",
+      "reports": [
+        {
+          "title": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報流出のおそれに関するお詫びとお知らせ",
+          "date": "2026-11-13",
+          "source": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報流出のおそれに関するお詫びとお知らせ",
+          "issuer": "当社が運営する旅行会社様向け予約手配システム「Rikisha Easy REZ!」への不正アクセスによる個人情報流出のおそれに関するお詫びとお知らせ",
+          "source_url": "https://appleworld.co.jp/news/cp6xtywu279",
+          "canonical_url": "https://appleworld.co.jp/news/cp6xtywu279",
+          "official_host": "appleworld.co.jp",
+          "first_seen_at": "2026-12-06T03:56:05.836730+00:00",
+          "last_seen_at": "2026-12-06T03:56:05.836730+00:00"
+        }
+      ]
+    },
     {
       "id": "1b074526297b3af8cfaf",
       "event_key": null,
@@ -2945,7 +3204,7 @@
           "canonical_url": "https://rizap.co.jp/news/xl0aX7ba",
           "official_host": "rizap.co.jp",
           "first_seen_at": "2026-12-01T11:55:32.827400+00:00",
-          "last_seen_at": "2026-12-05T15:34:09.605390+00:00"
+          "last_seen_at": "2026-12-06T03:55:29.516567+00:00"
         }
       ],
       "reported_org": "RIZAP",
@@ -5123,7 +5382,7 @@
           "canonical_url": "https://www.yamato-hd.co.jp/important/info_261125_1.html",
           "official_host": "www.yamato-hd.co.jp",
           "first_seen_at": "2026-11-25T11:29:47.295544+00:00",
-          "last_seen_at": "2026-12-05T15:34:09.605390+00:00"
+          "last_seen_at": "2026-12-06T03:55:29.516567+00:00"
         }
       ],
       "reported_org": "ヤマト運輸株式会社",
@@ -7116,7 +7375,7 @@
           "canonical_url": "https://rizap.co.jp/news/RUDfG2p4",
           "official_host": "rizap.co.jp",
           "first_seen_at": "2026-11-19T15:53:16.058281+00:00",
-          "last_seen_at": "2026-12-05T15:34:09.605390+00:00"
+          "last_seen_at": "2026-12-06T03:55:29.516567+00:00"
         }
       ],
       "reported_org": "RIZAP",
@@ -19215,12 +19474,14 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 4,
-    "official_links_found": 1002,
-    "official_pages_verified": 1,
-    "new_records": 0,
+    "official_links_found": 1031,
+    "official_pages_verified": 7,
+    "new_records": 7,
     "warnings": [
       "SmartScope 情報漏洩・不正アクセス一覧: robots.txt disallows this URL",
       "Rocket Boys 情報漏えい事案まとめ: robots.txt disallows this URL",
+      "gifu-kango.or.jp: UnicodeEncodeError: 'ascii' codec can't encode characters in position 35-43: ordinal not in range(128)",
+      "www.city.aizuwakamatsu.lg.jp: ValueError: URL is not a public HTTPS page on the expected host",
       "ScanNetSecurity（発見用）: robots.txt disallows this URL"
     ]
   }
