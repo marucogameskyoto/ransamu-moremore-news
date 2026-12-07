@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T19:12:06.423364+00:00",
+  "updated_at": "2026-12-07T20:09:05.070383+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -3463,7 +3463,7 @@
           "canonical_url": "https://rizap.co.jp/news/xl0aX7ba",
           "official_host": "rizap.co.jp",
           "first_seen_at": "2026-12-01T11:55:32.827400+00:00",
-          "last_seen_at": "2026-12-07T19:11:20.504503+00:00"
+          "last_seen_at": "2026-12-07T20:08:27.232852+00:00"
         }
       ],
       "reported_org": "RIZAP",
@@ -5641,7 +5641,7 @@
           "canonical_url": "https://www.yamato-hd.co.jp/important/info_261125_1.html",
           "official_host": "www.yamato-hd.co.jp",
           "first_seen_at": "2026-11-25T11:29:47.295544+00:00",
-          "last_seen_at": "2026-12-07T19:11:20.504503+00:00"
+          "last_seen_at": "2026-12-07T20:08:27.232852+00:00"
         }
       ],
       "reported_org": "ヤマト運輸株式会社",
@@ -7634,7 +7634,7 @@
           "canonical_url": "https://rizap.co.jp/news/RUDfG2p4",
           "official_host": "rizap.co.jp",
           "first_seen_at": "2026-11-19T15:53:16.058281+00:00",
-          "last_seen_at": "2026-12-07T19:11:20.504503+00:00"
+          "last_seen_at": "2026-12-07T20:08:27.232852+00:00"
         }
       ],
       "reported_org": "RIZAP",
