@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:37:30.505731+00:00",
+  "updated_at": "2026-12-07T04:15:35.044886+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -8,6 +8,265 @@
     "warnings": []
   },
   "incidents": [
+    {
+      "id": "0854dd7f21a870589551",
+      "event_key": null,
+      "event_scope": "",
+      "name": "運動公園及び法典公園（グラスポ）の指定管理者の構成企業による情報漏えいについて",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "日付不明",
+      "posted_at": "2026-12-07T04:15:35.044886+00:00",
+      "status": "official",
+      "source": "運動公園及び法典公園（グラスポ）の指定管理者の構成企業による情報漏えいについて",
+      "issuer": "運動公園及び法典公園（グラスポ）の指定管理者の構成企業による情報漏えいについて",
+      "reported_org": "運動公園及び法典公園（グラスポ）の指定管理者の構成企業による情報漏えいについて",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 16,
+      "detail": "運動公園及び法典公園（グラスポ）の指定管理者の構成企業による情報漏えいについて｜船橋市公式ホームページ 文字・色 音声読み上げ 文字サイズ 拡大 標準 配色 白黒 通常 よみがな つける はずす Language English 中文 한국어 Español Tiếng Việt नेपाली Filipino 検索 検索 メニューを開く 暮らし・手続き 子ども・教育 健康・福祉・ 衛生 生涯学習・文化・ スポーツ まちづくり・ 環境保全 産業・ 事業者向け 市政・市の紹介 現在の場所 : トップ > 生涯学習・。",
+      "source_url": "https://www.city.funabashi.lg.jp/gakushu/006/p152649.html",
+      "official_host": "www.city.funabashi.lg.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-07T04:15:35.044886+00:00",
+      "updated_at": "2026-12-07T04:15:35.044886+00:00",
+      "reports": [
+        {
+          "title": "運動公園及び法典公園（グラスポ）の指定管理者の構成企業による情報漏えいについて",
+          "date": "日付不明",
+          "source": "運動公園及び法典公園（グラスポ）の指定管理者の構成企業による情報漏えいについて",
+          "issuer": "運動公園及び法典公園（グラスポ）の指定管理者の構成企業による情報漏えいについて",
+          "source_url": "https://www.city.funabashi.lg.jp/gakushu/006/p152649.html",
+          "canonical_url": "https://www.city.funabashi.lg.jp/gakushu/006/p152649.html",
+          "official_host": "www.city.funabashi.lg.jp",
+          "first_seen_at": "2026-12-07T04:15:35.044886+00:00",
+          "last_seen_at": "2026-12-07T04:15:35.044886+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ed34bc51222579acc162",
+      "event_key": null,
+      "event_scope": "",
+      "name": "お知らせ - JTA-membership",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-05",
+      "posted_at": "2026-12-07T04:15:35.044886+00:00",
+      "status": "official",
+      "source": "お知らせ - JTA-membership",
+      "issuer": "お知らせ - JTA-membership",
+      "reported_org": "お知らせ - JTA-membership",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "同月2日、当該外部ベンダから、登録されている個人情報の一部が第三者に閲覧された可能性が高い旨の連絡を受け、同日中に、不正操作の対象となった機能の停止を行い、現在は情報漏えいが発生しない状態となっております。] 3 ご登録者の皆様へのお願い 現時点において、漏えいした情報が第三者によって不正に利用された事実（二次被害）は確認されておりません。",
+      "source_url": "https://jta-membership.jp/news/51",
+      "official_host": "jta-membership.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-07T04:15:35.044886+00:00",
+      "updated_at": "2026-12-07T04:15:35.044886+00:00",
+      "reports": [
+        {
+          "title": "お知らせ - JTA-membership",
+          "date": "2026-12-05",
+          "source": "お知らせ - JTA-membership",
+          "issuer": "お知らせ - JTA-membership",
+          "source_url": "https://jta-membership.jp/news/51",
+          "canonical_url": "https://jta-membership.jp/news/51",
+          "official_host": "jta-membership.jp",
+          "first_seen_at": "2026-12-07T04:15:35.044886+00:00",
+          "last_seen_at": "2026-12-07T04:15:35.044886+00:00"
+        }
+      ]
+    },
+    {
+      "id": "63dd8031ae43a67c01b3",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-04",
+      "posted_at": "2026-12-07T04:15:35.044886+00:00",
+      "status": "official",
+      "source": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+      "issuer": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+      "reported_org": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤 プラットフォーム 検知 アイデンティティの可視化とインテリジェンス SaaSディスカバリー AIエージェント検知 新規 ネイティブアプリ連携 AI連携ビルダー ガバナンス アイデンティティガバナンス アクセスのライフサイクル自動化 アクセスレビュー アクセス申請と承認管理 モニタリング アイデンティティ脅威検出＆対応 アクセス漏洩監視 新規 未管理IDの可視化 セキュリティ アイデンティティセキュリティ態勢管理 ステ。",
+      "source_url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+      "official_host": "www.josys.com",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-07T04:15:35.044886+00:00",
+      "updated_at": "2026-12-07T04:15:35.044886+00:00",
+      "reports": [
+        {
+          "title": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+          "date": "2026-12-04",
+          "source": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+          "issuer": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+          "source_url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+          "canonical_url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+          "official_host": "www.josys.com",
+          "first_seen_at": "2026-12-07T04:15:35.044886+00:00",
+          "last_seen_at": "2026-12-07T04:15:35.044886+00:00"
+        }
+      ]
+    },
+    {
+      "id": "780b15f8dc5167467562",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【重要】システムメンテナンスのお知らせ | ジョーシス - アイデンティティセキュリティ基盤",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-04",
+      "posted_at": "2026-12-07T04:15:35.044886+00:00",
+      "status": "official",
+      "source": "【重要】システムメンテナンスのお知らせ | ジョーシス - アイデンティティセキュリティ基盤",
+      "issuer": "【重要】システムメンテナンスのお知らせ | ジョーシス - アイデンティティセキュリティ基盤",
+      "reported_org": "【重要】システムメンテナンスのお知らせ | ジョーシス - アイデンティティセキュリティ基盤",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "エンドポイントガバナンス 新規 SaaSの可視化 シャドーITの発見と統制 自律型アクセスポリシーガバナンス 新規 業務効率化 アプリ棚卸しの自動化 アクセスリクエストと承認の管理 組織全体のIDの検知、リスク軽減 安全なオフボーディング 特権アクセスの保護 漏洩・不正アクセスから守る 認証情報の漏洩監視 新規 組織全体のIDの検知、リスク軽減 特権アクセスの保護 データをバックアップする PC・サーバー・M365 / GWS のバックアップ 新規 アクセスを統制する 自律型アクセスポリシーガバナンス 新規 アク。",
+      "source_url": "https://www.josys.com/jp/news/notice-system-maintenance-20261205",
+      "official_host": "www.josys.com",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-07T04:15:35.044886+00:00",
+      "updated_at": "2026-12-07T04:15:35.044886+00:00",
+      "reports": [
+        {
+          "title": "【重要】システムメンテナンスのお知らせ | ジョーシス - アイデンティティセキュリティ基盤",
+          "date": "2026-12-04",
+          "source": "【重要】システムメンテナンスのお知らせ | ジョーシス - アイデンティティセキュリティ基盤",
+          "issuer": "【重要】システムメンテナンスのお知らせ | ジョーシス - アイデンティティセキュリティ基盤",
+          "source_url": "https://www.josys.com/jp/news/notice-system-maintenance-20261205",
+          "canonical_url": "https://www.josys.com/jp/news/notice-system-maintenance-20261205",
+          "official_host": "www.josys.com",
+          "first_seen_at": "2026-12-07T04:15:35.044886+00:00",
+          "last_seen_at": "2026-12-07T04:15:35.044886+00:00"
+        }
+      ]
+    },
+    {
+      "id": "23c872dc694c36aab34b",
+      "event_key": null,
+      "event_scope": "",
+      "name": "津市産業・スポーツセンターにおける個人情報の漏えいについて｜津市公式ウェブサイト－Official Website of Tsu City",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-03",
+      "posted_at": "2026-12-07T04:15:35.044886+00:00",
+      "status": "official",
+      "source": "津市産業・スポーツセンターにおける個人情報の漏えいについて｜津市公式ウェブサイト－Official Website of Tsu City",
+      "issuer": "津市産業・スポーツセンターにおける個人情報の漏えいについて｜津市公式ウェブサイト－Official Website of Tsu City",
+      "reported_org": "津市産業・スポーツセンターにおける個人情報の漏えいについて｜津市公式ウェブサイト－Official Website of Tsu City",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 4,
+      "detail": "津市産業・スポーツセンターにおける個人情報の漏えいについて ページ番号1014361 更新日 2026年12月3日 印刷 大きな文字で印刷 1 経緯 津市産業・スポーツセンターについては、共同企業体である津市スポーツ・メッセネットワークが指定管理者として管理しており、当該指定管理者の構成企業である美津濃株式会社及びミズノスポーツサービス株式会社が運営するスポーツ施設において、令和8年11月25日、両社が利用している施設運営管理システムに対し不正アクセスがあり、栃木県内及び静岡県内の2施設において利用者の個人情報の。",
+      "source_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004402/1004450/1014361.html",
+      "official_host": "www.info.city.tsu.mie.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-07T04:15:35.044886+00:00",
+      "updated_at": "2026-12-07T04:15:35.044886+00:00",
+      "reports": [
+        {
+          "title": "津市産業・スポーツセンターにおける個人情報の漏えいについて｜津市公式ウェブサイト－Official Website of Tsu City",
+          "date": "2026-12-03",
+          "source": "津市産業・スポーツセンターにおける個人情報の漏えいについて｜津市公式ウェブサイト－Official Website of Tsu City",
+          "issuer": "津市産業・スポーツセンターにおける個人情報の漏えいについて｜津市公式ウェブサイト－Official Website of Tsu City",
+          "source_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004402/1004450/1014361.html",
+          "canonical_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004402/1004450/1014361.html",
+          "official_host": "www.info.city.tsu.mie.jp",
+          "first_seen_at": "2026-12-07T04:15:35.044886+00:00",
+          "last_seen_at": "2026-12-07T04:15:35.044886+00:00"
+        }
+      ]
+    },
+    {
+      "id": "08351f0a649830210e79",
+      "event_key": null,
+      "event_scope": "",
+      "name": "山口県立下関武道館における個人情報の漏えいについて - 山口県ホームページ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-02",
+      "posted_at": "2026-12-07T04:15:35.044886+00:00",
+      "status": "official",
+      "source": "山口県立下関武道館における個人情報の漏えいについて - 山口県ホームページ",
+      "issuer": "山口県立下関武道館における個人情報の漏えいについて - 山口県ホームページ",
+      "reported_org": "山口県立下関武道館における個人情報の漏えいについて - 山口県ホームページ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 18,
+      "detail": "1 対象件数及び漏えい情報 ・対象件数 18件 ・漏えいした可能性のある情報 氏名、生年月日、住所、電話番号、メールアドレス、保護者氏名、学校名、施設利用履歴、料金・契約に関する情報 ※クレジットカード番号、セキュリティコード等の決済情報は当該システムでは保有しておらず、漏えいの対象には含まれていません。2 その他 ミズノにおいて、原因の調査、再発防止策を講じるとともに、情報漏えいした可能性のある対象者に対し個別連絡を実施。",
+      "source_url": "https://www.pref.yamaguchi.lg.jp/press/372293.html",
+      "official_host": "www.pref.yamaguchi.lg.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-07T04:15:35.044886+00:00",
+      "updated_at": "2026-12-07T04:15:35.044886+00:00",
+      "reports": [
+        {
+          "title": "山口県立下関武道館における個人情報の漏えいについて - 山口県ホームページ",
+          "date": "2026-12-02",
+          "source": "山口県立下関武道館における個人情報の漏えいについて - 山口県ホームページ",
+          "issuer": "山口県立下関武道館における個人情報の漏えいについて - 山口県ホームページ",
+          "source_url": "https://www.pref.yamaguchi.lg.jp/press/372293.html",
+          "canonical_url": "https://www.pref.yamaguchi.lg.jp/press/372293.html",
+          "official_host": "www.pref.yamaguchi.lg.jp",
+          "first_seen_at": "2026-12-07T04:15:35.044886+00:00",
+          "last_seen_at": "2026-12-07T04:15:35.044886+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d17ce2b32a5e259ccd2a",
+      "event_key": null,
+      "event_scope": "",
+      "name": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ（第二報）｜ミズノ株式会社",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-11-27",
+      "posted_at": "2026-12-07T04:15:35.044886+00:00",
+      "status": "official",
+      "source": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ（第二報）｜ミズノ株式会社",
+      "issuer": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ（第二報）｜ミズノ株式会社",
+      "reported_org": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ（第二報）｜ミズノ株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ（第二報）｜ミズノ株式会社 メインコンテンツに移動 Global Navigation Corp JP × 企業情報 企業情報 経営方針 トップメッセージ 役員一覧 活動拠点 直営店 指定管理施設 ミズノスポートロジーギャラリー 契約選手情報 ブランドストーリー 歴史 サステナビリティ サステナビリティ マネジメントメッセージ サステナビリティマネジメント Environment People Sports & Society 。",
+      "source_url": "https://corp.mizuno.com/jp/news/20261202",
+      "official_host": "corp.mizuno.com",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-07T04:15:35.044886+00:00",
+      "updated_at": "2026-12-07T04:15:35.044886+00:00",
+      "reports": [
+        {
+          "title": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ（第二報）｜ミズノ株式会社",
+          "date": "2026-11-27",
+          "source": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ（第二報）｜ミズノ株式会社",
+          "issuer": "「BIZ MANAGER」への不正アクセスによる個人情報漏えいに関するおわびとお知らせ（第二報）｜ミズノ株式会社",
+          "source_url": "https://corp.mizuno.com/jp/news/20261202",
+          "canonical_url": "https://corp.mizuno.com/jp/news/20261202",
+          "official_host": "corp.mizuno.com",
+          "first_seen_at": "2026-12-07T04:15:35.044886+00:00",
+          "last_seen_at": "2026-12-07T04:15:35.044886+00:00"
+        }
+      ]
+    },
     {
       "id": "62cfab5f6868e1e9a200",
       "event_key": null,
@@ -3204,7 +3463,7 @@
           "canonical_url": "https://rizap.co.jp/news/xl0aX7ba",
           "official_host": "rizap.co.jp",
           "first_seen_at": "2026-12-01T11:55:32.827400+00:00",
-          "last_seen_at": "2026-12-06T15:36:51.592083+00:00"
+          "last_seen_at": "2026-12-07T04:14:51.588137+00:00"
         }
       ],
       "reported_org": "RIZAP",
@@ -5382,7 +5641,7 @@
           "canonical_url": "https://www.yamato-hd.co.jp/important/info_261125_1.html",
           "official_host": "www.yamato-hd.co.jp",
           "first_seen_at": "2026-11-25T11:29:47.295544+00:00",
-          "last_seen_at": "2026-12-06T15:36:51.592083+00:00"
+          "last_seen_at": "2026-12-07T04:14:51.588137+00:00"
         }
       ],
       "reported_org": "ヤマト運輸株式会社",
@@ -7375,7 +7634,7 @@
           "canonical_url": "https://rizap.co.jp/news/RUDfG2p4",
           "official_host": "rizap.co.jp",
           "first_seen_at": "2026-11-19T15:53:16.058281+00:00",
-          "last_seen_at": "2026-12-06T15:36:51.592083+00:00"
+          "last_seen_at": "2026-12-07T04:14:51.588137+00:00"
         }
       ],
       "reported_org": "RIZAP",
@@ -19474,14 +19733,13 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 4,
-    "official_links_found": 1031,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_links_found": 1040,
+    "official_pages_verified": 7,
+    "new_records": 7,
     "warnings": [
       "SmartScope 情報漏洩・不正アクセス一覧: robots.txt disallows this URL",
       "Rocket Boys 情報漏えい事案まとめ: robots.txt disallows this URL",
       "gifu-kango.or.jp: UnicodeEncodeError: 'ascii' codec can't encode characters in position 35-43: ordinal not in range(128)",
-      "www.city.aizuwakamatsu.lg.jp: ValueError: URL is not a public HTTPS page on the expected host",
       "ScanNetSecurity（発見用）: robots.txt disallows this URL"
     ]
   }
