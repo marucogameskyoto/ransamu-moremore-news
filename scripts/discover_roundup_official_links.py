@@ -171,7 +171,7 @@ def get_robots(host):
     return ROBOTS[host]
 
 
-def fetch(url, host, max_bytes=2_000_000):
+def fetch(url, host, max_bytes=8_000_000):
     parsed = urlparse(url)
     if parsed.scheme != "https" or parsed.hostname != host or not public_hostname(host):
         raise ValueError("URL is not a public HTTPS page on the expected host")
