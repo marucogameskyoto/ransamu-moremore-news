@@ -149,7 +149,7 @@ def fetch(url, host, robots=None, max_bytes=2_000_000):
     if robots and not robots.can_fetch(USER_AGENT, url):
         return None, None, "robots.txt disallows this URL"
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html,application/xhtml+xml"})
-    with urllib.request.urlopen(req, timeout=20) as response:
+    with urllib.request.urlopen(req, timeout=10) as response:
         final_url = response.geturl()
         if urlparse(final_url).hostname != host:
             raise ValueError("Redirect left the official host allowlist")
@@ -169,7 +169,9 @@ def load_robots(host):
     robots = urllib.robotparser.RobotFileParser()
     robots.set_url("https://" + host + "/robots.txt")
     try:
-        robots.read()
+        req = urllib.request.Request(robots.url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=10) as response:
+            robots.parse(response.read(256_000).decode("utf-8", errors="replace").splitlines())
         return robots
     except Exception:
         # If robots.txt cannot be checked, skip this host rather than crawl blindly.
@@ -184,7 +186,7 @@ def within_prefix(url, prefixes):
     return any(path.startswith(prefix) for prefix in prefixes)
 
 
-def discover(source):
+def discover(source, known_urls=None):
     host = source["allowed_host"]
     start = source["start_url"]
     if urlparse(start).hostname != host:
@@ -217,7 +219,14 @@ def discover(source):
         candidates.append((target, label))
     results = []
     age_days = CONFIG.get("max_age_days", 30)
-    for target, label in candidates[:source.get("max_candidates", 30)]:
+    processed = 0
+    for target, label in candidates:
+        key = canonical_url(target)
+        if known_urls and key in known_urls:
+            continue
+        if processed >= source.get("max_candidates", 30):
+            break
+        processed += 1
         time.sleep(source.get("delay_seconds", 1))
         page, final_target, skipped = fetch(target, host, robots)
         if skipped or not page:
@@ -296,7 +305,7 @@ successful_sources = 0
 new_records = 0
 for source in CONFIG.get("crawl_sources", []):
     try:
-        found, warning = discover(source)
+        found, warning = discover(source, by_url)
         if warning:
             errors.append(source["name"] + ": " + warning)
             continue

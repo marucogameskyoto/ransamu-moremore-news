@@ -160,7 +160,7 @@
       "url": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
       "region": "日本",
       "max_age_days": 3650,
-      "max_candidates": 500,
+      "max_candidates": 15,
       "delay_seconds_per_host": 1
     },
     {
@@ -168,7 +168,7 @@
       "url": "https://rocket-boys.co.jp/security-measures-lab/2026-09-data-breach-cases-summary/",
       "region": "日本",
       "max_age_days": 3650,
-      "max_candidates": 300,
+      "max_candidates": 15,
       "delay_seconds_per_host": 1
     },
     {
@@ -176,7 +176,7 @@
       "url": "https://unitis.jp/articles/24616/",
       "region": "日本",
       "max_age_days": 3650,
-      "max_candidates": 200,
+      "max_candidates": 15,
       "delay_seconds_per_host": 1
     },
     {
@@ -184,7 +184,7 @@
       "url": "https://legalagent.co.jp/legal-lab/security-incidents/",
       "region": "日本",
       "max_age_days": 3650,
-      "max_candidates": 160,
+      "max_candidates": 20,
       "delay_seconds_per_host": 1
     },
     {
@@ -192,7 +192,7 @@
       "url": "https://www.gate02.ne.jp/lab/incident-news/",
       "region": "日本",
       "max_age_days": 3650,
-      "max_candidates": 120,
+      "max_candidates": 20,
       "delay_seconds_per_host": 1
     },
     {
@@ -205,7 +205,7 @@
       ],
       "region": "日本",
       "max_age_days": 45,
-      "max_candidates": 40,
+      "max_candidates": 10,
       "delay_seconds_per_host": 1
     },
     {
@@ -218,7 +218,7 @@
       ],
       "region": "日本",
       "max_age_days": 60,
-      "max_candidates": 40,
+      "max_candidates": 10,
       "delay_seconds_per_host": 1
     }
   ],
@@ -238,5 +238,7 @@
     "不正ログイン",
     "unauthorized access",
     "unauthorised access"
-  ]
+  ],
+  "max_official_verifications_per_run": 80,
+  "max_backfill_pages_per_run": 20
 }

@@ -162,7 +162,9 @@ def get_robots(host):
         parser = urllib.robotparser.RobotFileParser()
         parser.set_url("https://" + host + "/robots.txt")
         try:
-            parser.read()
+            request = urllib.request.Request(parser.url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(request, timeout=10) as response:
+                parser.parse(response.read(256_000).decode("utf-8", errors="replace").splitlines())
         except Exception:
             parser.disallow_all = True
         ROBOTS[host] = parser
@@ -180,7 +182,7 @@ def fetch(url, host, max_bytes=2_000_000):
         "User-Agent": USER_AGENT,
         "Accept": "text/html,application/xhtml+xml",
     })
-    with urllib.request.urlopen(request, timeout=20) as response:
+    with urllib.request.urlopen(request, timeout=10) as response:
         final_url = response.geturl()
         if urlparse(final_url).hostname != host:
             raise ValueError("Redirect left the source host")
@@ -378,6 +380,8 @@ for event in events:
 errors = []
 roundups_succeeded = 0
 verified_pages = 0
+verification_attempts = 0
+max_verifications = int(CONFIG.get("max_official_verifications_per_run", 80))
 new_records = 0
 candidate_count = 0
 for source in CONFIG.get("roundup_sources", []):
@@ -394,6 +398,8 @@ for source in CONFIG.get("roundup_sources", []):
         candidate_count += len(candidates)
         host_delay = {}
         for candidate in candidates[:source.get("max_candidates", 500)]:
+            if verification_attempts >= max_verifications:
+                break
             official_url = candidate["url"]
             canonical = canonical_url(official_url)
             existing = by_url.get(canonical)
@@ -409,6 +415,7 @@ for source in CONFIG.get("roundup_sources", []):
                 if wait > 0:
                     time.sleep(wait)
             host_delay[host] = time.monotonic()
+            verification_attempts += 1
             try:
                 detail_page, official_url, skipped = fetch(official_url, host)
                 if skipped or not detail_page:
@@ -502,10 +509,16 @@ for source in CONFIG.get("roundup_sources", []):
                 errors.append(host + ": " + type(exc).__name__ + ": " + str(exc))
     except Exception as exc:
         errors.append(source.get("name", "roundup") + ": " + type(exc).__name__ + ": " + str(exc))
+    if verification_attempts >= max_verifications:
+        break
 
 # Revisit already-listed official links whose factual overview is still missing.
 backfill_host_delay = {}
+backfill_pages = 0
+max_backfill_pages = int(CONFIG.get("max_backfill_pages_per_run", 20))
 for event in events:
+    if backfill_pages >= max_backfill_pages:
+        break
     if event.get("detail") or not event.get("discovered_from") or not event.get("source_url"):
         continue
     official_url = event["source_url"]
@@ -521,6 +534,7 @@ for event in events:
         if wait > 0:
             time.sleep(wait)
     backfill_host_delay[host] = time.monotonic()
+    backfill_pages += 1
     try:
         page, final_url, skipped = fetch(official_url, host)
         if skipped or not page:

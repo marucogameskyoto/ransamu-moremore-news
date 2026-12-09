@@ -17,11 +17,12 @@ permissions:
 
 concurrency:
   group: pages-${{ github.repository }}
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'push' && github.actor != 'github-actions[bot]' }}
 
 jobs:
   schedule-guard:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     outputs:
       should_run: ${{ steps.check.outputs.should_run }}
     steps:
@@ -71,6 +72,7 @@ jobs:
           PY
 
   update-and-publish:
+    timeout-minutes: 60
     needs: schedule-guard
     if: ${{ needs.schedule-guard.outputs.should_run == 'true' }}
     runs-on: ubuntu-latest
