@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:51:09.429976+00:00",
+  "updated_at": "2026-12-12T06:07:01.975717+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -21220,8 +21220,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2316,
-    "official_pages_verified": 5,
-    "new_records": 5,
+    "official_pages_verified": 0,
+    "new_records": 0,
     "warnings": [
       "gifu-kango.or.jp: UnicodeEncodeError: 'ascii' codec can't encode characters in position 35-43: ordinal not in range(128)"
     ]
