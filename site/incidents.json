@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:00:55.642708+00:00",
+  "updated_at": "2026-12-12T05:51:09.429976+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,191 @@
     ]
   },
   "incidents": [
+    {
+      "id": "28bed2126f7b54fe0eaf",
+      "event_key": null,
+      "event_scope": "",
+      "name": "看護職員向け研修管理システムに係る個人情報漏えいの可能性について / 奈良県",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-11",
+      "posted_at": "2026-12-12T05:51:09.429976+00:00",
+      "status": "official",
+      "source": "看護職員向け研修管理システムに係る個人情報漏えいの可能性について / 奈良県",
+      "issuer": "看護職員向け研修管理システムに係る個人情報漏えいの可能性について / 奈良県",
+      "reported_org": "看護職員向け研修管理システムに係る個人情報漏えいの可能性について / 奈良県",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "各報道機関支局長 様 発表日：2026年12月11日 奈良県知事 看護職員向け研修管理システムに係る個人情報漏えいの可能性について 発表日 2026年12月11日（金曜日） ポイント 県が実施する研修の委託先が使用している研修管理システムに不正アクセスがあり、研修受講者の個人情報が漏えいした可能性があるもの。令和8年12月4日（金曜日）、協会から「manaableにおいて第三者による不正アクセスがあり、受講者の情報の一部が漏えいした可能性がある」との報告がありました。",
+      "source_url": "https://www.pref.nara.lg.jp/n082/press/p006026.html",
+      "official_host": "www.pref.nara.lg.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-12T05:51:09.429976+00:00",
+      "updated_at": "2026-12-12T05:51:09.429976+00:00",
+      "reports": [
+        {
+          "title": "看護職員向け研修管理システムに係る個人情報漏えいの可能性について / 奈良県",
+          "date": "2026-12-11",
+          "source": "看護職員向け研修管理システムに係る個人情報漏えいの可能性について / 奈良県",
+          "issuer": "看護職員向け研修管理システムに係る個人情報漏えいの可能性について / 奈良県",
+          "source_url": "https://www.pref.nara.lg.jp/n082/press/p006026.html",
+          "canonical_url": "https://www.pref.nara.lg.jp/n082/press/p006026.html",
+          "official_host": "www.pref.nara.lg.jp",
+          "first_seen_at": "2026-12-12T05:51:09.429976+00:00",
+          "last_seen_at": "2026-12-12T05:51:09.429976+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7255959c066109ac5f8a",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） | イベ博 | eventos",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-11",
+      "posted_at": "2026-12-12T05:51:09.429976+00:00",
+      "status": "official",
+      "source": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） | イベ博 | eventos",
+      "issuer": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） | イベ博 | eventos",
+      "reported_org": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） | イベ博 | eventos",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） | イベ博 | eventos 本文へスキップ ホーム お知らせ イベント お役立ち情報 導入事例 現地レポート 動画 ログイン （新しいタブで開きます） ホーム お知らせ イベント お役立ち情報 導入事例 現地レポート 動画 ログイン （新しいタブで開きます） 当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） eventosの管理画面への不正ログインにより、ご利用企業のご担当者さまと会員。",
+      "source_url": "https://eventos.tokyo/ibehaku/news/20261211-incident",
+      "official_host": "eventos.tokyo",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-12T05:51:09.429976+00:00",
+      "updated_at": "2026-12-12T05:51:09.429976+00:00",
+      "reports": [
+        {
+          "title": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） | イベ博 | eventos",
+          "date": "2026-12-11",
+          "source": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） | イベ博 | eventos",
+          "issuer": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） | イベ博 | eventos",
+          "source_url": "https://eventos.tokyo/ibehaku/news/20261211-incident",
+          "canonical_url": "https://eventos.tokyo/ibehaku/news/20261211-incident",
+          "official_host": "eventos.tokyo",
+          "first_seen_at": "2026-12-12T05:51:09.429976+00:00",
+          "last_seen_at": "2026-12-12T05:51:09.429976+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3af551c89c8c492b8e07",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） - bravesoft",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-11",
+      "posted_at": "2026-12-12T05:51:09.429976+00:00",
+      "status": "official",
+      "source": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） - bravesoft",
+      "issuer": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） - bravesoft",
+      "reported_org": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） - bravesoft",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "・ 12月10日 ：当社の調査で不正なアクセスと情報の流出を確認しました。■ 2. 流出したおそれのある情報 ・ 漏えいした可能性のある個人情報の件数 ：約198万件（現時点で確認できた件数） ・ ご利用企業のご担当者さまの情報 ：氏名、メールアドレス、電話番号など ・ 会員の皆さまの情報 ：氏名、メールアドレス、電話番号、住所、生年月日、性別、勤務先・部署・役職、会員ID・ログインID、チケットの購入・決済の履歴、アンケートの回答、ご利用企業が独自に設けた登録項目など。",
+      "source_url": "https://bravesoft.co.jp/news/20261211",
+      "official_host": "bravesoft.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-12T05:51:09.429976+00:00",
+      "updated_at": "2026-12-12T05:51:09.429976+00:00",
+      "reports": [
+        {
+          "title": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） - bravesoft",
+          "date": "2026-12-11",
+          "source": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） - bravesoft",
+          "issuer": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） - bravesoft",
+          "source_url": "https://bravesoft.co.jp/news/20261211",
+          "canonical_url": "https://bravesoft.co.jp/news/20261211",
+          "official_host": "bravesoft.co.jp",
+          "first_seen_at": "2026-12-12T05:51:09.429976+00:00",
+          "last_seen_at": "2026-12-12T05:51:09.429976+00:00"
+        }
+      ]
+    },
+    {
+      "id": "963e4ac0faf50b6cf722",
+      "event_key": null,
+      "event_scope": "",
+      "name": "看護職員等向け研修事業における受講者等個人情報の漏えいのおそれについて（研修管理システムへの不正アクセス）｜滋賀県",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-10",
+      "posted_at": "2026-12-12T05:51:09.429976+00:00",
+      "status": "official",
+      "source": "看護職員等向け研修事業における受講者等個人情報の漏えいのおそれについて（研修管理システムへの不正アクセス）｜滋賀県",
+      "issuer": "看護職員等向け研修事業における受講者等個人情報の漏えいのおそれについて（研修管理システムへの不正アクセス）｜滋賀県",
+      "reported_org": "看護職員等向け研修事業における受講者等個人情報の漏えいのおそれについて（研修管理システムへの不正アクセス）｜滋賀県",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 14000,
+      "detail": "滋賀県 Foreign Language 閲覧支援 Automatic Translation Service （自動翻訳サービス） About Translation ふりがなの表示/非表示 閉じる 滋賀県の 魅力 ふりがなを表示 検索 分類から探す 防災・安全・まちづくり くらし 観光・文化・スポーツ 環境・琵琶湖 健康・福祉・子ども・教育 しごと・産業 県政情報 滋賀県の魅力 閉じる 緊急・ 災害情報 緊急・災害情報 緊急・災害情報一覧を見る 防災・緊急ページ 防災ポータル 防災・安全・まちづくり くらし 。",
+      "source_url": "https://www.pref.shiga.lg.jp/ef00/press-release/35717.html",
+      "official_host": "www.pref.shiga.lg.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-12T05:51:09.429976+00:00",
+      "updated_at": "2026-12-12T05:51:09.429976+00:00",
+      "reports": [
+        {
+          "title": "看護職員等向け研修事業における受講者等個人情報の漏えいのおそれについて（研修管理システムへの不正アクセス）｜滋賀県",
+          "date": "2026-12-10",
+          "source": "看護職員等向け研修事業における受講者等個人情報の漏えいのおそれについて（研修管理システムへの不正アクセス）｜滋賀県",
+          "issuer": "看護職員等向け研修事業における受講者等個人情報の漏えいのおそれについて（研修管理システムへの不正アクセス）｜滋賀県",
+          "source_url": "https://www.pref.shiga.lg.jp/ef00/press-release/35717.html",
+          "canonical_url": "https://www.pref.shiga.lg.jp/ef00/press-release/35717.html",
+          "official_host": "www.pref.shiga.lg.jp",
+          "first_seen_at": "2026-12-12T05:51:09.429976+00:00",
+          "last_seen_at": "2026-12-12T05:51:09.429976+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5d0a455a253aafb4c85e",
+      "event_key": null,
+      "event_scope": "",
+      "name": "研修管理システム「manaable（マナブル）」への不正アクセスに関するお知らせ（12月8日更新） | 公益社団法人 山口県看護協会",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-08-10",
+      "posted_at": "2026-12-12T05:51:09.429976+00:00",
+      "status": "official",
+      "source": "研修管理システム「manaable（マナブル）」への不正アクセスに関するお知らせ（12月8日更新） | 公益社団法人 山口県看護協会",
+      "issuer": "研修管理システム「manaable（マナブル）」への不正アクセスに関するお知らせ（12月8日更新） | 公益社団法人 山口県看護協会",
+      "reported_org": "研修管理システム「manaable（マナブル）」への不正アクセスに関するお知らせ（12月8日更新） | 公益社団法人 山口県看護協会",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "このたび、本協会が利用しております研修管理システム「manaable」の運営会社（manaable株式会社）より、同システムへの不正アクセスが発生し、会員及び研修受講者の皆様の個人情報の一部が漏えいした可能性があるとの報告を受けました。１．運営会社による安全の確認状況について 運営会社によりますと、不正アクセスを遮断するとともに、脆弱性のあった機能を削除し、関連する機能の点検と強化を行ったとのことです。",
+      "source_url": "https://y-kango.or.jp/news/%E7%A0%94%E4%BF%AE%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cmanaable%EF%BC%88%E3%83%9E%E3%83%8A%E3%83%96%E3%83%AB%EF%BC%89%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2",
+      "official_host": "y-kango.or.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-12T05:51:09.429976+00:00",
+      "updated_at": "2026-12-12T05:51:09.429976+00:00",
+      "reports": [
+        {
+          "title": "研修管理システム「manaable（マナブル）」への不正アクセスに関するお知らせ（12月8日更新） | 公益社団法人 山口県看護協会",
+          "date": "2026-08-10",
+          "source": "研修管理システム「manaable（マナブル）」への不正アクセスに関するお知らせ（12月8日更新） | 公益社団法人 山口県看護協会",
+          "issuer": "研修管理システム「manaable（マナブル）」への不正アクセスに関するお知らせ（12月8日更新） | 公益社団法人 山口県看護協会",
+          "source_url": "https://y-kango.or.jp/news/%E7%A0%94%E4%BF%AE%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cmanaable%EF%BC%88%E3%83%9E%E3%83%8A%E3%83%96%E3%83%AB%EF%BC%89%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2",
+          "canonical_url": "https://y-kango.or.jp/news/%E7%A0%94%E4%BF%AE%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%80%8Cmanaable%EF%BC%88%E3%83%9E%E3%83%8A%E3%83%96%E3%83%AB%EF%BC%89%E3%80%8D%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2",
+          "official_host": "y-kango.or.jp",
+          "first_seen_at": "2026-12-12T05:51:09.429976+00:00",
+          "last_seen_at": "2026-12-12T05:51:09.429976+00:00"
+        }
+      ]
+    },
     {
       "id": "a122d5cbf7df3fa6efa3",
       "event_key": null,
@@ -21034,9 +21219,11 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2244,
-    "official_pages_verified": 10,
-    "new_records": 10,
-    "warnings": []
+    "official_links_found": 2316,
+    "official_pages_verified": 5,
+    "new_records": 5,
+    "warnings": [
+      "gifu-kango.or.jp: UnicodeEncodeError: 'ascii' codec can't encode characters in position 35-43: ordinal not in range(128)"
+    ]
   }
 }
