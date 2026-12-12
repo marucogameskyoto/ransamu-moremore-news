@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:07:01.975717+00:00",
+  "updated_at": "2026-12-12T22:05:16.219583+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,154 @@
     ]
   },
   "incidents": [
+    {
+      "id": "288601a3065bc21c8f5f",
+      "event_key": null,
+      "event_scope": "",
+      "name": "外部システムへの不正アクセスに伴う個人情報流出のおそれに関するお詫びとお知らせ | お知らせ | 万平ホテル【公式】",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-12",
+      "posted_at": "2026-12-12T22:05:16.219583+00:00",
+      "status": "official",
+      "source": "外部システムへの不正アクセスに伴う個人情報流出のおそれに関するお詫びとお知らせ | お知らせ | 万平ホテル【公式】",
+      "issuer": "外部システムへの不正アクセスに伴う個人情報流出のおそれに関するお詫びとお知らせ | お知らせ | 万平ホテル【公式】",
+      "reported_org": "外部システムへの不正アクセスに伴う個人情報流出のおそれに関するお詫びとお知らせ | お知らせ | 万平ホテル【公式】",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 1282,
+      "detail": "■事案の概要 2026年12月5日、株式会社アクティバリューズが提供する当サービスにおいて、第三者による不正アクセスが確認されました。■流出した可能性のある個人情報 件数：合計1,282件（フォームへの入力件数） 流出した可能性のある個人情報は、以下のとおりです。",
+      "source_url": "https://www.mampei.co.jp/news/1650",
+      "official_host": "www.mampei.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-12T22:05:16.219583+00:00",
+      "updated_at": "2026-12-12T22:05:16.219583+00:00",
+      "reports": [
+        {
+          "title": "外部システムへの不正アクセスに伴う個人情報流出のおそれに関するお詫びとお知らせ | お知らせ | 万平ホテル【公式】",
+          "date": "2026-12-12",
+          "source": "外部システムへの不正アクセスに伴う個人情報流出のおそれに関するお詫びとお知らせ | お知らせ | 万平ホテル【公式】",
+          "issuer": "外部システムへの不正アクセスに伴う個人情報流出のおそれに関するお詫びとお知らせ | お知らせ | 万平ホテル【公式】",
+          "source_url": "https://www.mampei.co.jp/news/1650",
+          "canonical_url": "https://www.mampei.co.jp/news/1650",
+          "official_host": "www.mampei.co.jp",
+          "first_seen_at": "2026-12-12T22:05:16.219583+00:00",
+          "last_seen_at": "2026-12-12T22:05:16.219583+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3f6136c118745b1e0649",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【重要】外部委託先のサービス「eventos」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | ダイヤモンド社",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-12",
+      "posted_at": "2026-12-12T22:05:16.219583+00:00",
+      "status": "official",
+      "source": "【重要】外部委託先のサービス「eventos」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | ダイヤモンド社",
+      "issuer": "【重要】外部委託先のサービス「eventos」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | ダイヤモンド社",
+      "reported_org": "【重要】外部委託先のサービス「eventos」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | ダイヤモンド社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 10702,
+      "detail": "ホーム お知らせ一覧 会社全般に関するお知らせ 【重要】外部委託先のサービス「eventos」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ 【重要】外部委託先のサービス「eventos」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ 2026年12月12日 このたび、弊社がセミナー・イベントの申込受付やコンテンツの販売等に利用している外部委託先のサービス「eventos」（提供：bravesoft株式会社、以下「運営会社」）において、第三者による不正アクセスが発生いたしました。",
+      "source_url": "https://www.diamond.co.jp/information/company/mvof9m0000001tq7.html",
+      "official_host": "www.diamond.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-12T22:05:16.219583+00:00",
+      "updated_at": "2026-12-12T22:05:16.219583+00:00",
+      "reports": [
+        {
+          "title": "【重要】外部委託先のサービス「eventos」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | ダイヤモンド社",
+          "date": "2026-12-12",
+          "source": "【重要】外部委託先のサービス「eventos」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | ダイヤモンド社",
+          "issuer": "【重要】外部委託先のサービス「eventos」への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | ダイヤモンド社",
+          "source_url": "https://www.diamond.co.jp/information/company/mvof9m0000001tq7.html",
+          "canonical_url": "https://www.diamond.co.jp/information/company/mvof9m0000001tq7.html",
+          "official_host": "www.diamond.co.jp",
+          "first_seen_at": "2026-12-12T22:05:16.219583+00:00",
+          "last_seen_at": "2026-12-12T22:05:16.219583+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a5a5ac3830862e7b0295",
+      "event_key": null,
+      "event_scope": "",
+      "name": "お知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-11",
+      "posted_at": "2026-12-12T22:05:16.219583+00:00",
+      "status": "official",
+      "source": "お知らせ",
+      "issuer": "お知らせ",
+      "reported_org": "お知らせ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "お知らせ | SU-PAY お知らせ トップ お知らせ 当社電子マネーサービスの顧客管理システムへの不正アクセスに伴うお客様情報の流出について（第一報） 2026/12/11(金) 当社電子マネーサービスの顧客管理システムへの不正アクセスに伴うお客様情報の流出について（第一報） 平素よりSU-PAYをご利用いただき、誠にありがとうございます。このたび、弊社（株式会社SU-PAY）の顧客管理システムへの第三者による不正アクセスに伴い、弊社が保有するお客様情報の一部が外部に流出したことが判明いたしました。",
+      "source_url": "https://su-pay.jp/notices/xnrsueh0ieen",
+      "official_host": "su-pay.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-12T22:05:16.219583+00:00",
+      "updated_at": "2026-12-12T22:05:16.219583+00:00",
+      "reports": [
+        {
+          "title": "お知らせ",
+          "date": "2026-12-11",
+          "source": "お知らせ",
+          "issuer": "お知らせ",
+          "source_url": "https://su-pay.jp/notices/xnrsueh0ieen",
+          "canonical_url": "https://su-pay.jp/notices/xnrsueh0ieen",
+          "official_host": "su-pay.jp",
+          "first_seen_at": "2026-12-12T22:05:16.219583+00:00",
+          "last_seen_at": "2026-12-12T22:05:16.219583+00:00"
+        }
+      ]
+    },
+    {
+      "id": "f66194c8e9e14ac75337",
+      "event_key": null,
+      "event_scope": "",
+      "name": "お客さま情報流出の可能性について【第二報】 – アインズ&トルペ 公式オンラインストア",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-11",
+      "posted_at": "2026-12-12T22:05:16.219583+00:00",
+      "status": "official",
+      "source": "お客さま情報流出の可能性について【第二報】 – アインズ&トルペ 公式オンラインストア",
+      "issuer": "お客さま情報流出の可能性について【第二報】 – アインズ&トルペ 公式オンラインストア",
+      "reported_org": "お客さま情報流出の可能性について【第二報】 – アインズ&トルペ 公式オンラインストア",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "1．事案の概要 本件については、2026年11月13日にプレイド社が不正アクセスを受けた旨を公表し、プレイド社にて確認を行っておりました。2 ．今回お知らせする内容 今回、流出した可能性のあるデータの内容を確認した結果、第一報でお知らせした会員情報（氏名・生年月日・性別・メールアドレス・電話番号）に加え、新たに「会員番号」、「年齢」、及び「マイページ閲覧・操作履歴」が含まれていたことを確認いたしました。",
+      "source_url": "https://ainz-tulpe.jp/blogs/information/%E3%81%8A%E5%AE%A2%E3%81%95%E3%81%BE%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E7%AC%AC%E4%BA%8C%E5%A0%B1",
+      "official_host": "ainz-tulpe.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-12T22:05:16.219583+00:00",
+      "updated_at": "2026-12-12T22:05:16.219583+00:00",
+      "reports": [
+        {
+          "title": "お客さま情報流出の可能性について【第二報】 – アインズ&トルペ 公式オンラインストア",
+          "date": "2026-12-11",
+          "source": "お客さま情報流出の可能性について【第二報】 – アインズ&トルペ 公式オンラインストア",
+          "issuer": "お客さま情報流出の可能性について【第二報】 – アインズ&トルペ 公式オンラインストア",
+          "source_url": "https://ainz-tulpe.jp/blogs/information/%E3%81%8A%E5%AE%A2%E3%81%95%E3%81%BE%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E7%AC%AC%E4%BA%8C%E5%A0%B1",
+          "canonical_url": "https://ainz-tulpe.jp/blogs/information/%E3%81%8A%E5%AE%A2%E3%81%95%E3%81%BE%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-%E7%AC%AC%E4%BA%8C%E5%A0%B1",
+          "official_host": "ainz-tulpe.jp",
+          "first_seen_at": "2026-12-12T22:05:16.219583+00:00",
+          "last_seen_at": "2026-12-12T22:05:16.219583+00:00"
+        }
+      ]
+    },
     {
       "id": "28bed2126f7b54fe0eaf",
       "event_key": null,
@@ -21219,10 +21367,11 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2316,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_links_found": 2328,
+    "official_pages_verified": 4,
+    "new_records": 4,
     "warnings": [
+      "www.24028.jp: URLError: <urlopen error timed out>",
       "gifu-kango.or.jp: UnicodeEncodeError: 'ascii' codec can't encode characters in position 35-43: ordinal not in range(128)"
     ]
   }
