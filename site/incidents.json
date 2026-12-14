@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:15:05.663986+00:00",
+  "updated_at": "2026-12-14T03:46:06.084149+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -21367,10 +21367,11 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2331,
+    "official_links_found": 2337,
     "official_pages_verified": 0,
     "new_records": 0,
     "warnings": [
+      "www.24028.jp: URLError: <urlopen error timed out>",
       "gifu-kango.or.jp: UnicodeEncodeError: 'ascii' codec can't encode characters in position 35-43: ordinal not in range(128)"
     ]
   }
