@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T02:34:42.994077+00:00",
+  "updated_at": "2026-12-15T22:59:52.669262+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,80 @@
     ]
   },
   "incidents": [
+    {
+      "id": "e5e8dd2c2a09e4e3e764",
+      "event_key": null,
+      "event_scope": "",
+      "name": "オンラインカウンセリングサービス 「DECORTÉ Personal Beauty Concierge」への不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ | ニュース | 株式会社コーセー",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-15",
+      "posted_at": "2026-12-15T22:59:52.669262+00:00",
+      "status": "official",
+      "source": "オンラインカウンセリングサービス 「DECORTÉ Personal Beauty Concierge」への不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ | ニュース | 株式会社コーセー",
+      "issuer": "オンラインカウンセリングサービス 「DECORTÉ Personal Beauty Concierge」への不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ | ニュース | 株式会社コーセー",
+      "reported_org": "オンラインカウンセリングサービス 「DECORTÉ Personal Beauty Concierge」への不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ | ニュース | 株式会社コーセー",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2.漏えいした情報および影響範囲 これまでの調査により、以下の情報の漏えいを確認しております。＜順に、項目・ 漏えいした情報・ 確認されている件数＞ メールアドレス KOSE IDとして使用するメールアドレス 5,752件 お客さまの登録情報 氏名（漢字・カナ）、住所、生年月日、性別、電話番号 5,727件 肌解析画像 肌解析に使用した画像 3,644件（対象者2,958名） 肌解析結果 解析日、スコア、肌年齢、アドバイス等 3,662件 ※各項目の対象には重複があるため、件数の合計は対象人数とは異なります。",
+      "source_url": "https://koseholdings.co.jp/ja/kose/news/10379",
+      "official_host": "koseholdings.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-15T22:59:52.669262+00:00",
+      "updated_at": "2026-12-15T22:59:52.669262+00:00",
+      "reports": [
+        {
+          "title": "オンラインカウンセリングサービス 「DECORTÉ Personal Beauty Concierge」への不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ | ニュース | 株式会社コーセー",
+          "date": "2026-12-15",
+          "source": "オンラインカウンセリングサービス 「DECORTÉ Personal Beauty Concierge」への不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ | ニュース | 株式会社コーセー",
+          "issuer": "オンラインカウンセリングサービス 「DECORTÉ Personal Beauty Concierge」への不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ | ニュース | 株式会社コーセー",
+          "source_url": "https://koseholdings.co.jp/ja/kose/news/10379",
+          "canonical_url": "https://koseholdings.co.jp/ja/kose/news/10379",
+          "official_host": "koseholdings.co.jp",
+          "first_seen_at": "2026-12-15T22:59:52.669262+00:00",
+          "last_seen_at": "2026-12-15T22:59:52.669262+00:00"
+        }
+      ]
+    },
+    {
+      "id": "e59799e3f5385608c390",
+      "event_key": null,
+      "event_scope": "",
+      "name": "お知らせ・ニュース）外部サービス「eventos」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-15",
+      "posted_at": "2026-12-15T22:59:52.669262+00:00",
+      "status": "official",
+      "source": "お知らせ・ニュース）外部サービス「eventos」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "issuer": "お知らせ・ニュース）外部サービス「eventos」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "reported_org": "お知らせ・ニュース）外部サービス「eventos」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "当社サービス「eventos」への不正アクセスによる個人情報の漏えいについて（お詫び） 2．対象となるイベントおよび情報 弊社が「eventos」を利用して実施した以下のイベントに登録された方の情報が対象となる可能性があります。",
+      "source_url": "https://corp.obc.co.jp/news/info261215",
+      "official_host": "corp.obc.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-15T22:59:52.669262+00:00",
+      "updated_at": "2026-12-15T22:59:52.669262+00:00",
+      "reports": [
+        {
+          "title": "お知らせ・ニュース）外部サービス「eventos」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+          "date": "2026-12-15",
+          "source": "お知らせ・ニュース）外部サービス「eventos」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+          "issuer": "お知らせ・ニュース）外部サービス「eventos」への不正アクセスによる個人情報漏えいの可能性に関するお詫びとお知らせ",
+          "source_url": "https://corp.obc.co.jp/news/info261215",
+          "canonical_url": "https://corp.obc.co.jp/news/info261215",
+          "official_host": "corp.obc.co.jp",
+          "first_seen_at": "2026-12-15T22:59:52.669262+00:00",
+          "last_seen_at": "2026-12-15T22:59:52.669262+00:00"
+        }
+      ]
+    },
     {
       "id": "3d9dfd8ebef890b1e6a6",
       "event_key": null,
@@ -21700,9 +21774,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2367,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_links_found": 2378,
+    "official_pages_verified": 2,
+    "new_records": 2,
     "warnings": [
       "www.seagaia.co.jp: ValueError: Redirect left the source host"
     ]
