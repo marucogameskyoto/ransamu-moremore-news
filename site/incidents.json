@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:48:42.227568+00:00",
+  "updated_at": "2026-12-16T14:56:40.000Z",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,79 @@
     ]
   },
   "incidents": [
+    {
+      "id": "yodobashi-20261214-2382",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社システムへの不正アクセスによるメールアドレス流出のお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-14",
+      "posted_at": "2026-12-16T14:56:40.000Z",
+      "status": "official",
+      "source": "株式会社ヨドバシカメラ",
+      "issuer": "株式会社ヨドバシカメラ",
+      "reported_org": "株式会社ヨドバシカメラ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 10432119,
+      "detail": "11月18日から12月6日にかけて外部サービスとの連携システムに不正アクセスがあり、メールアドレス10,432,119件の流出を確認。氏名、住所、電話番号、パスワード、カード情報等の流出はないと公表した。",
+      "source_url": "https://global.yodobashi/announcement/2382/",
+      "official_host": "global.yodobashi",
+      "last_seen_at": "2026-12-16T14:56:40.000Z",
+      "updated_at": "2026-12-16T14:56:40.000Z",
+      "reports": [
+        {
+          "title": "当社システムへの不正アクセスによるメールアドレス流出のお詫びとお知らせ",
+          "date": "2026-12-14",
+          "source": "株式会社ヨドバシカメラ",
+          "issuer": "株式会社ヨドバシカメラ",
+          "source_url": "https://global.yodobashi/announcement/2382/",
+          "canonical_url": "https://global.yodobashi/announcement/2382/",
+          "official_host": "global.yodobashi",
+          "first_seen_at": "2026-12-16T14:56:40.000Z",
+          "last_seen_at": "2026-12-16T14:56:40.000Z"
+        }
+      ],
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/"
+    },
+    {
+      "id": "tepco-20261209-261209j0201",
+      "event_key": null,
+      "event_scope": "",
+      "name": "「くらしサポートサイト」で利用する社外サービスへの不正アクセスに伴うお客さま情報の漏えいおよび当社Webサービスの一部停止について",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-09",
+      "posted_at": "2026-12-16T14:56:40.000Z",
+      "status": "official",
+      "source": "東京電力エナジーパートナー株式会社",
+      "issuer": "東京電力エナジーパートナー株式会社",
+      "reported_org": "東京電力エナジーパートナー株式会社",
+      "incident_count": 1257,
+      "incident_count_label": "漏えい確認",
+      "affected_people": null,
+      "leaked_records": 915976,
+      "detail": "12月6日5時20分頃に異常を検知し、同日6時3分頃に一部サーバーを隔離して関連Webサービスを一部停止。12月9日時点で顧客ID、サービスID、設置機器情報、設置先住所など1,257件の漏えいを確認。最大91万5,976件に漏えいの可能性があり、ログインID、氏名、メールアドレス、電話番号なども対象と公表した。",
+      "source_url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf",
+      "official_host": "www.tepco.co.jp",
+      "last_seen_at": "2026-12-16T14:56:40.000Z",
+      "updated_at": "2026-12-16T14:56:40.000Z",
+      "reports": [
+        {
+          "title": "「くらしサポートサイト」で利用する社外サービスへの不正アクセスに伴うお客さま情報の漏えいおよび当社Webサービスの一部停止について",
+          "date": "2026-12-09",
+          "source": "東京電力エナジーパートナー株式会社",
+          "issuer": "東京電力エナジーパートナー株式会社",
+          "source_url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf",
+          "canonical_url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261209j0201.pdf",
+          "official_host": "www.tepco.co.jp",
+          "first_seen_at": "2026-12-16T14:56:40.000Z",
+          "last_seen_at": "2026-12-16T14:56:40.000Z"
+        }
+      ]
+    },
     {
       "id": "acf3fc6156363b31806a",
       "event_key": null,

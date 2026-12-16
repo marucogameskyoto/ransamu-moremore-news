@@ -1,6 +1,7 @@
 import hashlib
 import html
 import ipaddress
+import io
 import json
 import re
 import socket
@@ -180,20 +181,36 @@ def fetch(url, host, max_bytes=8_000_000):
         return None, None, "robots.txt disallows this URL"
     request = urllib.request.Request(url, headers={
         "User-Agent": USER_AGENT,
-        "Accept": "text/html,application/xhtml+xml",
+        "Accept": "text/html,application/xhtml+xml,application/pdf",
     })
     with urllib.request.urlopen(request, timeout=10) as response:
         final_url = response.geturl()
         if urlparse(final_url).hostname != host:
             raise ValueError("Redirect left the source host")
-        if response.headers.get_content_type() not in {"text/html", "application/xhtml+xml"}:
-            return None, None, "not an HTML page"
+        content_type = response.headers.get_content_type()
+        is_pdf = content_type == "application/pdf" or (
+            content_type == "application/octet-stream" and urlparse(final_url).path.lower().endswith(".pdf")
+        )
+        if not is_pdf and content_type not in {"text/html", "application/xhtml+xml"}:
+            return None, None, "not an HTML or PDF page"
         charset = response.headers.get_content_charset() or "utf-8"
         payload = response.read(max_bytes + 1)
     if len(payload) > max_bytes:
         raise ValueError("page exceeded size limit")
     parser = DocumentParser()
-    parser.feed(payload.decode(charset, errors="replace"))
+    if is_pdf:
+        from pypdf import PdfReader
+        reader = PdfReader(io.BytesIO(payload))
+        if reader.is_encrypted:
+            return None, None, "encrypted PDF"
+        for index in range(min(len(reader.pages), 10)):
+            parser.text_parts.append((reader.pages[index].extract_text() or "")[:100000])
+        lines = [clean(line) for part in parser.text_parts for line in part.splitlines()]
+        title = next((line for line in lines if matches(line, INCIDENT_TERMS) and matches(line, LEAK_TERMS)), "")
+        if title:
+            parser.meta.append(("title", title[:250]))
+    else:
+        parser.feed(payload.decode(charset, errors="replace"))
     return parser, final_url, None
 
 
@@ -397,8 +414,13 @@ for source in CONFIG.get("roundup_sources", []):
         candidates = roundup_candidates(source, listing, final_url)
         candidate_count += len(candidates)
         host_delay = {}
-        for candidate in candidates[:source.get("max_candidates", 500)]:
-            if verification_attempts >= max_verifications:
+        source_attempts = 0
+        source_limit = min(
+            int(source.get("max_candidates", 500)),
+            max(1, max_verifications // max(1, len(CONFIG.get("roundup_sources", [])))),
+        )
+        for candidate in candidates:
+            if verification_attempts >= max_verifications or source_attempts >= source_limit:
                 break
             official_url = candidate["url"]
             canonical = canonical_url(official_url)
@@ -416,6 +438,7 @@ for source in CONFIG.get("roundup_sources", []):
                     time.sleep(wait)
             host_delay[host] = time.monotonic()
             verification_attempts += 1
+            source_attempts += 1
             try:
                 detail_page, official_url, skipped = fetch(official_url, host)
                 if skipped or not detail_page:
