@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:00:43.455541+00:00",
+  "updated_at": "2026-12-16T21:00:52.213029+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,43 @@
     ]
   },
   "incidents": [
+    {
+      "id": "b71c5c24659a31b0318f",
+      "event_key": null,
+      "event_scope": "",
+      "name": "",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-14",
+      "posted_at": "2026-12-16T21:00:52.213029+00:00",
+      "status": "official",
+      "source": "",
+      "issuer": "",
+      "reported_org": "",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026 年 12月14日 各 位 株式会社バローホールディングス 当社クラウド環境への不正アクセスによる 個人情報漏えいに関するお詫びとお知らせ このたび、当社クラウド環境に第三者による不正アクセスが発生し、グループ従業員情報の一部が 漏えいしたことが判明いたしました。",
+      "source_url": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf",
+      "official_host": "valorholdings.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-16T21:00:52.213029+00:00",
+      "updated_at": "2026-12-16T21:00:52.213029+00:00",
+      "reports": [
+        {
+          "title": "",
+          "date": "2026-12-14",
+          "source": "",
+          "issuer": "",
+          "source_url": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf",
+          "canonical_url": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf",
+          "official_host": "valorholdings.co.jp",
+          "first_seen_at": "2026-12-16T21:00:52.213029+00:00",
+          "last_seen_at": "2026-12-16T21:00:52.213029+00:00"
+        }
+      ]
+    },
     {
       "id": "704a9aa1efd25105a665",
       "event_key": null,
@@ -21959,10 +21996,9 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2381,
-    "official_pages_verified": 2,
-    "new_records": 2,
+    "official_pages_verified": 1,
+    "new_records": 1,
     "warnings": [
-      "www.trendmicro.com: TimeoutError: The read operation timed out",
       "www.seagaia.co.jp: ValueError: Redirect left the source host"
     ]
   }
