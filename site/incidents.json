@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:44:44.549853+00:00",
+  "updated_at": "2026-12-16T10:12:00.614824+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,43 @@
     ]
   },
   "incidents": [
+    {
+      "id": "acf3fc6156363b31806a",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開状況について（2026年12月16日 18:00時点）｜[2026/12/16]｜ドメイン取るならお名前.com",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-16",
+      "posted_at": "2026-12-16T10:12:00.614824+00:00",
+      "status": "official",
+      "source": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開状況について（2026年12月16日 18:00時点）｜[2026/12/16]｜ドメイン取るならお名前.com",
+      "issuer": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開状況について（2026年12月16日 18:00時点）｜[2026/12/16]｜ドメイン取るならお名前.com",
+      "reported_org": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開状況について（2026年12月16日 18:00時点）｜[2026/12/16]｜ドメイン取るならお名前.com",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026年12月12日（土）19時50分頃、当社が提供するレンタルサーバーサービスにおいて、 第三者による不正アクセスが発生し、被害の拡大防止および影響範囲の特定のため、 12月13日（日）13時20分頃より対象サービスを停止しております。",
+      "source_url": "https://www.onamae.com/news/article/11716",
+      "official_host": "www.onamae.com",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-16T10:12:00.614824+00:00",
+      "updated_at": "2026-12-16T10:12:00.614824+00:00",
+      "reports": [
+        {
+          "title": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開状況について（2026年12月16日 18:00時点）｜[2026/12/16]｜ドメイン取るならお名前.com",
+          "date": "2026-12-16",
+          "source": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開状況について（2026年12月16日 18:00時点）｜[2026/12/16]｜ドメイン取るならお名前.com",
+          "issuer": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開状況について（2026年12月16日 18:00時点）｜[2026/12/16]｜ドメイン取るならお名前.com",
+          "source_url": "https://www.onamae.com/news/article/11716",
+          "canonical_url": "https://www.onamae.com/news/article/11716",
+          "official_host": "www.onamae.com",
+          "first_seen_at": "2026-12-16T10:12:00.614824+00:00",
+          "last_seen_at": "2026-12-16T10:12:00.614824+00:00"
+        }
+      ]
+    },
     {
       "id": "e5e8dd2c2a09e4e3e764",
       "event_key": null,
@@ -21774,9 +21811,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2378,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_links_found": 2379,
+    "official_pages_verified": 1,
+    "new_records": 1,
     "warnings": [
       "www.seagaia.co.jp: ValueError: Redirect left the source host"
     ]
