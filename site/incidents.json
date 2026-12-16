@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:56:40.000Z",
+  "updated_at": "2026-12-16T15:00:43.455541+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,80 @@
     ]
   },
   "incidents": [
+    {
+      "id": "704a9aa1efd25105a665",
+      "event_key": null,
+      "event_scope": "",
+      "name": "が第三者による不正アクセスを受け 、お客さまの個人情報が漏えいした可能性があることが判",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-16",
+      "posted_at": "2026-12-16T15:00:43.455541+00:00",
+      "status": "official",
+      "source": "が第三者による不正アクセスを受け 、お客さまの個人情報が漏えいした可能性があることが判",
+      "issuer": "が第三者による不正アクセスを受け 、お客さまの個人情報が漏えいした可能性があることが判",
+      "reported_org": "が第三者による不正アクセスを受け 、お客さまの個人情報が漏えいした可能性があることが判",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026 年 12 月 16 日 名古屋鉄道株式会社 外部からの不正アクセスによる お客さまの個人情報の漏えいの可能性について（お詫び） このたび、当社が運営する「名鉄ミューズポイントサービス」について、同サービスのシステム が第三者による不正アクセスを受け 、お客さまの個人情報が漏えいした可能性があることが判 明しました。",
+      "source_url": "https://www.meitetsu.co.jp/profile/news/2026/__icsFiles/afieldfile/2026/12/16/26-12-16pointservice_3.pdf",
+      "official_host": "www.meitetsu.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-16T15:00:43.455541+00:00",
+      "updated_at": "2026-12-16T15:00:43.455541+00:00",
+      "reports": [
+        {
+          "title": "が第三者による不正アクセスを受け 、お客さまの個人情報が漏えいした可能性があることが判",
+          "date": "2026-12-16",
+          "source": "が第三者による不正アクセスを受け 、お客さまの個人情報が漏えいした可能性があることが判",
+          "issuer": "が第三者による不正アクセスを受け 、お客さまの個人情報が漏えいした可能性があることが判",
+          "source_url": "https://www.meitetsu.co.jp/profile/news/2026/__icsFiles/afieldfile/2026/12/16/26-12-16pointservice_3.pdf",
+          "canonical_url": "https://www.meitetsu.co.jp/profile/news/2026/__icsFiles/afieldfile/2026/12/16/26-12-16pointservice_3.pdf",
+          "official_host": "www.meitetsu.co.jp",
+          "first_seen_at": "2026-12-16T15:00:43.455541+00:00",
+          "last_seen_at": "2026-12-16T15:00:43.455541+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8044542b3f2a2c78e4bc",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-15",
+      "posted_at": "2026-12-16T15:00:43.455541+00:00",
+      "status": "official",
+      "source": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "issuer": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "reported_org": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "1 各位 2026年12月15日 会 社 名 ク ロ ス プ ラ ス 株 式 会 社 代 表 者 代表取締役社長 山本 大寛 （コード番号3320 東証スタンダード・名証メイン） 問合せ先 執行役員 鮎川 崇 （ＴＥＬ 0 5 2 - 5 3 2 - 2 2 1 1） 当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ 平素は格別のご高配を賜り、厚く御礼申し上げます。",
+      "source_url": "https://www.crossplus.co.jp/wp/wp-content/uploads/2026/12/%E5%BD%93%E7%A4%BEEC%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf",
+      "official_host": "www.crossplus.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-16T15:00:43.455541+00:00",
+      "updated_at": "2026-12-16T15:00:43.455541+00:00",
+      "reports": [
+        {
+          "title": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+          "date": "2026-12-15",
+          "source": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+          "issuer": "当社ECサイトへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+          "source_url": "https://www.crossplus.co.jp/wp/wp-content/uploads/2026/12/%E5%BD%93%E7%A4%BEEC%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf",
+          "canonical_url": "https://www.crossplus.co.jp/wp/wp-content/uploads/2026/12/%E5%BD%93%E7%A4%BEEC%E3%82%B5%E3%82%A4%E3%83%88%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf",
+          "official_host": "www.crossplus.co.jp",
+          "first_seen_at": "2026-12-16T15:00:43.455541+00:00",
+          "last_seen_at": "2026-12-16T15:00:43.455541+00:00"
+        }
+      ]
+    },
     {
       "id": "yodobashi-20261214-2382",
       "event_key": null,
@@ -21885,10 +21959,10 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2381,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_pages_verified": 2,
+    "new_records": 2,
     "warnings": [
-      "www.meitetsu.co.jp: HTTPError: HTTP Error 406: Not Acceptable",
+      "www.trendmicro.com: TimeoutError: The read operation timed out",
       "www.seagaia.co.jp: ValueError: Redirect left the source host"
     ]
   }
