@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:51:56.244654+00:00",
+  "updated_at": "2026-12-17T10:28:24.330554+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -23091,8 +23091,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2389,
-    "official_pages_verified": 1,
-    "new_records": 1,
+    "official_pages_verified": 0,
+    "new_records": 0,
     "warnings": [
       "www.seagaia.co.jp: ValueError: Redirect left the source host"
     ]
