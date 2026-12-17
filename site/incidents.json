@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:57:25.257Z",
+  "updated_at": "2026-12-17T11:58:32.997Z",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -2640,10 +2640,10 @@
       "id": "c677f011f0362ce767e5",
       "event_key": null,
       "event_scope": "",
-      "name": "Gakken IDへの不正アクセスおよび関連サービスの停止に関するお知らせとお詫び（第1報） | ニュースリリース一覧 | 株式会社学研ホールディングス",
+      "name": "不正アクセスによる個人情報漏えいが確認されたお客様への個別のお知らせについて（第4報）",
       "sector": "公式発表",
       "region": "日本",
-      "date": "2026-12-10",
+      "date": "2026-12-17",
       "posted_at": "2026-12-10T18:03:24.360941+00:00",
       "status": "official",
       "source": "Gakken IDへの不正アクセスおよび関連サービスの停止に関するお知らせとお詫び（第1報） | ニュースリリース一覧 | 株式会社学研ホールディングス",
@@ -2653,12 +2653,12 @@
       "incident_count_label": null,
       "affected_people": null,
       "leaked_records": 2625279,
-      "detail": "１. 本件事案の経緯について 当社の子会社であります株式会社学研プロダクツサポートが運営する「Gakken ID」のポータルサイトにおいて、第三者がシステム上の脆弱性を突いた不正アクセスを実行し、お客様の個人情報の一部が外部へ漏えいしたことが、2026年12月9日（水）に判明いたしました。２．漏えいが確認された個人情報について 【対象】Gakken IDを使用して当社グループ各社が運営するサービスサイトに会員登録・ログインをされたご利用者様の情報です。",
-      "source_url": "https://www.gakken.co.jp/ja/news/20269370289940480.html",
+      "detail": "Gakken IDへの不正アクセスによる個人情報漏えいが確認されたお客様への個別通知を開始。緊急メンテナンスを完了し、全機能を復旧したと公表。",
+      "source_url": "https://www.gakken.co.jp/ja/news/20269370289940484.html",
       "official_host": "www.gakken.co.jp",
       "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
-      "last_seen_at": "2026-12-10T18:03:24.360941+00:00",
-      "updated_at": "2026-12-10T18:03:24.360941+00:00",
+      "last_seen_at": "2026-12-17T11:58:32.997Z",
+      "updated_at": "2026-12-17T11:58:32.997Z",
       "reports": [
         {
           "title": "Gakken IDへの不正アクセスおよび関連サービスの停止に関するお知らせとお詫び（第1報） | ニュースリリース一覧 | 株式会社学研ホールディングス",
@@ -2670,6 +2670,17 @@
           "official_host": "www.gakken.co.jp",
           "first_seen_at": "2026-12-10T18:03:24.360941+00:00",
           "last_seen_at": "2026-12-10T18:03:24.360941+00:00"
+        },
+        {
+          "title": "不正アクセスによる個人情報漏えいが確認されたお客様への個別のお知らせについて（第4報）",
+          "date": "2026-12-17",
+          "source": "学研ホールディングス",
+          "issuer": "学研ホールディングス",
+          "source_url": "https://www.gakken.co.jp/ja/news/20269370289940484.html",
+          "canonical_url": "https://www.gakken.co.jp/ja/news/20269370289940484.html",
+          "official_host": "www.gakken.co.jp",
+          "first_seen_at": "2026-12-17T11:58:32.997Z",
+          "last_seen_at": "2026-12-17T11:58:32.997Z"
         }
       ]
     },
@@ -23060,6 +23071,80 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
+    },
+    {
+      "id": "manual-dec17-follow-0",
+      "event_key": null,
+      "event_scope": "",
+      "name": "業務委託先への不正アクセスによる個人情報漏えいについて",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-17T11:58:32.997Z",
+      "status": "official",
+      "source": "E-Grant",
+      "issuer": "E-Grant",
+      "reported_org": "E-Grant",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "委託先NHNテコラスのメール配信サービスMMDSへの不正アクセスにより、メールアドレス、配信先情報、DKIM署名用秘密鍵などが漏えいしたものとして対応。件数は確認中。",
+      "source_url": "https://www.e-grant.co.jp/news/20261217/",
+      "official_host": "www.e-grant.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-17T11:58:32.997Z",
+      "updated_at": "2026-12-17T11:58:32.997Z",
+      "reports": [
+        {
+          "title": "業務委託先への不正アクセスによる個人情報漏えいについて",
+          "date": "2026-12-17",
+          "source": "E-Grant",
+          "issuer": "E-Grant",
+          "source_url": "https://www.e-grant.co.jp/news/20261217/",
+          "canonical_url": "https://www.e-grant.co.jp/news/20261217/",
+          "official_host": "www.e-grant.co.jp",
+          "first_seen_at": "2026-12-17T11:58:32.997Z",
+          "last_seen_at": "2026-12-17T11:58:32.997Z"
+        }
+      ]
+    },
+    {
+      "id": "manual-dec17-follow-1",
+      "event_key": null,
+      "event_scope": "",
+      "name": "外部チャットサービスへの不正アクセスによるお客さま情報の漏えいの可能性に関するお詫び",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-17T11:58:32.997Z",
+      "status": "official",
+      "source": "東京電力パワーグリッド",
+      "issuer": "東京電力パワーグリッド",
+      "reported_org": "東京電力パワーグリッド",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 240,
+      "detail": "外部チャットM-Talkへの不正アクセスで、6月2日から12月2日に登録された氏名、メールアドレス、電話番号など約240件が漏えいした可能性。",
+      "source_url": "https://www.tepco.co.jp/pg/company/press-information/press/2026/pdf/26x6101.pdf",
+      "official_host": "www.tepco.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-17T11:58:32.997Z",
+      "updated_at": "2026-12-17T11:58:32.997Z",
+      "reports": [
+        {
+          "title": "外部チャットサービスへの不正アクセスによるお客さま情報の漏えいの可能性に関するお詫び",
+          "date": "2026-12-17",
+          "source": "東京電力パワーグリッド",
+          "issuer": "東京電力パワーグリッド",
+          "source_url": "https://www.tepco.co.jp/pg/company/press-information/press/2026/pdf/26x6101.pdf",
+          "canonical_url": "https://www.tepco.co.jp/pg/company/press-information/press/2026/pdf/26x6101.pdf",
+          "official_host": "www.tepco.co.jp",
+          "first_seen_at": "2026-12-17T11:58:32.997Z",
+          "last_seen_at": "2026-12-17T11:58:32.997Z"
+        }
+      ]
     }
   ],
   "discovery_summary": {
