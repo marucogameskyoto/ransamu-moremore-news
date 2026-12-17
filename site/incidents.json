@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:08:49.339755+00:00",
+  "updated_at": "2026-12-17T09:51:56.244654+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,43 @@
     ]
   },
   "incidents": [
+    {
+      "id": "87d0f542061d65d5dbac",
+      "event_key": null,
+      "event_scope": "",
+      "name": "",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-11",
+      "posted_at": "2026-12-17T09:51:56.244654+00:00",
+      "status": "official",
+      "source": "",
+      "issuer": "",
+      "reported_org": "",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "1 各 位 株式会社西松屋チェーン 2026年12月11日 「西松屋アプリ」システムへの不正アクセスによる 会員情報流出に関するお詫びとお知らせ 当社がご提供する「西松屋アプリ」のシステム（以下、 「アプリシステム」 ）におきまして、第三者 による不正アクセスにより、「西松屋アプリ」および「西松屋公式オンラインストア」の会員情報の 一部が外部へ流出したことが判明いたしました。",
+      "source_url": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf",
+      "official_host": "www.24028.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-17T09:51:56.244654+00:00",
+      "updated_at": "2026-12-17T09:51:56.244654+00:00",
+      "reports": [
+        {
+          "title": "",
+          "date": "2026-12-11",
+          "source": "",
+          "issuer": "",
+          "source_url": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf",
+          "canonical_url": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf",
+          "official_host": "www.24028.jp",
+          "first_seen_at": "2026-12-17T09:51:56.244654+00:00",
+          "last_seen_at": "2026-12-17T09:51:56.244654+00:00"
+        }
+      ]
+    },
     {
       "id": "075e75dffe4d51525671",
       "event_key": null,
@@ -23054,8 +23091,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2389,
-    "official_pages_verified": 2,
-    "new_records": 2,
+    "official_pages_verified": 1,
+    "new_records": 1,
     "warnings": [
       "www.seagaia.co.jp: ValueError: Redirect left the source host"
     ]
