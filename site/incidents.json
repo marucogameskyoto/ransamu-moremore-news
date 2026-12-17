@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T03:05:36.837Z",
+  "updated_at": "2026-12-17T03:06:15.719930+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,43 @@
     ]
   },
   "incidents": [
+    {
+      "id": "visasq-20261217-598083",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社グループサービスへの不正アクセスに関するお知らせ（第一報）",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-17T03:05:36.837Z",
+      "status": "official",
+      "source": "株式会社ビザスク",
+      "issuer": "株式会社ビザスク",
+      "reported_org": "株式会社ビザスク",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "12月16日にグループサービスへの不正アクセスを確認し、外部からのアクセスを停止。管理情報の一部の外部流出を確認し、範囲と原因を調査中。サービスは再開済みで、クレジットカード情報は保有していないと公表。",
+      "source_url": "https://www.release.tdnet.info/inbs/140120261217598083.pdf",
+      "official_host": "www.release.tdnet.info",
+      "discovered_from": "TDnet",
+      "last_seen_at": "2026-12-17T03:05:36.837Z",
+      "updated_at": "2026-12-17T03:05:36.837Z",
+      "reports": [
+        {
+          "title": "当社グループサービスへの不正アクセスに関するお知らせ（第一報）",
+          "date": "2026-12-17",
+          "source": "株式会社ビザスク",
+          "issuer": "株式会社ビザスク",
+          "source_url": "https://www.release.tdnet.info/inbs/140120261217598083.pdf",
+          "canonical_url": "https://www.release.tdnet.info/inbs/140120261217598083.pdf",
+          "official_host": "www.release.tdnet.info",
+          "first_seen_at": "2026-12-17T03:05:36.837Z",
+          "last_seen_at": "2026-12-17T03:05:36.837Z"
+        }
+      ]
+    },
     {
       "id": "manual-フェリカポケットマーケティング-2026-12-16",
       "event_key": null,
@@ -22087,48 +22124,11 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
-    },
-    {
-      "id": "visasq-20261217-598083",
-      "event_key": null,
-      "event_scope": "",
-      "name": "当社グループサービスへの不正アクセスに関するお知らせ（第一報）",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-12-17",
-      "posted_at": "2026-12-17T03:05:36.837Z",
-      "status": "official",
-      "source": "株式会社ビザスク",
-      "issuer": "株式会社ビザスク",
-      "reported_org": "株式会社ビザスク",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": null,
-      "leaked_records": null,
-      "detail": "12月16日にグループサービスへの不正アクセスを確認し、外部からのアクセスを停止。管理情報の一部の外部流出を確認し、範囲と原因を調査中。サービスは再開済みで、クレジットカード情報は保有していないと公表。",
-      "source_url": "https://www.release.tdnet.info/inbs/140120261217598083.pdf",
-      "official_host": "www.release.tdnet.info",
-      "discovered_from": "TDnet",
-      "last_seen_at": "2026-12-17T03:05:36.837Z",
-      "updated_at": "2026-12-17T03:05:36.837Z",
-      "reports": [
-        {
-          "title": "当社グループサービスへの不正アクセスに関するお知らせ（第一報）",
-          "date": "2026-12-17",
-          "source": "株式会社ビザスク",
-          "issuer": "株式会社ビザスク",
-          "source_url": "https://www.release.tdnet.info/inbs/140120261217598083.pdf",
-          "canonical_url": "https://www.release.tdnet.info/inbs/140120261217598083.pdf",
-          "official_host": "www.release.tdnet.info",
-          "first_seen_at": "2026-12-17T03:05:36.837Z",
-          "last_seen_at": "2026-12-17T03:05:36.837Z"
-        }
-      ]
     }
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2381,
+    "official_links_found": 2386,
     "official_pages_verified": 0,
     "new_records": 0,
     "warnings": [
