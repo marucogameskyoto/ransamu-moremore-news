@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:02:03.829074+00:00",
+  "updated_at": "2026-12-17T23:02:37.851Z",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -23219,6 +23219,43 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
+    },
+    {
+      "id": "sbineobanking-20261217",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社が金融機関向けに提供しているシステムへの不正アクセスによるお客さま情報の漏えいについて",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-17T23:02:37.851Z",
+      "status": "official",
+      "source": "SBIネオバンキングシステム株式会社",
+      "issuer": "SBIネオバンキングシステム株式会社",
+      "reported_org": "SBIネオバンキングシステム株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "金融機関向けバンキングアプリを構成する開発管理システムに不正アクセスがあり、取得されたサーバーログに一部利用者の個人情報が含まれていたと公表。取得したトークンを用いたアクセスの探索・実行も確認。12月16日に一部金融機関のシステムを停止し、影響範囲を調査中。",
+      "source_url": "https://www.sbineobanking.co.jp/news/20261217",
+      "official_host": "www.sbineobanking.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-17T23:02:37.851Z",
+      "updated_at": "2026-12-17T23:02:37.851Z",
+      "reports": [
+        {
+          "title": "当社が金融機関向けに提供しているシステムへの不正アクセスによるお客さま情報の漏えいについて",
+          "date": "2026-12-17",
+          "source": "SBIネオバンキングシステム株式会社",
+          "issuer": "SBIネオバンキングシステム株式会社",
+          "source_url": "https://www.sbineobanking.co.jp/news/20261217",
+          "canonical_url": "https://www.sbineobanking.co.jp/news/20261217",
+          "official_host": "www.sbineobanking.co.jp",
+          "first_seen_at": "2026-12-17T23:02:37.851Z",
+          "last_seen_at": "2026-12-17T23:02:37.851Z"
+        }
+      ]
     }
   ],
   "discovery_summary": {
