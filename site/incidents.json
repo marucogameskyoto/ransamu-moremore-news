@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:05:51.734672+00:00",
+  "updated_at": "2026-12-17T14:59:42.656Z",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -23182,6 +23182,43 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
+    },
+    {
+      "id": "miyagin-20261217",
+      "event_key": null,
+      "event_scope": "",
+      "name": "提携先（SBIネオバンキングシステム株式会社）に対する不正アクセスによるお客さま情報の漏えいについて",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-17T14:59:42.656Z",
+      "status": "official",
+      "source": "株式会社宮崎銀行",
+      "issuer": "株式会社宮崎銀行",
+      "reported_org": "株式会社宮崎銀行",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "提携先のSBIネオバンキングシステムのシステムへの不正アクセスにより、みやぎんアプリに関する顧客情報が漏えいしたと公表。氏名、生年月日、電話番号、メールアドレス、顧客番号、口座番号、アクセストークンが対象となり得る情報として挙げられ、対象顧客と詳細は確認中。アクセストークンは無効化済み。",
+      "source_url": "https://www.miyagin.co.jp/cms-hjeg2ccyg8jy/wp-content/uploads/2026/12/20261217.pdf",
+      "official_host": "www.miyagin.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-17T14:59:42.656Z",
+      "updated_at": "2026-12-17T14:59:42.656Z",
+      "reports": [
+        {
+          "title": "提携先（SBIネオバンキングシステム株式会社）に対する不正アクセスによるお客さま情報の漏えいについて",
+          "date": "2026-12-17",
+          "source": "株式会社宮崎銀行",
+          "issuer": "株式会社宮崎銀行",
+          "source_url": "https://www.miyagin.co.jp/cms-hjeg2ccyg8jy/wp-content/uploads/2026/12/20261217.pdf",
+          "canonical_url": "https://www.miyagin.co.jp/cms-hjeg2ccyg8jy/wp-content/uploads/2026/12/20261217.pdf",
+          "official_host": "www.miyagin.co.jp",
+          "first_seen_at": "2026-12-17T14:59:42.656Z",
+          "last_seen_at": "2026-12-17T14:59:42.656Z"
+        }
+      ]
     }
   ],
   "discovery_summary": {
