@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:58:41.391Z",
+  "updated_at": "2026-12-18T08:59:32.714692+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,154 @@
     ]
   },
   "incidents": [
+    {
+      "id": "e63ed34342dd2c27b52f",
+      "event_key": null,
+      "event_scope": "",
+      "name": "「弥生経費 Next」への不正アクセスおよび当社サービスへの影響に関するお詫びとお知らせ（第一報） - 弥生株式会社【公式】",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-18T08:59:32.714692+00:00",
+      "status": "official",
+      "source": "「弥生経費 Next」への不正アクセスおよび当社サービスへの影響に関するお詫びとお知らせ（第一報） - 弥生株式会社【公式】",
+      "issuer": "「弥生経費 Next」への不正アクセスおよび当社サービスへの影響に関するお詫びとお知らせ（第一報） - 弥生株式会社【公式】",
+      "reported_org": "「弥生経費 Next」への不正アクセスおよび当社サービスへの影響に関するお詫びとお知らせ（第一報） - 弥生株式会社【公式】",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "１．概要 この度、当社が提供する「弥生経費 Next」のシステム開発・運用を委託しているMiletos株式会社（以下「Miletos社」）の環境において、第三者による不正アクセスが発生し、同社が保有する情報の一部が取得されたことを確認いたしました。",
+      "source_url": "https://www.yayoi-kk.co.jp/news/detail.20261218-2",
+      "official_host": "www.yayoi-kk.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-18T08:59:32.714692+00:00",
+      "updated_at": "2026-12-18T08:59:32.714692+00:00",
+      "reports": [
+        {
+          "title": "「弥生経費 Next」への不正アクセスおよび当社サービスへの影響に関するお詫びとお知らせ（第一報） - 弥生株式会社【公式】",
+          "date": "2026-12-18",
+          "source": "「弥生経費 Next」への不正アクセスおよび当社サービスへの影響に関するお詫びとお知らせ（第一報） - 弥生株式会社【公式】",
+          "issuer": "「弥生経費 Next」への不正アクセスおよび当社サービスへの影響に関するお詫びとお知らせ（第一報） - 弥生株式会社【公式】",
+          "source_url": "https://www.yayoi-kk.co.jp/news/detail.20261218-2",
+          "canonical_url": "https://www.yayoi-kk.co.jp/news/detail.20261218-2",
+          "official_host": "www.yayoi-kk.co.jp",
+          "first_seen_at": "2026-12-18T08:59:32.714692+00:00",
+          "last_seen_at": "2026-12-18T08:59:32.714692+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0d0876a91f531f143e1f",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【重要なお知らせ】外部サービス「Yotpo」への不正アクセスによるお客様情報の漏えいの可能性について",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-16",
+      "posted_at": "2026-12-18T08:59:32.714692+00:00",
+      "status": "official",
+      "source": "【重要なお知らせ】外部サービス「Yotpo」への不正アクセスによるお客様情報の漏えいの可能性について",
+      "issuer": "【重要なお知らせ】外部サービス「Yotpo」への不正アクセスによるお客様情報の漏えいの可能性について",
+      "reported_org": "【重要なお知らせ】外部サービス「Yotpo」への不正アクセスによるお客様情報の漏えいの可能性について",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "【重要なお知らせ】外部サービス「Yotpo」への不正アクセスによるお客様情報の漏えいの可能性について MENU ご利用ガイド サポート 店舗一覧 注文確認 比較リスト 0 カート 0 法人・個人事業主向け ログイン /会員登録 ご購入前の相談はこちら > 個人 03-4332-9656 法人 03-5294-2041 すべて すべてのカテゴリー パソコン PCパーツ 周辺機器 中古販売 パソコン PCパーツ 周辺機器 中古販売 中古買取 サポート・サービス 法人・個人事業主向け パソコン TOP ■用途・目的から。",
+      "source_url": "https://www.dospara.co.jp/event/info-261216.html",
+      "official_host": "www.dospara.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-18T08:59:32.714692+00:00",
+      "updated_at": "2026-12-18T08:59:32.714692+00:00",
+      "reports": [
+        {
+          "title": "【重要なお知らせ】外部サービス「Yotpo」への不正アクセスによるお客様情報の漏えいの可能性について",
+          "date": "2026-12-16",
+          "source": "【重要なお知らせ】外部サービス「Yotpo」への不正アクセスによるお客様情報の漏えいの可能性について",
+          "issuer": "【重要なお知らせ】外部サービス「Yotpo」への不正アクセスによるお客様情報の漏えいの可能性について",
+          "source_url": "https://www.dospara.co.jp/event/info-261216.html",
+          "canonical_url": "https://www.dospara.co.jp/event/info-261216.html",
+          "official_host": "www.dospara.co.jp",
+          "first_seen_at": "2026-12-18T08:59:32.714692+00:00",
+          "last_seen_at": "2026-12-18T08:59:32.714692+00:00"
+        }
+      ]
+    },
+    {
+      "id": "infobahn-20261218",
+      "event_key": null,
+      "event_scope": "",
+      "name": "Web制作サービス「Studio」への不正アクセスに伴う個人情報漏えいの可能性について（第二報・調査結果のご報告）",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-18T08:58:41.391Z",
+      "status": "official",
+      "source": "株式会社インフォバーン",
+      "issuer": "株式会社インフォバーン",
+      "reported_org": "株式会社インフォバーン",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "Web制作サービス「Studio」への不正アクセスに関する調査結果を公表。インフォバーンに関連するデータが第三者に取得されたかは特定できず、漏えいの可能性について第一報から対象項目・件数に変更なしとした。",
+      "source_url": "https://www.infobahn.co.jp/news/22536",
+      "official_host": "www.infobahn.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-18T08:58:41.391Z",
+      "updated_at": "2026-12-18T08:58:41.391Z",
+      "reports": [
+        {
+          "title": "Web制作サービス「Studio」への不正アクセスに伴う個人情報漏えいの可能性について（第二報・調査結果のご報告）",
+          "date": "2026-12-18",
+          "source": "株式会社インフォバーン",
+          "issuer": "株式会社インフォバーン",
+          "source_url": "https://www.infobahn.co.jp/news/22536",
+          "canonical_url": "https://www.infobahn.co.jp/news/22536",
+          "official_host": "www.infobahn.co.jp",
+          "first_seen_at": "2026-12-18T08:58:41.391Z",
+          "last_seen_at": "2026-12-18T08:58:41.391Z"
+        }
+      ]
+    },
+    {
+      "id": "liveincomfort-20261217",
+      "event_key": null,
+      "event_scope": "",
+      "name": "メール配信サービスへの不正アクセスに関するお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-18T08:58:41.391Z",
+      "status": "official",
+      "source": "株式会社リブインコンフォート",
+      "issuer": "株式会社リブインコンフォート",
+      "reported_org": "株式会社リブインコンフォート",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "メール配信サービスMMDSへの不正アクセスで、メール配信に関連する顧客情報が漏えいした可能性を公表。提供元は情報が漏えいしたものとして扱うと判断。対象顧客の範囲と件数は調査中で、決済情報は含まれない。",
+      "source_url": "https://liveincomfort.co.jp/news/news/9796/",
+      "official_host": "liveincomfort.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-18T08:58:41.391Z",
+      "updated_at": "2026-12-18T08:58:41.391Z",
+      "reports": [
+        {
+          "title": "メール配信サービスへの不正アクセスに関するお詫びとお知らせ",
+          "date": "2026-12-17",
+          "source": "株式会社リブインコンフォート",
+          "issuer": "株式会社リブインコンフォート",
+          "source_url": "https://liveincomfort.co.jp/news/news/9796/",
+          "canonical_url": "https://liveincomfort.co.jp/news/news/9796/",
+          "official_host": "liveincomfort.co.jp",
+          "first_seen_at": "2026-12-18T08:58:41.391Z",
+          "last_seen_at": "2026-12-18T08:58:41.391Z"
+        }
+      ]
+    },
     {
       "id": "963075553a162d8bb3d4",
       "event_key": null,
@@ -23552,87 +23700,15 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
-    },
-    {
-      "id": "infobahn-20261218",
-      "event_key": null,
-      "event_scope": "",
-      "name": "Web制作サービス「Studio」への不正アクセスに伴う個人情報漏えいの可能性について（第二報・調査結果のご報告）",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-12-18",
-      "posted_at": "2026-12-18T08:58:41.391Z",
-      "status": "official",
-      "source": "株式会社インフォバーン",
-      "issuer": "株式会社インフォバーン",
-      "reported_org": "株式会社インフォバーン",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": null,
-      "leaked_records": null,
-      "detail": "Web制作サービス「Studio」への不正アクセスに関する調査結果を公表。インフォバーンに関連するデータが第三者に取得されたかは特定できず、漏えいの可能性について第一報から対象項目・件数に変更なしとした。",
-      "source_url": "https://www.infobahn.co.jp/news/22536",
-      "official_host": "www.infobahn.co.jp",
-      "discovered_from": "official-disclosure",
-      "last_seen_at": "2026-12-18T08:58:41.391Z",
-      "updated_at": "2026-12-18T08:58:41.391Z",
-      "reports": [
-        {
-          "title": "Web制作サービス「Studio」への不正アクセスに伴う個人情報漏えいの可能性について（第二報・調査結果のご報告）",
-          "date": "2026-12-18",
-          "source": "株式会社インフォバーン",
-          "issuer": "株式会社インフォバーン",
-          "source_url": "https://www.infobahn.co.jp/news/22536",
-          "canonical_url": "https://www.infobahn.co.jp/news/22536",
-          "official_host": "www.infobahn.co.jp",
-          "first_seen_at": "2026-12-18T08:58:41.391Z",
-          "last_seen_at": "2026-12-18T08:58:41.391Z"
-        }
-      ]
-    },
-    {
-      "id": "liveincomfort-20261217",
-      "event_key": null,
-      "event_scope": "",
-      "name": "メール配信サービスへの不正アクセスに関するお詫びとお知らせ",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-12-17",
-      "posted_at": "2026-12-18T08:58:41.391Z",
-      "status": "official",
-      "source": "株式会社リブインコンフォート",
-      "issuer": "株式会社リブインコンフォート",
-      "reported_org": "株式会社リブインコンフォート",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": null,
-      "leaked_records": null,
-      "detail": "メール配信サービスMMDSへの不正アクセスで、メール配信に関連する顧客情報が漏えいした可能性を公表。提供元は情報が漏えいしたものとして扱うと判断。対象顧客の範囲と件数は調査中で、決済情報は含まれない。",
-      "source_url": "https://liveincomfort.co.jp/news/news/9796/",
-      "official_host": "liveincomfort.co.jp",
-      "discovered_from": "official-disclosure",
-      "last_seen_at": "2026-12-18T08:58:41.391Z",
-      "updated_at": "2026-12-18T08:58:41.391Z",
-      "reports": [
-        {
-          "title": "メール配信サービスへの不正アクセスに関するお詫びとお知らせ",
-          "date": "2026-12-17",
-          "source": "株式会社リブインコンフォート",
-          "issuer": "株式会社リブインコンフォート",
-          "source_url": "https://liveincomfort.co.jp/news/news/9796/",
-          "canonical_url": "https://liveincomfort.co.jp/news/news/9796/",
-          "official_host": "liveincomfort.co.jp",
-          "first_seen_at": "2026-12-18T08:58:41.391Z",
-          "last_seen_at": "2026-12-18T08:58:41.391Z"
-        }
-      ]
     }
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2413,
-    "official_pages_verified": 3,
-    "new_records": 3,
-    "warnings": []
+    "official_links_found": 2416,
+    "official_pages_verified": 2,
+    "new_records": 2,
+    "warnings": [
+      "www.densan-s.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
+    ]
   }
 }
