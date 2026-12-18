@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:58:17.333Z",
+  "updated_at": "2026-12-18T02:59:14.893166+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,80 @@
     ]
   },
   "incidents": [
+    {
+      "id": "ymfg-20261217-portal",
+      "event_key": null,
+      "event_scope": "",
+      "name": "業務委託先への不正アクセスに伴うスマホポータルアプリの一時停止およびお客さま情報の流出の可能性に関するお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-18T02:58:17.333Z",
+      "status": "official",
+      "source": "山口フィナンシャルグループ・山口銀行・もみじ銀行・北九州銀行",
+      "issuer": "山口フィナンシャルグループ・山口銀行・もみじ銀行・北九州銀行",
+      "reported_org": "山口フィナンシャルグループ・山口銀行・もみじ銀行・北九州銀行",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "委託先のSBIネオバンキングシステムへの不正アクセスにより、山口銀行、もみじ銀行、北九州銀行のスマホポータルアプリ利用者の情報が流出した可能性を公表。12月17日にアプリの全サービスを停止。対象範囲と詳細は調査中。",
+      "source_url": "https://www.kitakyushubank.co.jp/portal/news/assets_news/news_20261217.pdf",
+      "official_host": "www.kitakyushubank.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-18T02:58:17.333Z",
+      "updated_at": "2026-12-18T02:58:17.333Z",
+      "reports": [
+        {
+          "title": "業務委託先への不正アクセスに伴うスマホポータルアプリの一時停止およびお客さま情報の流出の可能性に関するお詫びとお知らせ",
+          "date": "2026-12-17",
+          "source": "山口フィナンシャルグループ・山口銀行・もみじ銀行・北九州銀行",
+          "issuer": "山口フィナンシャルグループ・山口銀行・もみじ銀行・北九州銀行",
+          "source_url": "https://www.kitakyushubank.co.jp/portal/news/assets_news/news_20261217.pdf",
+          "canonical_url": "https://www.kitakyushubank.co.jp/portal/news/assets_news/news_20261217.pdf",
+          "official_host": "www.kitakyushubank.co.jp",
+          "first_seen_at": "2026-12-18T02:58:17.333Z",
+          "last_seen_at": "2026-12-18T02:58:17.333Z"
+        }
+      ]
+    },
+    {
+      "id": "sonybank-20261217",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社ウェブサイトの一部アプリケーションへの不正アクセスによるお客さま情報の漏えいについて",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-18T02:58:17.333Z",
+      "status": "official",
+      "source": "ソニー銀行株式会社",
+      "issuer": "ソニー銀行株式会社",
+      "reported_org": "ソニー銀行株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": 121,
+      "leaked_records": null,
+      "detail": "ウェブサイトの顧客情報照会機能への不正アクセスにより、121名の漢字氏名、住所、店番、口座番号の漏えいを確認。パスワードやデビットカード番号などは含まれず、対象アプリケーションの修正を完了。",
+      "source_url": "https://sonybank.jp/info/2026/1217-02.html",
+      "official_host": "sonybank.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-18T02:58:17.333Z",
+      "updated_at": "2026-12-18T02:58:17.333Z",
+      "reports": [
+        {
+          "title": "当社ウェブサイトの一部アプリケーションへの不正アクセスによるお客さま情報の漏えいについて",
+          "date": "2026-12-17",
+          "source": "ソニー銀行株式会社",
+          "issuer": "ソニー銀行株式会社",
+          "source_url": "https://sonybank.jp/info/2026/1217-02.html",
+          "canonical_url": "https://sonybank.jp/info/2026/1217-02.html",
+          "official_host": "sonybank.jp",
+          "first_seen_at": "2026-12-18T02:58:17.333Z",
+          "last_seen_at": "2026-12-18T02:58:17.333Z"
+        }
+      ]
+    },
     {
       "id": "28256ffc13b11a071624",
       "event_key": null,
@@ -23293,89 +23367,13 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
-    },
-    {
-      "id": "sonybank-20261217",
-      "event_key": null,
-      "event_scope": "",
-      "name": "当社ウェブサイトの一部アプリケーションへの不正アクセスによるお客さま情報の漏えいについて",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-12-17",
-      "posted_at": "2026-12-18T02:58:17.333Z",
-      "status": "official",
-      "source": "ソニー銀行株式会社",
-      "issuer": "ソニー銀行株式会社",
-      "reported_org": "ソニー銀行株式会社",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": 121,
-      "leaked_records": null,
-      "detail": "ウェブサイトの顧客情報照会機能への不正アクセスにより、121名の漢字氏名、住所、店番、口座番号の漏えいを確認。パスワードやデビットカード番号などは含まれず、対象アプリケーションの修正を完了。",
-      "source_url": "https://sonybank.jp/info/2026/1217-02.html",
-      "official_host": "sonybank.jp",
-      "discovered_from": "official-disclosure",
-      "last_seen_at": "2026-12-18T02:58:17.333Z",
-      "updated_at": "2026-12-18T02:58:17.333Z",
-      "reports": [
-        {
-          "title": "当社ウェブサイトの一部アプリケーションへの不正アクセスによるお客さま情報の漏えいについて",
-          "date": "2026-12-17",
-          "source": "ソニー銀行株式会社",
-          "issuer": "ソニー銀行株式会社",
-          "source_url": "https://sonybank.jp/info/2026/1217-02.html",
-          "canonical_url": "https://sonybank.jp/info/2026/1217-02.html",
-          "official_host": "sonybank.jp",
-          "first_seen_at": "2026-12-18T02:58:17.333Z",
-          "last_seen_at": "2026-12-18T02:58:17.333Z"
-        }
-      ]
-    },
-    {
-      "id": "ymfg-20261217-portal",
-      "event_key": null,
-      "event_scope": "",
-      "name": "業務委託先への不正アクセスに伴うスマホポータルアプリの一時停止およびお客さま情報の流出の可能性に関するお詫びとお知らせ",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-12-17",
-      "posted_at": "2026-12-18T02:58:17.333Z",
-      "status": "official",
-      "source": "山口フィナンシャルグループ・山口銀行・もみじ銀行・北九州銀行",
-      "issuer": "山口フィナンシャルグループ・山口銀行・もみじ銀行・北九州銀行",
-      "reported_org": "山口フィナンシャルグループ・山口銀行・もみじ銀行・北九州銀行",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": null,
-      "leaked_records": null,
-      "detail": "委託先のSBIネオバンキングシステムへの不正アクセスにより、山口銀行、もみじ銀行、北九州銀行のスマホポータルアプリ利用者の情報が流出した可能性を公表。12月17日にアプリの全サービスを停止。対象範囲と詳細は調査中。",
-      "source_url": "https://www.kitakyushubank.co.jp/portal/news/assets_news/news_20261217.pdf",
-      "official_host": "www.kitakyushubank.co.jp",
-      "discovered_from": "official-disclosure",
-      "last_seen_at": "2026-12-18T02:58:17.333Z",
-      "updated_at": "2026-12-18T02:58:17.333Z",
-      "reports": [
-        {
-          "title": "業務委託先への不正アクセスに伴うスマホポータルアプリの一時停止およびお客さま情報の流出の可能性に関するお詫びとお知らせ",
-          "date": "2026-12-17",
-          "source": "山口フィナンシャルグループ・山口銀行・もみじ銀行・北九州銀行",
-          "issuer": "山口フィナンシャルグループ・山口銀行・もみじ銀行・北九州銀行",
-          "source_url": "https://www.kitakyushubank.co.jp/portal/news/assets_news/news_20261217.pdf",
-          "canonical_url": "https://www.kitakyushubank.co.jp/portal/news/assets_news/news_20261217.pdf",
-          "official_host": "www.kitakyushubank.co.jp",
-          "first_seen_at": "2026-12-18T02:58:17.333Z",
-          "last_seen_at": "2026-12-18T02:58:17.333Z"
-        }
-      ]
     }
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2407,
-    "official_pages_verified": 1,
-    "new_records": 1,
-    "warnings": [
-      "www.densan-s.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
-    ]
+    "official_pages_verified": 0,
+    "new_records": 0,
+    "warnings": []
   }
 }
