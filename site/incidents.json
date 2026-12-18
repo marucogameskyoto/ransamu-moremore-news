@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:09:22.243560+00:00",
+  "updated_at": "2026-12-18T17:42:19.020983+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,117 @@
     ]
   },
   "incidents": [
+    {
+      "id": "a0cb35e9ed4b9ecca0ca",
+      "event_key": null,
+      "event_scope": "",
+      "name": "第2弾マイナポイント事業の事業ポータルへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第1報） | 一般社団法人キャッシュレス推進協議会",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-18T17:42:19.020983+00:00",
+      "status": "official",
+      "source": "第2弾マイナポイント事業の事業ポータルへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第1報） | 一般社団法人キャッシュレス推進協議会",
+      "issuer": "第2弾マイナポイント事業の事業ポータルへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第1報） | 一般社団法人キャッシュレス推進協議会",
+      "reported_org": "第2弾マイナポイント事業の事業ポータルへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第1報） | 一般社団法人キャッシュレス推進協議会",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "（２）漏えいの可能性がある個人情報 第2弾マイナポイント事業および自治体マイナポイント事業において事務手続きのために事業ポータルを通じて提出される各種ファイルのうち個人情報を含む可能性があるファイル：163,808件 各種ファイルの中には、決済サービスID※の情報が最大74,472件含まれております ※決済サービスIDは、各決済サービスにおいて、マイナポイントの付与先として利用者を識別する番号です。",
+      "source_url": "https://paymentsjapan.or.jp/important-notice/20261218",
+      "official_host": "paymentsjapan.or.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-18T17:42:19.020983+00:00",
+      "updated_at": "2026-12-18T17:42:19.020983+00:00",
+      "reports": [
+        {
+          "title": "第2弾マイナポイント事業の事業ポータルへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第1報） | 一般社団法人キャッシュレス推進協議会",
+          "date": "2026-12-18",
+          "source": "第2弾マイナポイント事業の事業ポータルへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第1報） | 一般社団法人キャッシュレス推進協議会",
+          "issuer": "第2弾マイナポイント事業の事業ポータルへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第1報） | 一般社団法人キャッシュレス推進協議会",
+          "source_url": "https://paymentsjapan.or.jp/important-notice/20261218",
+          "canonical_url": "https://paymentsjapan.or.jp/important-notice/20261218",
+          "official_host": "paymentsjapan.or.jp",
+          "first_seen_at": "2026-12-18T17:42:19.020983+00:00",
+          "last_seen_at": "2026-12-18T17:42:19.020983+00:00"
+        }
+      ]
+    },
+    {
+      "id": "49e599788d3b6df2687e",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社委託先bravesoft社への不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-18T17:42:19.020983+00:00",
+      "status": "official",
+      "source": "当社委託先bravesoft社への不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ",
+      "issuer": "当社委託先bravesoft社への不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ",
+      "reported_org": "当社委託先bravesoft社への不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 12887,
+      "detail": "本件不正アクセスにより、「eventos」に保存していた本イベント参加者の個人情報が外部に漏えいしたことを、2026年12月11日に確認しました。bravesoft社は調査の結果、2026年12月10日に本件不正アクセスによる情報漏えいを確認し、当社は2026年12月11日に委託先を通じて、bravesoft社から本件不正アクセスに関する通知を受領しました。",
+      "source_url": "https://www.kddi.com/important-news/20261217",
+      "official_host": "www.kddi.com",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-18T17:42:19.020983+00:00",
+      "updated_at": "2026-12-18T17:42:19.020983+00:00",
+      "reports": [
+        {
+          "title": "当社委託先bravesoft社への不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ",
+          "date": "2026-12-18",
+          "source": "当社委託先bravesoft社への不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ",
+          "issuer": "当社委託先bravesoft社への不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ",
+          "source_url": "https://www.kddi.com/important-news/20261217",
+          "canonical_url": "https://www.kddi.com/important-news/20261217",
+          "official_host": "www.kddi.com",
+          "first_seen_at": "2026-12-18T17:42:19.020983+00:00",
+          "last_seen_at": "2026-12-18T17:42:19.020983+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cf27dbd27d4700bcdc42",
+      "event_key": null,
+      "event_scope": "",
+      "name": "お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について | 株式会社メルカリ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-18T17:42:19.020983+00:00",
+      "status": "official",
+      "source": "お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について | 株式会社メルカリ",
+      "issuer": "お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について | 株式会社メルカリ",
+      "reported_org": "お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について | 株式会社メルカリ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について | 株式会社メルカリ EN 日本語 About 会社情報 会社情報 私たちについて 会社概要 経営陣紹介 Press 最新のお知らせ 最新のお知らせ お知らせ / プレスリリース プレスキット Safety 安心・安全な取引のために マーケットプレイスの基本原則 私たちがつくりたいマーケットプレイス セキュリティ メルカリグループのセキュリティ アカウントの安全性 セキュリティの取組み メルカリグループの情報セキュリティポリシー 脆弱。",
+      "source_url": "https://about.mercari.com/press/news/articles/20261218_incidentreport",
+      "official_host": "about.mercari.com",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-18T17:42:19.020983+00:00",
+      "updated_at": "2026-12-18T17:42:19.020983+00:00",
+      "reports": [
+        {
+          "title": "お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について | 株式会社メルカリ",
+          "date": "2026-12-18",
+          "source": "お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について | 株式会社メルカリ",
+          "issuer": "お客さまのサービスのご利用状態に関する確認・管理記録の情報流出の可能性について | 株式会社メルカリ",
+          "source_url": "https://about.mercari.com/press/news/articles/20261218_incidentreport",
+          "canonical_url": "https://about.mercari.com/press/news/articles/20261218_incidentreport",
+          "official_host": "about.mercari.com",
+          "first_seen_at": "2026-12-18T17:42:19.020983+00:00",
+          "last_seen_at": "2026-12-18T17:42:19.020983+00:00"
+        }
+      ]
+    },
     {
       "id": "3b312da39716741f4d24",
       "event_key": null,
@@ -23741,9 +23852,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2416,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_links_found": 2425,
+    "official_pages_verified": 3,
+    "new_records": 3,
     "warnings": []
   }
 }
