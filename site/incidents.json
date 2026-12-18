@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:59:14.893166+00:00",
+  "updated_at": "2026-12-18T05:56:53.745Z",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -23367,6 +23367,80 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
+    },
+    {
+      "id": "meikonet-20261218-japany",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-18T05:56:53.745Z",
+      "status": "official",
+      "source": "株式会社明光ネットワークジャパン",
+      "issuer": "株式会社明光ネットワークジャパン",
+      "reported_org": "株式会社明光ネットワークジャパン",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": 30085,
+      "leaked_records": null,
+      "detail": "子会社の日本語学習ツール「Japany」のWebサーバーに不正アクセスが発生。氏名、メールアドレス、学習履歴などが漏えいした可能性を否定できないと公表。対象は無効アカウントを含む最大30,085名。外部へのデータ送信の痕跡は現時点で確認されておらず、調査を継続。",
+      "source_url": "https://www.meikonet.co.jp/ja/ir/ir-news/auto_20261218599331/pdfFile.pdf",
+      "official_host": "www.meikonet.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-18T05:56:53.745Z",
+      "updated_at": "2026-12-18T05:56:53.745Z",
+      "reports": [
+        {
+          "title": "当社連結子会社における不正アクセスによる個人情報漏えいに関するお知らせ",
+          "date": "2026-12-18",
+          "source": "株式会社明光ネットワークジャパン",
+          "issuer": "株式会社明光ネットワークジャパン",
+          "source_url": "https://www.meikonet.co.jp/ja/ir/ir-news/auto_20261218599331/pdfFile.pdf",
+          "canonical_url": "https://www.meikonet.co.jp/ja/ir/ir-news/auto_20261218599331/pdfFile.pdf",
+          "official_host": "www.meikonet.co.jp",
+          "first_seen_at": "2026-12-18T05:56:53.745Z",
+          "last_seen_at": "2026-12-18T05:56:53.745Z"
+        }
+      ]
+    },
+    {
+      "id": "bsasahi-20261217",
+      "event_key": null,
+      "event_scope": "",
+      "name": "個人情報漏洩の可能性に関するお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-18T05:56:53.745Z",
+      "status": "official",
+      "source": "株式会社BS朝日",
+      "issuer": "株式会社BS朝日",
+      "reported_org": "株式会社BS朝日",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "テレビ朝日への不正アクセスにより、同社に管理を委託していたBS朝日の個人情報の一部が漏えいした可能性を12月14日に覚知。関係機関に報告済みで、影響範囲を調査中。",
+      "source_url": "https://www.bs-asahi.co.jp/wp-content/uploads/2026/12/dfd83da14279b308504db9c57c9ce3ef.pdf",
+      "official_host": "www.bs-asahi.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-18T05:56:53.745Z",
+      "updated_at": "2026-12-18T05:56:53.745Z",
+      "reports": [
+        {
+          "title": "個人情報漏洩の可能性に関するお知らせ",
+          "date": "2026-12-17",
+          "source": "株式会社BS朝日",
+          "issuer": "株式会社BS朝日",
+          "source_url": "https://www.bs-asahi.co.jp/wp-content/uploads/2026/12/dfd83da14279b308504db9c57c9ce3ef.pdf",
+          "canonical_url": "https://www.bs-asahi.co.jp/wp-content/uploads/2026/12/dfd83da14279b308504db9c57c9ce3ef.pdf",
+          "official_host": "www.bs-asahi.co.jp",
+          "first_seen_at": "2026-12-18T05:56:53.745Z",
+          "last_seen_at": "2026-12-18T05:56:53.745Z"
+        }
+      ]
     }
   ],
   "discovery_summary": {
