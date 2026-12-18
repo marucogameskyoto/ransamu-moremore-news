@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:03:19.138390+00:00",
+  "updated_at": "2026-12-18T02:17:42.785923+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,43 @@
     ]
   },
   "incidents": [
+    {
+      "id": "28256ffc13b11a071624",
+      "event_key": null,
+      "event_scope": "",
+      "name": "オンラインショッピングサービスへの不正アクセスによるお客様の個人情報流出に関するお詫びとお知らせ | 株式会社コナミデジタルエンタテインメント",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-18T02:17:42.785923+00:00",
+      "status": "official",
+      "source": "オンラインショッピングサービスへの不正アクセスによるお客様の個人情報流出に関するお詫びとお知らせ | 株式会社コナミデジタルエンタテインメント",
+      "issuer": "オンラインショッピングサービスへの不正アクセスによるお客様の個人情報流出に関するお詫びとお知らせ | 株式会社コナミデジタルエンタテインメント",
+      "reported_org": "オンラインショッピングサービスへの不正アクセスによるお客様の個人情報流出に関するお詫びとお知らせ | 株式会社コナミデジタルエンタテインメント",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "オンラインショッピングサービスへの不正アクセスによるお客様の個人情報流出に関するお詫びとお知らせ | 株式会社コナミデジタルエンタテインメント コナミ 商品・サービス情報サイト KONAMI SITES 株式会社コナミデジタルエンタテインメント 企業情報 ニュース 採用情報 商品・サービス情報 オンラインショッピングサービスへの不正アクセスによる お客様の個人情報流出に関するお詫びとお知らせ 2026年12月17日 19:30 株式会社コナミデジタルエンタテインメント 弊社が提供するオンラインショッピングサービス。",
+      "source_url": "https://www.konami.com/games/corporate/ja/news/notice/20261217",
+      "official_host": "www.konami.com",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-18T02:17:42.785923+00:00",
+      "updated_at": "2026-12-18T02:17:42.785923+00:00",
+      "reports": [
+        {
+          "title": "オンラインショッピングサービスへの不正アクセスによるお客様の個人情報流出に関するお詫びとお知らせ | 株式会社コナミデジタルエンタテインメント",
+          "date": "2026-12-17",
+          "source": "オンラインショッピングサービスへの不正アクセスによるお客様の個人情報流出に関するお詫びとお知らせ | 株式会社コナミデジタルエンタテインメント",
+          "issuer": "オンラインショッピングサービスへの不正アクセスによるお客様の個人情報流出に関するお詫びとお知らせ | 株式会社コナミデジタルエンタテインメント",
+          "source_url": "https://www.konami.com/games/corporate/ja/news/notice/20261217",
+          "canonical_url": "https://www.konami.com/games/corporate/ja/news/notice/20261217",
+          "official_host": "www.konami.com",
+          "first_seen_at": "2026-12-18T02:17:42.785923+00:00",
+          "last_seen_at": "2026-12-18T02:17:42.785923+00:00"
+        }
+      ]
+    },
     {
       "id": "sbineobanking-20261217",
       "event_key": null,
@@ -23259,13 +23296,12 @@
     }
   ],
   "discovery_summary": {
-    "roundup_pages_succeeded": 6,
-    "official_links_found": 2400,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "roundup_pages_succeeded": 7,
+    "official_links_found": 2407,
+    "official_pages_verified": 1,
+    "new_records": 1,
     "warnings": [
-      "Unitis 情報漏えい事案まとめ: HTTPError: HTTP Error 429: Too Many Requests",
-      "www.seagaia.co.jp: ValueError: Redirect left the source host"
+      "www.densan-s.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
   }
 }
