@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:30:39.861273+00:00",
+  "updated_at": "2026-12-18T10:09:22.243560+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -23740,12 +23740,10 @@
     }
   ],
   "discovery_summary": {
-    "roundup_pages_succeeded": 6,
+    "roundup_pages_succeeded": 7,
     "official_links_found": 2416,
-    "official_pages_verified": 1,
-    "new_records": 1,
-    "warnings": [
-      "ScanNetSecurity（発見用）: TimeoutError: The read operation timed out"
-    ]
+    "official_pages_verified": 0,
+    "new_records": 0,
+    "warnings": []
   }
 }
