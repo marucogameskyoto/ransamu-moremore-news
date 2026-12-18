@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:57:36.148239+00:00",
+  "updated_at": "2026-12-18T08:58:41.391Z",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -23552,6 +23552,80 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
+    },
+    {
+      "id": "infobahn-20261218",
+      "event_key": null,
+      "event_scope": "",
+      "name": "Web制作サービス「Studio」への不正アクセスに伴う個人情報漏えいの可能性について（第二報・調査結果のご報告）",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-18T08:58:41.391Z",
+      "status": "official",
+      "source": "株式会社インフォバーン",
+      "issuer": "株式会社インフォバーン",
+      "reported_org": "株式会社インフォバーン",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "Web制作サービス「Studio」への不正アクセスに関する調査結果を公表。インフォバーンに関連するデータが第三者に取得されたかは特定できず、漏えいの可能性について第一報から対象項目・件数に変更なしとした。",
+      "source_url": "https://www.infobahn.co.jp/news/22536",
+      "official_host": "www.infobahn.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-18T08:58:41.391Z",
+      "updated_at": "2026-12-18T08:58:41.391Z",
+      "reports": [
+        {
+          "title": "Web制作サービス「Studio」への不正アクセスに伴う個人情報漏えいの可能性について（第二報・調査結果のご報告）",
+          "date": "2026-12-18",
+          "source": "株式会社インフォバーン",
+          "issuer": "株式会社インフォバーン",
+          "source_url": "https://www.infobahn.co.jp/news/22536",
+          "canonical_url": "https://www.infobahn.co.jp/news/22536",
+          "official_host": "www.infobahn.co.jp",
+          "first_seen_at": "2026-12-18T08:58:41.391Z",
+          "last_seen_at": "2026-12-18T08:58:41.391Z"
+        }
+      ]
+    },
+    {
+      "id": "liveincomfort-20261217",
+      "event_key": null,
+      "event_scope": "",
+      "name": "メール配信サービスへの不正アクセスに関するお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-18T08:58:41.391Z",
+      "status": "official",
+      "source": "株式会社リブインコンフォート",
+      "issuer": "株式会社リブインコンフォート",
+      "reported_org": "株式会社リブインコンフォート",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "メール配信サービスMMDSへの不正アクセスで、メール配信に関連する顧客情報が漏えいした可能性を公表。提供元は情報が漏えいしたものとして扱うと判断。対象顧客の範囲と件数は調査中で、決済情報は含まれない。",
+      "source_url": "https://liveincomfort.co.jp/news/news/9796/",
+      "official_host": "liveincomfort.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-18T08:58:41.391Z",
+      "updated_at": "2026-12-18T08:58:41.391Z",
+      "reports": [
+        {
+          "title": "メール配信サービスへの不正アクセスに関するお詫びとお知らせ",
+          "date": "2026-12-17",
+          "source": "株式会社リブインコンフォート",
+          "issuer": "株式会社リブインコンフォート",
+          "source_url": "https://liveincomfort.co.jp/news/news/9796/",
+          "canonical_url": "https://liveincomfort.co.jp/news/news/9796/",
+          "official_host": "liveincomfort.co.jp",
+          "first_seen_at": "2026-12-18T08:58:41.391Z",
+          "last_seen_at": "2026-12-18T08:58:41.391Z"
+        }
+      ]
     }
   ],
   "discovery_summary": {
