@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:12:45.007288+00:00",
+  "updated_at": "2026-12-19T09:08:42.075411+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,43 @@
     ]
   },
   "incidents": [
+    {
+      "id": "b1151cc3def274b01886",
+      "event_key": null,
+      "event_scope": "",
+      "name": "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ <br/>（第三報） | お知らせ一覧 | 大崎電気工業株式会社",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-11-25",
+      "posted_at": "2026-12-19T09:08:42.075411+00:00",
+      "status": "official",
+      "source": "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ <br/>（第三報） | お知らせ一覧 | 大崎電気工業株式会社",
+      "issuer": "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ <br/>（第三報） | お知らせ一覧 | 大崎電気工業株式会社",
+      "reported_org": "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ <br/>（第三報） | お知らせ一覧 | 大崎電気工業株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "（2） 情報漏えい ： 社内システムから外部にデータが送信された事実を確認 しております。（4） グループ会社 ： 大崎電気システムズ株式会社に対する不正アクセスを確認 しました。",
+      "source_url": "https://www.osaki.co.jp/ja/notice/20261125.html",
+      "official_host": "www.osaki.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-19T09:08:42.075411+00:00",
+      "updated_at": "2026-12-19T09:08:42.075411+00:00",
+      "reports": [
+        {
+          "title": "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ <br/>（第三報） | お知らせ一覧 | 大崎電気工業株式会社",
+          "date": "2026-11-25",
+          "source": "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ <br/>（第三報） | お知らせ一覧 | 大崎電気工業株式会社",
+          "issuer": "ランサムウェアによるサイバー攻撃に伴う生産停止に関するお知らせ <br/>（第三報） | お知らせ一覧 | 大崎電気工業株式会社",
+          "source_url": "https://www.osaki.co.jp/ja/notice/20261125.html",
+          "canonical_url": "https://www.osaki.co.jp/ja/notice/20261125.html",
+          "official_host": "www.osaki.co.jp",
+          "first_seen_at": "2026-12-19T09:08:42.075411+00:00",
+          "last_seen_at": "2026-12-19T09:08:42.075411+00:00"
+        }
+      ]
+    },
     {
       "id": "74ece03bdb259393769f",
       "event_key": null,
@@ -24345,8 +24382,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2443,
-    "official_pages_verified": 3,
-    "new_records": 3,
+    "official_pages_verified": 1,
+    "new_records": 1,
     "warnings": [
       "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
