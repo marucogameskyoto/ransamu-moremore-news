@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:58:38.711190+00:00",
+  "updated_at": "2026-12-19T15:11:01.243435+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -24456,8 +24456,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2447,
-    "official_pages_verified": 2,
-    "new_records": 2,
+    "official_pages_verified": 0,
+    "new_records": 0,
     "warnings": [
       "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
