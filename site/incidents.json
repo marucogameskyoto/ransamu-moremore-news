@@ -1,12 +1,13 @@
 {
-  "updated_at": "2026-12-18T17:42:19.020983+00:00",
+  "updated_at": "2026-12-19T02:07:08.398551+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
-    "sources_succeeded": 3,
+    "sources_succeeded": 2,
     "new_records": 0,
     "warnings": [
       "日本酒類販売株式会社: robots.txt disallows this URL",
+      "ワシントンホテル株式会社: robots.txt disallows this URL",
       "株式会社日本資産総研: robots.txt disallows this URL",
       "長野都市ガス株式会社: robots.txt disallows this URL",
       "クリプトン・フューチャー・メディア株式会社: robots.txt disallows this URL",
@@ -14,6 +15,228 @@
     ]
   },
   "incidents": [
+    {
+      "id": "985e335413fcd9a3a9b0",
+      "event_key": null,
+      "event_scope": "",
+      "name": "業務委託先への不正アクセスに伴う情報漏えいについて",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "日付不明",
+      "posted_at": "2026-12-19T02:07:08.398551+00:00",
+      "status": "official",
+      "source": "業務委託先への不正アクセスに伴う情報漏えいについて",
+      "issuer": "業務委託先への不正アクセスに伴う情報漏えいについて",
+      "reported_org": "業務委託先への不正アクセスに伴う情報漏えいについて",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "２０２６年１１月９日 三井住友海上火災保険株式会社 業務委託先への不正アクセスに伴う情報漏えいについて ＭＳ＆ＡＤインシュアランス グループの三井住友海上火災保険株式会社（社長： 海山 裕）は、 一部の 自動車保険 のロードサービス 業務等 を委託する株式会社プレステージ・コアソリューション （以下「ＰＣＳ社」）が不正アクセス被害に遭い※、当社のお客さま情報が漏えいしたとの報告を受けた ため、お知らせいたします。",
+      "source_url": "https://www.ms-ins.com/news/fy2026/pdf/1109_1.pdf",
+      "official_host": "www.ms-ins.com",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-19T02:07:08.398551+00:00",
+      "updated_at": "2026-12-19T02:07:08.398551+00:00",
+      "reports": [
+        {
+          "title": "業務委託先への不正アクセスに伴う情報漏えいについて",
+          "date": "日付不明",
+          "source": "業務委託先への不正アクセスに伴う情報漏えいについて",
+          "issuer": "業務委託先への不正アクセスに伴う情報漏えいについて",
+          "source_url": "https://www.ms-ins.com/news/fy2026/pdf/1109_1.pdf",
+          "canonical_url": "https://www.ms-ins.com/news/fy2026/pdf/1109_1.pdf",
+          "official_host": "www.ms-ins.com",
+          "first_seen_at": "2026-12-19T02:07:08.398551+00:00",
+          "last_seen_at": "2026-12-19T02:07:08.398551+00:00"
+        }
+      ]
+    },
+    {
+      "id": "757b71312d6cd11a3fcd",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【第4報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-19",
+      "posted_at": "2026-12-19T02:07:08.398551+00:00",
+      "status": "official",
+      "source": "【第4報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
+      "issuer": "【第4報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
+      "reported_org": "【第4報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "第3報（ 【第3報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ ）の「本件の影響を受けたサービス」の記載を、サービス名と対象のお客様数が分かる形に更新したものです。お客様へのお願いを含む詳細は、「 【第4報】MMDS 不正アクセスに伴う個人情報漏洩について 」をご確認ください。",
+      "source_url": "https://nhn-techorus.com/support/detail/2026_1218_1",
+      "official_host": "nhn-techorus.com",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-19T02:07:08.398551+00:00",
+      "updated_at": "2026-12-19T02:07:08.398551+00:00",
+      "reports": [
+        {
+          "title": "【第4報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
+          "date": "2026-12-19",
+          "source": "【第4報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
+          "issuer": "【第4報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ | サポート | NHN テコラス",
+          "source_url": "https://nhn-techorus.com/support/detail/2026_1218_1",
+          "canonical_url": "https://nhn-techorus.com/support/detail/2026_1218_1",
+          "official_host": "nhn-techorus.com",
+          "first_seen_at": "2026-12-19T02:07:08.398551+00:00",
+          "last_seen_at": "2026-12-19T02:07:08.398551+00:00"
+        }
+      ]
+    },
+    {
+      "id": "71f254bec18180d27593",
+      "event_key": null,
+      "event_scope": "",
+      "name": "港区ホームページ／港区「バースデーサポート事業」の委託先への 不正アクセスについて",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-19T02:07:08.398551+00:00",
+      "status": "official",
+      "source": "港区ホームページ／港区「バースデーサポート事業」の委託先への 不正アクセスについて",
+      "issuer": "港区ホームページ／港区「バースデーサポート事業」の委託先への 不正アクセスについて",
+      "reported_org": "港区ホームページ／港区「バースデーサポート事業」の委託先への 不正アクセスについて",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "港区のバースデーサポート事業の対象者への影響等の詳細については、現在、委託事業者において調査を進めているところですが、今回の不正アクセスによる、個人情報の不正閲覧・漏えいやＱＵＯカードＰａｙ以外の電子クーポンへの影響は確認されておりません。経過 令和8年12月11日及び12日 株式会社ベネフィット・ワンの管理システムに対し、システムの脆弱性を悪用した第三者による不正アクセスが発生し、同システムで管理していた金券コードを含む情報の一部が外部に流出したことが判明しました。",
+      "source_url": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202612/20261218.html",
+      "official_host": "www.city.minato.tokyo.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-19T02:07:08.398551+00:00",
+      "updated_at": "2026-12-19T02:07:08.398551+00:00",
+      "reports": [
+        {
+          "title": "港区ホームページ／港区「バースデーサポート事業」の委託先への 不正アクセスについて",
+          "date": "2026-12-18",
+          "source": "港区ホームページ／港区「バースデーサポート事業」の委託先への 不正アクセスについて",
+          "issuer": "港区ホームページ／港区「バースデーサポート事業」の委託先への 不正アクセスについて",
+          "source_url": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202612/20261218.html",
+          "canonical_url": "https://www.city.minato.tokyo.jp/houdou/kuse/koho/press/202612/20261218.html",
+          "official_host": "www.city.minato.tokyo.jp",
+          "first_seen_at": "2026-12-19T02:07:08.398551+00:00",
+          "last_seen_at": "2026-12-19T02:07:08.398551+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bd9f636b53cb4d3c55b4",
+      "event_key": null,
+      "event_scope": "",
+      "name": "弊社サービスへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第1報） | 株式会社ジモティー",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-19T02:07:08.398551+00:00",
+      "status": "official",
+      "source": "弊社サービスへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第1報） | 株式会社ジモティー",
+      "issuer": "弊社サービスへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第1報） | 株式会社ジモティー",
+      "reported_org": "弊社サービスへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第1報） | 株式会社ジモティー",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "このたび、弊社運営サービス「ジモティー」の一部機能に対し、第三者による不正アクセスが行われ、お客様の個人情報の一部が外部に漏えいしたことが判明いたしました。２．漏えいした情報 現時点での調査において、以下の情報が漏えいしたことを確認しています。",
+      "source_url": "https://jmty.co.jp/archives/27260/news_release",
+      "official_host": "jmty.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-19T02:07:08.398551+00:00",
+      "updated_at": "2026-12-19T02:07:08.398551+00:00",
+      "reports": [
+        {
+          "title": "弊社サービスへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第1報） | 株式会社ジモティー",
+          "date": "2026-12-18",
+          "source": "弊社サービスへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第1報） | 株式会社ジモティー",
+          "issuer": "弊社サービスへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第1報） | 株式会社ジモティー",
+          "source_url": "https://jmty.co.jp/archives/27260/news_release",
+          "canonical_url": "https://jmty.co.jp/archives/27260/news_release",
+          "official_host": "jmty.co.jp",
+          "first_seen_at": "2026-12-19T02:07:08.398551+00:00",
+          "last_seen_at": "2026-12-19T02:07:08.398551+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d274f226709478296acd",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開のお知らせ（2026年12月19日 10:00時点）｜[2026/12/17]｜ドメイン取るならお名前.com",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-19T02:07:08.398551+00:00",
+      "status": "official",
+      "source": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開のお知らせ（2026年12月19日 10:00時点）｜[2026/12/17]｜ドメイン取るならお名前.com",
+      "issuer": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開のお知らせ（2026年12月19日 10:00時点）｜[2026/12/17]｜ドメイン取るならお名前.com",
+      "reported_org": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開のお知らせ（2026年12月19日 10:00時点）｜[2026/12/17]｜ドメイン取るならお名前.com",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026年12月12日（土）19時50分頃、当社が提供するレンタルサーバーサービスにおいて、 第三者による不正アクセスが発生し、被害の拡大防止および影響範囲の特定のため、 12月13日（日）13時20分頃より対象サービスを停止しておりましたが、 以下のとおり、サービスを順次再開してまいります。",
+      "source_url": "https://www.onamae.com/news/article/11718",
+      "official_host": "www.onamae.com",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-19T02:07:08.398551+00:00",
+      "updated_at": "2026-12-19T02:07:08.398551+00:00",
+      "reports": [
+        {
+          "title": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開のお知らせ（2026年12月19日 10:00時点）｜[2026/12/17]｜ドメイン取るならお名前.com",
+          "date": "2026-12-17",
+          "source": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開のお知らせ（2026年12月19日 10:00時点）｜[2026/12/17]｜ドメイン取るならお名前.com",
+          "issuer": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開のお知らせ（2026年12月19日 10:00時点）｜[2026/12/17]｜ドメイン取るならお名前.com",
+          "source_url": "https://www.onamae.com/news/article/11718",
+          "canonical_url": "https://www.onamae.com/news/article/11718",
+          "official_host": "www.onamae.com",
+          "first_seen_at": "2026-12-19T02:07:08.398551+00:00",
+          "last_seen_at": "2026-12-19T02:07:08.398551+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5104d62f428708430605",
+      "event_key": null,
+      "event_scope": "",
+      "name": "ニュースリリース | PROTO CORPORATION – 循環経済を創造する",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-11-30",
+      "posted_at": "2026-12-19T02:07:08.398551+00:00",
+      "status": "official",
+      "source": "ニュースリリース | PROTO CORPORATION – 循環経済を創造する",
+      "issuer": "ニュースリリース | PROTO CORPORATION – 循環経済を創造する",
+      "reported_org": "ニュースリリース | PROTO CORPORATION – 循環経済を創造する",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "◆経緯および概要 2026年10月29日、本件委託先が運用するロードサービス等に使用される受付・手配システムにおいて、第三者による不正アクセスが検知され、保存されていた情報の一部が外部に持ち出されたことが確認されました。◆漏えいしたおそれのある個人情報と範囲 本件委託先の調査及び報告によると、影響を受けたと現時点で判明している対象人数は233名となり、以下のお客様の情報が漏えいした可能性があります。",
+      "source_url": "https://www.proto-g.co.jp/news/8693",
+      "official_host": "www.proto-g.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-19T02:07:08.398551+00:00",
+      "updated_at": "2026-12-19T02:07:08.398551+00:00",
+      "reports": [
+        {
+          "title": "ニュースリリース | PROTO CORPORATION – 循環経済を創造する",
+          "date": "2026-11-30",
+          "source": "ニュースリリース | PROTO CORPORATION – 循環経済を創造する",
+          "issuer": "ニュースリリース | PROTO CORPORATION – 循環経済を創造する",
+          "source_url": "https://www.proto-g.co.jp/news/8693",
+          "canonical_url": "https://www.proto-g.co.jp/news/8693",
+          "official_host": "www.proto-g.co.jp",
+          "first_seen_at": "2026-12-19T02:07:08.398551+00:00",
+          "last_seen_at": "2026-12-19T02:07:08.398551+00:00"
+        }
+      ]
+    },
     {
       "id": "a0cb35e9ed4b9ecca0ca",
       "event_key": null,
@@ -23852,9 +24075,11 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2425,
-    "official_pages_verified": 3,
-    "new_records": 3,
-    "warnings": []
+    "official_links_found": 2443,
+    "official_pages_verified": 6,
+    "new_records": 6,
+    "warnings": [
+      "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm"
+    ]
   }
 }
