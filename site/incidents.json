@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:08:42.075411+00:00",
+  "updated_at": "2026-12-19T14:58:38.711190+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,80 @@
     ]
   },
   "incidents": [
+    {
+      "id": "e78301f4e3711efc9ef2",
+      "event_key": null,
+      "event_scope": "",
+      "name": "不正アクセスによる個人情報漏洩の可能性について（速報）",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-19T14:58:38.711190+00:00",
+      "status": "official",
+      "source": "不正アクセスによる個人情報漏洩の可能性について（速報）",
+      "issuer": "不正アクセスによる個人情報漏洩の可能性について（速報）",
+      "reported_org": "不正アクセスによる個人情報漏洩の可能性について（速報）",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026 年 12 月 18 日 各 位 代表取締役 塚本 由紀 不正アクセスによる個人情報漏洩の可能性について（速報） この度、当社が管理する会員管理サーバにおきまして、 第三者による不正アクセスが発生し、 個人情報が 漏洩した可能性があることを確認いたしました。3. 原因および影響範囲の調査 不正アクセスの侵入経路や原因、漏洩した情報の範囲、お客様への影響について調査を進めていま す。",
+      "source_url": "https://www.impressholdings.com/pdf.php?neid=950",
+      "official_host": "www.impressholdings.com",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-19T14:58:38.711190+00:00",
+      "updated_at": "2026-12-19T14:58:38.711190+00:00",
+      "reports": [
+        {
+          "title": "不正アクセスによる個人情報漏洩の可能性について（速報）",
+          "date": "2026-12-18",
+          "source": "不正アクセスによる個人情報漏洩の可能性について（速報）",
+          "issuer": "不正アクセスによる個人情報漏洩の可能性について（速報）",
+          "source_url": "https://www.impressholdings.com/pdf.php?neid=950",
+          "canonical_url": "https://www.impressholdings.com/pdf.php?neid=950",
+          "official_host": "www.impressholdings.com",
+          "first_seen_at": "2026-12-19T14:58:38.711190+00:00",
+          "last_seen_at": "2026-12-19T14:58:38.711190+00:00"
+        }
+      ]
+    },
+    {
+      "id": "15e159e9ad6a71f42cc4",
+      "event_key": null,
+      "event_scope": "",
+      "name": "majica不正アクセスに関する個人情報漏えいのお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-19T14:58:38.711190+00:00",
+      "status": "official",
+      "source": "majica不正アクセスに関する個人情報漏えいのお詫びとお知らせ",
+      "issuer": "majica不正アクセスに関する個人情報漏えいのお詫びとお知らせ",
+      "reported_org": "majica不正アクセスに関する個人情報漏えいのお詫びとお知らせ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "公式発表ページで不正アクセスまたは情報漏えいに関する事案を公表。",
+      "source_url": "https://www.majica-net.com/info_management_pdf/20261218183514_notice.pdf",
+      "official_host": "www.majica-net.com",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-19T14:58:38.711190+00:00",
+      "updated_at": "2026-12-19T14:58:38.711190+00:00",
+      "reports": [
+        {
+          "title": "majica不正アクセスに関する個人情報漏えいのお詫びとお知らせ",
+          "date": "2026-12-18",
+          "source": "majica不正アクセスに関する個人情報漏えいのお詫びとお知らせ",
+          "issuer": "majica不正アクセスに関する個人情報漏えいのお詫びとお知らせ",
+          "source_url": "https://www.majica-net.com/info_management_pdf/20261218183514_notice.pdf",
+          "canonical_url": "https://www.majica-net.com/info_management_pdf/20261218183514_notice.pdf",
+          "official_host": "www.majica-net.com",
+          "first_seen_at": "2026-12-19T14:58:38.711190+00:00",
+          "last_seen_at": "2026-12-19T14:58:38.711190+00:00"
+        }
+      ]
+    },
     {
       "id": "b1151cc3def274b01886",
       "event_key": null,
@@ -24381,9 +24455,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2443,
-    "official_pages_verified": 1,
-    "new_records": 1,
+    "official_links_found": 2447,
+    "official_pages_verified": 2,
+    "new_records": 2,
     "warnings": [
       "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
