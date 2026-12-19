@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:07:08.398551+00:00",
+  "updated_at": "2026-12-19T04:11:55.605Z",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -24071,6 +24071,165 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
+    },
+    {
+      "id": "nojima-20261218",
+      "event_key": null,
+      "event_scope": "",
+      "name": "社内データ分析用システムへの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-19T04:11:55.605Z",
+      "status": "official",
+      "source": "株式会社ノジマ",
+      "issuer": "株式会社ノジマ",
+      "reported_org": "株式会社ノジマ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": 398,
+      "leaked_records": 18480000,
+      "detail": "12月16日に社内データ分析システムへの不正アクセスを検知し、17日に漏えいを確認。ノジマモバイル会員情報は最大約1,848万件、従業員情報は398名分。会員情報に氏名、電話番号、カード情報、ログインパスワードは含まれないと公表。",
+      "source_url": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf",
+      "official_host": "www.nojima.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-19T04:11:55.605Z",
+      "updated_at": "2026-12-19T04:11:55.605Z",
+      "reports": [
+        {
+          "title": "社内データ分析用システムへの不正アクセスに伴う個人情報漏えいに関するお詫びとお知らせ",
+          "date": "2026-12-18",
+          "source": "株式会社ノジマ",
+          "issuer": "株式会社ノジマ",
+          "source_url": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf",
+          "canonical_url": "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf",
+          "official_host": "www.nojima.co.jp",
+          "first_seen_at": "2026-12-19T04:11:55.605Z",
+          "last_seen_at": "2026-12-19T04:11:55.605Z"
+        }
+      ]
+    },
+    {
+      "id": "tepco-hd-20261218",
+      "event_key": null,
+      "event_scope": "",
+      "name": "業務委託先への不正アクセスによる当社職員等の個人情報漏えいについて",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-19T04:11:55.605Z",
+      "status": "official",
+      "source": "東京電力ホールディングス株式会社",
+      "issuer": "東京電力ホールディングス株式会社",
+      "reported_org": "東京電力ホールディングス株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "委託先の長島・大野・常松法律事務所への不正アクセスにより、2021年のアンケート調査対象者の氏名とメールアドレスが漏えいしたと公表。調査内容の漏えいは確認されていない。",
+      "source_url": "https://www.tepco.co.jp/press/news/2026/1673825_21538.html",
+      "official_host": "www.tepco.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-19T04:11:55.605Z",
+      "updated_at": "2026-12-19T04:11:55.605Z",
+      "reports": [
+        {
+          "title": "業務委託先への不正アクセスによる当社職員等の個人情報漏えいについて",
+          "date": "2026-12-18",
+          "source": "東京電力ホールディングス株式会社",
+          "issuer": "東京電力ホールディングス株式会社",
+          "source_url": "https://www.tepco.co.jp/press/news/2026/1673825_21538.html",
+          "canonical_url": "https://www.tepco.co.jp/press/news/2026/1673825_21538.html",
+          "official_host": "www.tepco.co.jp",
+          "first_seen_at": "2026-12-19T04:11:55.605Z",
+          "last_seen_at": "2026-12-19T04:11:55.605Z"
+        }
+      ]
+    },
+    {
+      "id": "jreast-20261218",
+      "event_key": null,
+      "event_scope": "",
+      "name": "「えきねっと」におけるJRE IDの漏えいについて",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-19T04:11:55.605Z",
+      "status": "official",
+      "source": "東日本旅客鉄道株式会社",
+      "issuer": "東日本旅客鉄道株式会社",
+      "reported_org": "東日本旅客鉄道株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": 13336,
+      "leaked_records": null,
+      "detail": "えきねっとへの不正アクセスにより、13,336人のJRE ID漏えいを確認。その後、マルチエキューブでも1,694人のJRE ID漏えいを確認したと公表。両サービス間の対象者の重複は不明。",
+      "source_url": "https://www.jreast.co.jp/press/2026/20261218_ho01.pdf",
+      "official_host": "www.jreast.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-19T04:11:55.605Z",
+      "updated_at": "2026-12-19T04:11:55.605Z",
+      "reports": [
+        {
+          "title": "「えきねっと」におけるJRE IDの漏えいについて",
+          "date": "2026-12-18",
+          "source": "東日本旅客鉄道株式会社",
+          "issuer": "東日本旅客鉄道株式会社",
+          "source_url": "https://www.jreast.co.jp/press/2026/20261218_ho01.pdf",
+          "canonical_url": "https://www.jreast.co.jp/press/2026/20261218_ho01.pdf",
+          "official_host": "www.jreast.co.jp",
+          "first_seen_at": "2026-12-19T04:11:55.605Z",
+          "last_seen_at": "2026-12-19T04:11:55.605Z"
+        },
+        {
+          "title": "「JRE ID漏えい」その後について（JRE IDによるログイン再開）",
+          "date": "2026-12-18",
+          "source": "東日本旅客鉄道株式会社",
+          "issuer": "東日本旅客鉄道株式会社",
+          "source_url": "https://www.jreast.co.jp/press/2026/20261218_ho02.pdf",
+          "canonical_url": "https://www.jreast.co.jp/press/2026/20261218_ho02.pdf",
+          "official_host": "www.jreast.co.jp",
+          "first_seen_at": "2026-12-19T04:11:55.605Z",
+          "last_seen_at": "2026-12-19T04:11:55.605Z"
+        }
+      ]
+    },
+    {
+      "id": "ctc-stagecrew-20261216",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社クラウドサービス「StageCrew」への不正アクセスによる情報漏洩について",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-16",
+      "posted_at": "2026-12-19T04:11:55.605Z",
+      "status": "official",
+      "source": "伊藤忠テクノソリューションズ株式会社",
+      "issuer": "伊藤忠テクノソリューションズ株式会社",
+      "reported_org": "伊藤忠テクノソリューションズ株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "クラウドサービスStageCrewへの不正アクセスで、一部認証情報の漏えいを確認。利用者の情報も漏えいした可能性があり、サービスを一時停止して影響範囲を調査中。",
+      "source_url": "https://www.ctc-g.co.jp/cms/contents/data/3023/2206/PDF_FILE_2206.pdf",
+      "official_host": "www.ctc-g.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-19T04:11:55.605Z",
+      "updated_at": "2026-12-19T04:11:55.605Z",
+      "reports": [
+        {
+          "title": "当社クラウドサービス「StageCrew」への不正アクセスによる情報漏洩について",
+          "date": "2026-12-16",
+          "source": "伊藤忠テクノソリューションズ株式会社",
+          "issuer": "伊藤忠テクノソリューションズ株式会社",
+          "source_url": "https://www.ctc-g.co.jp/cms/contents/data/3023/2206/PDF_FILE_2206.pdf",
+          "canonical_url": "https://www.ctc-g.co.jp/cms/contents/data/3023/2206/PDF_FILE_2206.pdf",
+          "official_host": "www.ctc-g.co.jp",
+          "first_seen_at": "2026-12-19T04:11:55.605Z",
+          "last_seen_at": "2026-12-19T04:11:55.605Z"
+        }
+      ]
     }
   ],
   "discovery_summary": {
