@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:38:46.880Z",
+  "updated_at": "2026-12-20T00:39:47.481562+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,43 @@
     ]
   },
   "incidents": [
+    {
+      "id": "akishimagas-20261219",
+      "event_key": null,
+      "event_scope": "",
+      "name": "委託先会社への不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-19",
+      "posted_at": "2026-12-20T00:38:46.880Z",
+      "status": "official",
+      "source": "昭島ガス株式会社",
+      "issuer": "昭島ガス株式会社",
+      "reported_org": "昭島ガス株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "委託先の電算システムが運用する決済用サーバーへの不正アクセスで、一部サービス利用者の氏名と決済金額が閲覧・取得されたおそれを公表。委託先が示した最大9,435件はサービス全体の注文情報で、昭島ガスの対象件数は不明。",
+      "source_url": "https://www.akishimagas.co.jp/wp-content/uploads/2026/12/2026.12.19.pdf",
+      "official_host": "www.akishimagas.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-20T00:38:46.880Z",
+      "updated_at": "2026-12-20T00:38:46.880Z",
+      "reports": [
+        {
+          "title": "委託先会社への不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ",
+          "date": "2026-12-19",
+          "source": "昭島ガス株式会社",
+          "issuer": "昭島ガス株式会社",
+          "source_url": "https://www.akishimagas.co.jp/wp-content/uploads/2026/12/2026.12.19.pdf",
+          "canonical_url": "https://www.akishimagas.co.jp/wp-content/uploads/2026/12/2026.12.19.pdf",
+          "official_host": "www.akishimagas.co.jp",
+          "first_seen_at": "2026-12-20T00:38:46.880Z",
+          "last_seen_at": "2026-12-20T00:38:46.880Z"
+        }
+      ]
+    },
     {
       "id": "8e43fc1c9dde665fe285",
       "event_key": null,
@@ -24488,50 +24525,13 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
-    },
-    {
-      "id": "akishimagas-20261219",
-      "event_key": null,
-      "event_scope": "",
-      "name": "委託先会社への不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-12-19",
-      "posted_at": "2026-12-20T00:38:46.880Z",
-      "status": "official",
-      "source": "昭島ガス株式会社",
-      "issuer": "昭島ガス株式会社",
-      "reported_org": "昭島ガス株式会社",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": null,
-      "leaked_records": null,
-      "detail": "委託先の電算システムが運用する決済用サーバーへの不正アクセスで、一部サービス利用者の氏名と決済金額が閲覧・取得されたおそれを公表。委託先が示した最大9,435件はサービス全体の注文情報で、昭島ガスの対象件数は不明。",
-      "source_url": "https://www.akishimagas.co.jp/wp-content/uploads/2026/12/2026.12.19.pdf",
-      "official_host": "www.akishimagas.co.jp",
-      "discovered_from": "official-disclosure",
-      "last_seen_at": "2026-12-20T00:38:46.880Z",
-      "updated_at": "2026-12-20T00:38:46.880Z",
-      "reports": [
-        {
-          "title": "委託先会社への不正アクセスによる個人情報漏えいのおそれに関するお詫びとお知らせ",
-          "date": "2026-12-19",
-          "source": "昭島ガス株式会社",
-          "issuer": "昭島ガス株式会社",
-          "source_url": "https://www.akishimagas.co.jp/wp-content/uploads/2026/12/2026.12.19.pdf",
-          "canonical_url": "https://www.akishimagas.co.jp/wp-content/uploads/2026/12/2026.12.19.pdf",
-          "official_host": "www.akishimagas.co.jp",
-          "first_seen_at": "2026-12-20T00:38:46.880Z",
-          "last_seen_at": "2026-12-20T00:38:46.880Z"
-        }
-      ]
     }
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2448,
-    "official_pages_verified": 1,
-    "new_records": 1,
+    "official_pages_verified": 0,
+    "new_records": 0,
     "warnings": [
       "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
