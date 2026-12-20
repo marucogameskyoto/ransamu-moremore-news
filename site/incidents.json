@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:56:47.905Z",
+  "updated_at": "2026-12-20T11:57:36.824462+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,43 @@
     ]
   },
   "incidents": [
+    {
+      "id": "asahishimbun-17144776",
+      "event_key": null,
+      "event_scope": "",
+      "name": "外部サービスへの不正アクセスによる個人情報漏えいに関するおわびとご報告",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-20T11:56:47.905Z",
+      "status": "official",
+      "source": "株式会社朝日新聞社",
+      "issuer": "株式会社朝日新聞社",
+      "reported_org": "株式会社朝日新聞社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "外部サービスeventosへの不正アクセスで、朝日地球会議関連の26,413人とReライフフェス2027の132人の個人情報漏えいを確認。地球会議関連で影響の可能性があるのは最大26,547人。イベント間の重複は不明。",
+      "source_url": "https://www.asahi.com/corporate/info/17144776",
+      "official_host": "www.asahi.com",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-20T11:56:47.905Z",
+      "updated_at": "2026-12-20T11:56:47.905Z",
+      "reports": [
+        {
+          "title": "外部サービスへの不正アクセスによる個人情報漏えいに関するおわびとご報告",
+          "date": "2026-12-18",
+          "source": "株式会社朝日新聞社",
+          "issuer": "株式会社朝日新聞社",
+          "source_url": "https://www.asahi.com/corporate/info/17144776",
+          "canonical_url": "https://www.asahi.com/corporate/info/17144776",
+          "official_host": "www.asahi.com",
+          "first_seen_at": "2026-12-20T11:56:47.905Z",
+          "last_seen_at": "2026-12-20T11:56:47.905Z"
+        }
+      ]
+    },
     {
       "id": "brandoff-20261219",
       "event_key": null,
@@ -24562,43 +24599,6 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
-    },
-    {
-      "id": "asahishimbun-17144776",
-      "event_key": null,
-      "event_scope": "",
-      "name": "外部サービスへの不正アクセスによる個人情報漏えいに関するおわびとご報告",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-12-18",
-      "posted_at": "2026-12-20T11:56:47.905Z",
-      "status": "official",
-      "source": "株式会社朝日新聞社",
-      "issuer": "株式会社朝日新聞社",
-      "reported_org": "株式会社朝日新聞社",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": null,
-      "leaked_records": null,
-      "detail": "外部サービスeventosへの不正アクセスで、朝日地球会議関連の26,413人とReライフフェス2027の132人の個人情報漏えいを確認。地球会議関連で影響の可能性があるのは最大26,547人。イベント間の重複は不明。",
-      "source_url": "https://www.asahi.com/corporate/info/17144776",
-      "official_host": "www.asahi.com",
-      "discovered_from": "official-disclosure",
-      "last_seen_at": "2026-12-20T11:56:47.905Z",
-      "updated_at": "2026-12-20T11:56:47.905Z",
-      "reports": [
-        {
-          "title": "外部サービスへの不正アクセスによる個人情報漏えいに関するおわびとご報告",
-          "date": "2026-12-18",
-          "source": "株式会社朝日新聞社",
-          "issuer": "株式会社朝日新聞社",
-          "source_url": "https://www.asahi.com/corporate/info/17144776",
-          "canonical_url": "https://www.asahi.com/corporate/info/17144776",
-          "official_host": "www.asahi.com",
-          "first_seen_at": "2026-12-20T11:56:47.905Z",
-          "last_seen_at": "2026-12-20T11:56:47.905Z"
-        }
-      ]
     }
   ],
   "discovery_summary": {
