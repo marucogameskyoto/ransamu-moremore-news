@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:08:18.513169+00:00",
+  "updated_at": "2026-12-21T21:02:46.813654+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,80 @@
     ]
   },
   "incidents": [
+    {
+      "id": "f9cf114ddb49b377b865",
+      "event_key": null,
+      "event_scope": "",
+      "name": "不正アクセスに伴うイラストACの一部サービス再開およびお客様への対応について | ACワークス株式会社のプレスリリース",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-21T21:02:46.813654+00:00",
+      "status": "official",
+      "source": "不正アクセスに伴うイラストACの一部サービス再開およびお客様への対応について | ACワークス株式会社のプレスリリース",
+      "issuer": "不正アクセスに伴うイラストACの一部サービス再開およびお客様への対応について | ACワークス株式会社のプレスリリース",
+      "reported_org": "不正アクセスに伴うイラストACの一部サービス再開およびお客様への対応について | ACワークス株式会社のプレスリリース",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "このたびの当社サービスに対する第三者による不正アクセスおよび一部のお客様の個人情報の漏えいにより、ユーザーの皆様、クリエイター（以下、指定なく「クリエイター」と表記している場合、イラストレーターを含む広義の投稿者を指しております。3. 個人情報が漏えいした、もしくは漏えいした恐れのあるお客様への対応について このたびの不正アクセスにより、当社に個人情報をお預けいただいているお客様に多大なるご不安とご心配をおかけしておりますことを、深くお詫び申し上げます。",
+      "source_url": "https://prtimes.com/main/html/rd/p/000000033.000082681.html",
+      "official_host": "prtimes.com",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-21T21:02:46.813654+00:00",
+      "updated_at": "2026-12-21T21:02:46.813654+00:00",
+      "reports": [
+        {
+          "title": "不正アクセスに伴うイラストACの一部サービス再開およびお客様への対応について | ACワークス株式会社のプレスリリース",
+          "date": "2026-12-21",
+          "source": "不正アクセスに伴うイラストACの一部サービス再開およびお客様への対応について | ACワークス株式会社のプレスリリース",
+          "issuer": "不正アクセスに伴うイラストACの一部サービス再開およびお客様への対応について | ACワークス株式会社のプレスリリース",
+          "source_url": "https://prtimes.com/main/html/rd/p/000000033.000082681.html",
+          "canonical_url": "https://prtimes.com/main/html/rd/p/000000033.000082681.html",
+          "official_host": "prtimes.com",
+          "first_seen_at": "2026-12-21T21:02:46.813654+00:00",
+          "last_seen_at": "2026-12-21T21:02:46.813654+00:00"
+        }
+      ]
+    },
+    {
+      "id": "5cf39f467cd21031559a",
+      "event_key": null,
+      "event_scope": "",
+      "name": "UP-Tをご利用のお客様へ大切なお知らせ|UP-T",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-21T21:02:46.813654+00:00",
+      "status": "official",
+      "source": "UP-Tをご利用のお客様へ大切なお知らせ|UP-T",
+      "issuer": "UP-Tをご利用のお客様へ大切なお知らせ|UP-T",
+      "reported_org": "UP-Tをご利用のお客様へ大切なお知らせ|UP-T",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "1．発生した事象について 当社が利用する外部メール配信サービスとの連携に用いるAPIにて、第三者による不正アクセスが発生し、UP-Tをご利用いただいた一部のお客様の個人情報が外部に漏えいしたことを確認いたしました。",
+      "source_url": "https://up-t.jp/news/3517",
+      "official_host": "up-t.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-21T21:02:46.813654+00:00",
+      "updated_at": "2026-12-21T21:02:46.813654+00:00",
+      "reports": [
+        {
+          "title": "UP-Tをご利用のお客様へ大切なお知らせ|UP-T",
+          "date": "2026-12-21",
+          "source": "UP-Tをご利用のお客様へ大切なお知らせ|UP-T",
+          "issuer": "UP-Tをご利用のお客様へ大切なお知らせ|UP-T",
+          "source_url": "https://up-t.jp/news/3517",
+          "canonical_url": "https://up-t.jp/news/3517",
+          "official_host": "up-t.jp",
+          "first_seen_at": "2026-12-21T21:02:46.813654+00:00",
+          "last_seen_at": "2026-12-21T21:02:46.813654+00:00"
+        }
+      ]
+    },
     {
       "id": "c70e1ee95666ee106282",
       "event_key": null,
@@ -24899,10 +24973,11 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2475,
+    "official_links_found": 2481,
     "official_pages_verified": 2,
     "new_records": 2,
     "warnings": [
+      "support.notta.ai: HTTPError: HTTP Error 403: Forbidden",
       "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm",
       "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm",
       "www.densan-s.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
