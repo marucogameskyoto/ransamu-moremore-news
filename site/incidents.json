@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:00:51.992931+00:00",
+  "updated_at": "2026-12-21T10:28:56.359369+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,117 @@
     ]
   },
   "incidents": [
+    {
+      "id": "0fb25c662419ab8c7cff",
+      "event_key": null,
+      "event_scope": "",
+      "name": "提携先（SBIネオバンキングシステム株式会社）への不正アクセスによるお客さま情報漏えいについて｜南都銀行",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-21T10:28:56.359369+00:00",
+      "status": "official",
+      "source": "提携先（SBIネオバンキングシステム株式会社）への不正アクセスによるお客さま情報漏えいについて｜南都銀行",
+      "issuer": "提携先（SBIネオバンキングシステム株式会社）への不正アクセスによるお客さま情報漏えいについて｜南都銀行",
+      "reported_org": "提携先（SBIネオバンキングシステム株式会社）への不正アクセスによるお客さま情報漏えいについて｜南都銀行",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "1．概要 2026年12月16日に、SBIネオバンキングシステム株式会社より、同社システムに対する不正アクセスを確認したとの報告を受けました。持ち出された情報 ：口座番号（氏名・住所情報は含まれておりません） 対象となるお客さま：19名（22口座） ※情報漏えいの対象となったお客さまには、当行から個別にご連絡のうえ、ご説明をさせていただきます。",
+      "source_url": "https://www.nantobank.co.jp/news/oshirase/20261218.html",
+      "official_host": "www.nantobank.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-21T10:28:56.359369+00:00",
+      "updated_at": "2026-12-21T10:28:56.359369+00:00",
+      "reports": [
+        {
+          "title": "提携先（SBIネオバンキングシステム株式会社）への不正アクセスによるお客さま情報漏えいについて｜南都銀行",
+          "date": "2026-12-18",
+          "source": "提携先（SBIネオバンキングシステム株式会社）への不正アクセスによるお客さま情報漏えいについて｜南都銀行",
+          "issuer": "提携先（SBIネオバンキングシステム株式会社）への不正アクセスによるお客さま情報漏えいについて｜南都銀行",
+          "source_url": "https://www.nantobank.co.jp/news/oshirase/20261218.html",
+          "canonical_url": "https://www.nantobank.co.jp/news/oshirase/20261218.html",
+          "official_host": "www.nantobank.co.jp",
+          "first_seen_at": "2026-12-21T10:28:56.359369+00:00",
+          "last_seen_at": "2026-12-21T10:28:56.359369+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8589ab22a26584fc14ff",
+      "event_key": null,
+      "event_scope": "",
+      "name": "大崎電気工業株式会社におけるランサムウェア被害に伴うお客さま情報の漏えいの可能性について - ニュース｜中部電力パワーグリッド",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-21T10:28:56.359369+00:00",
+      "status": "official",
+      "source": "大崎電気工業株式会社におけるランサムウェア被害に伴うお客さま情報の漏えいの可能性について - ニュース｜中部電力パワーグリッド",
+      "issuer": "大崎電気工業株式会社におけるランサムウェア被害に伴うお客さま情報の漏えいの可能性について - ニュース｜中部電力パワーグリッド",
+      "reported_org": "大崎電気工業株式会社におけるランサムウェア被害に伴うお客さま情報の漏えいの可能性について - ニュース｜中部電力パワーグリッド",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "1 概要 2026年11月17日、中部精機の部品調達先である大崎電気工業が保有するシステムにおいて、ランサムウェア被害が確認されております。2026年12月16日、大崎電気工業での調査において、同システムに保管されていたお客さま情報が漏えいした可能性があるとの報告を受けました。",
+      "source_url": "https://powergrid.chuden.co.jp/news/press/1218871_3281.html",
+      "official_host": "powergrid.chuden.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-21T10:28:56.359369+00:00",
+      "updated_at": "2026-12-21T10:28:56.359369+00:00",
+      "reports": [
+        {
+          "title": "大崎電気工業株式会社におけるランサムウェア被害に伴うお客さま情報の漏えいの可能性について - ニュース｜中部電力パワーグリッド",
+          "date": "2026-12-18",
+          "source": "大崎電気工業株式会社におけるランサムウェア被害に伴うお客さま情報の漏えいの可能性について - ニュース｜中部電力パワーグリッド",
+          "issuer": "大崎電気工業株式会社におけるランサムウェア被害に伴うお客さま情報の漏えいの可能性について - ニュース｜中部電力パワーグリッド",
+          "source_url": "https://powergrid.chuden.co.jp/news/press/1218871_3281.html",
+          "canonical_url": "https://powergrid.chuden.co.jp/news/press/1218871_3281.html",
+          "official_host": "powergrid.chuden.co.jp",
+          "first_seen_at": "2026-12-21T10:28:56.359369+00:00",
+          "last_seen_at": "2026-12-21T10:28:56.359369+00:00"
+        }
+      ]
+    },
+    {
+      "id": "10f67fe4e3f142f9ed80",
+      "event_key": null,
+      "event_scope": "",
+      "name": "WEB予約サービスの一時停止及び個人情報漏えいのおそれに関するお知らせ | 津エアポートライン",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-21T10:28:56.359369+00:00",
+      "status": "official",
+      "source": "WEB予約サービスの一時停止及び個人情報漏えいのおそれに関するお知らせ | 津エアポートライン",
+      "issuer": "WEB予約サービスの一時停止及び個人情報漏えいのおそれに関するお知らせ | 津エアポートライン",
+      "reported_org": "WEB予約サービスの一時停止及び個人情報漏えいのおそれに関するお知らせ | 津エアポートライン",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 317512,
+      "detail": "お知らせ一覧 WEB予約サービスの一時停止及び個人情報漏えいのおそれに関するお知らせ 2026 12/18 お知らせ HOME お知らせ WEB予約サービスの一時停止及び個人情報漏えいのおそれに関するお知らせ 2026年12月18日 お客様各位 平素より津エアポートライン株式会社をご利用いただき、誠にありがとうございます。対象となる可能性があるデータは317,512件ですが、これは実際に漏えいが確認された件数ではありません。",
+      "source_url": "https://tsu-airportline.co.jp/15737",
+      "official_host": "tsu-airportline.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-21T10:28:56.359369+00:00",
+      "updated_at": "2026-12-21T10:28:56.359369+00:00",
+      "reports": [
+        {
+          "title": "WEB予約サービスの一時停止及び個人情報漏えいのおそれに関するお知らせ | 津エアポートライン",
+          "date": "2026-12-18",
+          "source": "WEB予約サービスの一時停止及び個人情報漏えいのおそれに関するお知らせ | 津エアポートライン",
+          "issuer": "WEB予約サービスの一時停止及び個人情報漏えいのおそれに関するお知らせ | 津エアポートライン",
+          "source_url": "https://tsu-airportline.co.jp/15737",
+          "canonical_url": "https://tsu-airportline.co.jp/15737",
+          "official_host": "tsu-airportline.co.jp",
+          "first_seen_at": "2026-12-21T10:28:56.359369+00:00",
+          "last_seen_at": "2026-12-21T10:28:56.359369+00:00"
+        }
+      ]
+    },
     {
       "id": "0b8b52225613d1bc89c0",
       "event_key": null,
@@ -24713,14 +24824,15 @@
     }
   ],
   "discovery_summary": {
-    "roundup_pages_succeeded": 7,
-    "official_links_found": 2465,
+    "roundup_pages_succeeded": 6,
+    "official_links_found": 2472,
     "official_pages_verified": 3,
     "new_records": 3,
     "warnings": [
       "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm",
       "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm",
-      "www.densan-s.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
+      "www.densan-s.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm",
+      "ScanNetSecurity（発見用）: TimeoutError: The read operation timed out"
     ]
   }
 }
