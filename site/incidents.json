@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:41:02.790518+00:00",
+  "updated_at": "2026-12-21T02:00:51.992931+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,117 @@
     ]
   },
   "incidents": [
+    {
+      "id": "0b8b52225613d1bc89c0",
+      "event_key": null,
+      "event_scope": "",
+      "name": "不正アクセス（ランサムウェア被害）による情報漏えいの可能性に関するお詫びとお知らせ | ロケットスタジオ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-21T02:00:51.992931+00:00",
+      "status": "official",
+      "source": "不正アクセス（ランサムウェア被害）による情報漏えいの可能性に関するお詫びとお知らせ | ロケットスタジオ",
+      "issuer": "不正アクセス（ランサムウェア被害）による情報漏えいの可能性に関するお詫びとお知らせ | ロケットスタジオ",
+      "reported_org": "不正アクセス（ランサムウェア被害）による情報漏えいの可能性に関するお詫びとお知らせ | ロケットスタジオ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 538,
+      "detail": "1．発生した事象の概要 • 当社が業務に利用していたサーバーにおいて、不正アクセスの痕跡を確認しました。2．漏えいした可能性のある情報 2020年4月から2026年3月までに扱った氏名、電話番号、メールアドレスなど：538件 ※上記は2026年12月18日時点で判明している範囲であり、今後の調査結果により対象となる情報または件数が変更される可能性があります。",
+      "source_url": "https://www.rocketstd.co.jp/news/incident-news",
+      "official_host": "www.rocketstd.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-21T02:00:51.992931+00:00",
+      "updated_at": "2026-12-21T02:00:51.992931+00:00",
+      "reports": [
+        {
+          "title": "不正アクセス（ランサムウェア被害）による情報漏えいの可能性に関するお詫びとお知らせ | ロケットスタジオ",
+          "date": "2026-12-18",
+          "source": "不正アクセス（ランサムウェア被害）による情報漏えいの可能性に関するお詫びとお知らせ | ロケットスタジオ",
+          "issuer": "不正アクセス（ランサムウェア被害）による情報漏えいの可能性に関するお詫びとお知らせ | ロケットスタジオ",
+          "source_url": "https://www.rocketstd.co.jp/news/incident-news",
+          "canonical_url": "https://www.rocketstd.co.jp/news/incident-news",
+          "official_host": "www.rocketstd.co.jp",
+          "first_seen_at": "2026-12-21T02:00:51.992931+00:00",
+          "last_seen_at": "2026-12-21T02:00:51.992931+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7161d57d590243f8044a",
+      "event_key": null,
+      "event_scope": "",
+      "name": "不正アクセスによる情報漏洩の可能性に関するご報告とお詫び",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-18",
+      "posted_at": "2026-12-21T02:00:51.992931+00:00",
+      "status": "official",
+      "source": "不正アクセスによる情報漏洩の可能性に関するご報告とお詫び",
+      "issuer": "不正アクセスによる情報漏洩の可能性に関するご報告とお詫び",
+      "reported_org": "不正アクセスによる情報漏洩の可能性に関するご報告とお詫び",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026年12 月18 日 株式会社パスコ （おしらせ） 不正アクセスによる情報漏洩の可能性に関するご報告とお詫び 日頃より弊社サービスをご利用いただき誠にありがとうございます。",
+      "source_url": "https://www.pasco.co.jp/press/2026/download/PPR20261218.pdf",
+      "official_host": "www.pasco.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-21T02:00:51.992931+00:00",
+      "updated_at": "2026-12-21T02:00:51.992931+00:00",
+      "reports": [
+        {
+          "title": "不正アクセスによる情報漏洩の可能性に関するご報告とお詫び",
+          "date": "2026-12-18",
+          "source": "不正アクセスによる情報漏洩の可能性に関するご報告とお詫び",
+          "issuer": "不正アクセスによる情報漏洩の可能性に関するご報告とお詫び",
+          "source_url": "https://www.pasco.co.jp/press/2026/download/PPR20261218.pdf",
+          "canonical_url": "https://www.pasco.co.jp/press/2026/download/PPR20261218.pdf",
+          "official_host": "www.pasco.co.jp",
+          "first_seen_at": "2026-12-21T02:00:51.992931+00:00",
+          "last_seen_at": "2026-12-21T02:00:51.992931+00:00"
+        }
+      ]
+    },
+    {
+      "id": "fd432522e13b1e35d5a8",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【重要・定期報告】「お名前.com レンタルサーバー」「ConoHa WING」不正アクセスとサービスの再開状況について（12月20日 15時30分より再開） | GMOインターネット株式会社",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-17",
+      "posted_at": "2026-12-21T02:00:51.992931+00:00",
+      "status": "official",
+      "source": "【重要・定期報告】「お名前.com レンタルサーバー」「ConoHa WING」不正アクセスとサービスの再開状況について（12月20日 15時30分より再開） | GMOインターネット株式会社",
+      "issuer": "【重要・定期報告】「お名前.com レンタルサーバー」「ConoHa WING」不正アクセスとサービスの再開状況について（12月20日 15時30分より再開） | GMOインターネット株式会社",
+      "reported_org": "【重要・定期報告】「お名前.com レンタルサーバー」「ConoHa WING」不正アクセスとサービスの再開状況について（12月20日 15時30分より再開） | GMOインターネット株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "■経緯 ・2026年12月12日（土）19時50分頃 ：お名前.com レンタルサーバーの一部のWebサーバーにおいて、不正アクセスの可能性を検知、調査を開始 ・2026年12月13日（日）13時20分頃 ：不正アクセスを確認し、影響拡大防止のため両サービスを停止 ・2026年12月13日（日）15時19分頃 ：各サービスサイトで「緊急メンテナンス」のお知らせ ・2026年12月13日（日）19時00分 ：一部を除き、メールの送受信を再開 ・2026年12月14日（月）8時00分頃 ：各サービスサイトで本件のお知。",
+      "source_url": "https://internet.gmo/info/news/6",
+      "official_host": "internet.gmo",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-21T02:00:51.992931+00:00",
+      "updated_at": "2026-12-21T02:00:51.992931+00:00",
+      "reports": [
+        {
+          "title": "【重要・定期報告】「お名前.com レンタルサーバー」「ConoHa WING」不正アクセスとサービスの再開状況について（12月20日 15時30分より再開） | GMOインターネット株式会社",
+          "date": "2026-12-17",
+          "source": "【重要・定期報告】「お名前.com レンタルサーバー」「ConoHa WING」不正アクセスとサービスの再開状況について（12月20日 15時30分より再開） | GMOインターネット株式会社",
+          "issuer": "【重要・定期報告】「お名前.com レンタルサーバー」「ConoHa WING」不正アクセスとサービスの再開状況について（12月20日 15時30分より再開） | GMOインターネット株式会社",
+          "source_url": "https://internet.gmo/info/news/6",
+          "canonical_url": "https://internet.gmo/info/news/6",
+          "official_host": "internet.gmo",
+          "first_seen_at": "2026-12-21T02:00:51.992931+00:00",
+          "last_seen_at": "2026-12-21T02:00:51.992931+00:00"
+        }
+      ]
+    },
     {
       "id": "asahishimbun-17144776",
       "event_key": null,
@@ -24603,11 +24714,13 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2450,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_links_found": 2465,
+    "official_pages_verified": 3,
+    "new_records": 3,
     "warnings": [
-      "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm"
+      "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm",
+      "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm",
+      "www.densan-s.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
   }
 }
