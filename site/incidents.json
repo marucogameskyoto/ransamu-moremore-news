@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:28:56.359369+00:00",
+  "updated_at": "2026-12-21T11:08:18.513169+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,80 @@
     ]
   },
   "incidents": [
+    {
+      "id": "c70e1ee95666ee106282",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第一報）",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-21T11:08:18.513169+00:00",
+      "status": "official",
+      "source": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第一報）",
+      "issuer": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第一報）",
+      "reported_org": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第一報）",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "（4）ferret One に保存されているお客様のリード情報等の漏えいは、現時点で確認されておりません。",
+      "source_url": "https://basicinc.jp/5592085",
+      "official_host": "basicinc.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-21T11:08:18.513169+00:00",
+      "updated_at": "2026-12-21T11:08:18.513169+00:00",
+      "reports": [
+        {
+          "title": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第一報）",
+          "date": "2026-12-21",
+          "source": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第一報）",
+          "issuer": "当社サービス「ferret One」への不正アクセスによる外部サービス連携用認証情報の不正取得および 個人情報の漏えいに関するお知らせ（第一報）",
+          "source_url": "https://basicinc.jp/5592085",
+          "canonical_url": "https://basicinc.jp/5592085",
+          "official_host": "basicinc.jp",
+          "first_seen_at": "2026-12-21T11:08:18.513169+00:00",
+          "last_seen_at": "2026-12-21T11:08:18.513169+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dfa527e4a84d5a796561",
+      "event_key": null,
+      "event_scope": "",
+      "name": "不正アクセスによる個人情報漏えいに関するお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-21T11:08:18.513169+00:00",
+      "status": "official",
+      "source": "不正アクセスによる個人情報漏えいに関するお知らせ",
+      "issuer": "不正アクセスによる個人情報漏えいに関するお知らせ",
+      "reported_org": "不正アクセスによる個人情報漏えいに関するお知らせ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026 年12 月21 日 各 位 会 社 名 株式会社ＡＯＫＩホールディングス 代表者名 代表取締役社長 田 村 春 生 （コード番号 8214 東証プライム市場） 問合せ先 ＩＲ室長 江 口 聡 （TEL 045-941-1388） 不正アクセスによる個人情報漏えいに関するお知らせ 2026 年 12 月2 日付で、第三者による不正アクセスにより、 当社連結子会社（株式会社ＡＯＫＩ、 以下 「当社子会社」 ）のお客様の個人情報の一部が外部に漏えいした可能性があることが判明した件 についてお知らせいたしました。",
+      "source_url": "https://ir.aoki-hd.co.jp/ja/news/news/auto_20261217598739/pdfFile.pdf",
+      "official_host": "ir.aoki-hd.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-21T11:08:18.513169+00:00",
+      "updated_at": "2026-12-21T11:08:18.513169+00:00",
+      "reports": [
+        {
+          "title": "不正アクセスによる個人情報漏えいに関するお知らせ",
+          "date": "2026-12-21",
+          "source": "不正アクセスによる個人情報漏えいに関するお知らせ",
+          "issuer": "不正アクセスによる個人情報漏えいに関するお知らせ",
+          "source_url": "https://ir.aoki-hd.co.jp/ja/news/news/auto_20261217598739/pdfFile.pdf",
+          "canonical_url": "https://ir.aoki-hd.co.jp/ja/news/news/auto_20261217598739/pdfFile.pdf",
+          "official_host": "ir.aoki-hd.co.jp",
+          "first_seen_at": "2026-12-21T11:08:18.513169+00:00",
+          "last_seen_at": "2026-12-21T11:08:18.513169+00:00"
+        }
+      ]
+    },
     {
       "id": "0fb25c662419ab8c7cff",
       "event_key": null,
@@ -24824,15 +24898,14 @@
     }
   ],
   "discovery_summary": {
-    "roundup_pages_succeeded": 6,
-    "official_links_found": 2472,
-    "official_pages_verified": 3,
-    "new_records": 3,
+    "roundup_pages_succeeded": 7,
+    "official_links_found": 2475,
+    "official_pages_verified": 2,
+    "new_records": 2,
     "warnings": [
       "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm",
       "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm",
-      "www.densan-s.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm",
-      "ScanNetSecurity（発見用）: TimeoutError: The read operation timed out"
+      "www.densan-s.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
   }
 }
