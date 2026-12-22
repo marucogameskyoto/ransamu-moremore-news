@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:08:28.141914+00:00",
+  "updated_at": "2026-12-22T13:56:37.138271+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,154 @@
     ]
   },
   "incidents": [
+    {
+      "id": "702a3a2ec045383ebd09",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【重要】緊急メンテナンスの実施および不正アクセスによる情報流出に関するお知らせ | REALITY株式会社",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-22",
+      "posted_at": "2026-12-22T13:56:37.138271+00:00",
+      "status": "official",
+      "source": "【重要】緊急メンテナンスの実施および不正アクセスによる情報流出に関するお知らせ | REALITY株式会社",
+      "issuer": "【重要】緊急メンテナンスの実施および不正アクセスによる情報流出に関するお知らせ | REALITY株式会社",
+      "reported_org": "【重要】緊急メンテナンスの実施および不正アクセスによる情報流出に関するお知らせ | REALITY株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "【重要】緊急メンテナンスの実施および不正アクセスによる情報流出に関するお知らせ | REALITY株式会社 ABOUT PRODUCTS NEWS JOBS TOP ABOUT PRODUCTS NEWS JOBS TOP NEWS 【重要】緊急メンテナンスの実施および不正アクセスによる情報流出に関するお知らせ 2026/12/22 お知らせ 【重要】緊急メンテナンスの実施および不正アクセスによる情報流出に関するお知らせ シェア Tweet いつもREALITYをご利用いただき、誠にありがとうございます。",
+      "source_url": "https://reality.inc/news/000596",
+      "official_host": "reality.inc",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-22T13:56:37.138271+00:00",
+      "updated_at": "2026-12-22T13:56:37.138271+00:00",
+      "reports": [
+        {
+          "title": "【重要】緊急メンテナンスの実施および不正アクセスによる情報流出に関するお知らせ | REALITY株式会社",
+          "date": "2026-12-22",
+          "source": "【重要】緊急メンテナンスの実施および不正アクセスによる情報流出に関するお知らせ | REALITY株式会社",
+          "issuer": "【重要】緊急メンテナンスの実施および不正アクセスによる情報流出に関するお知らせ | REALITY株式会社",
+          "source_url": "https://reality.inc/news/000596",
+          "canonical_url": "https://reality.inc/news/000596",
+          "official_host": "reality.inc",
+          "first_seen_at": "2026-12-22T13:56:37.138271+00:00",
+          "last_seen_at": "2026-12-22T13:56:37.138271+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bba01b7a04cb3a32651f",
+      "event_key": null,
+      "event_scope": "",
+      "name": "「Discover Your Favorite」への不正アクセスによる、お客様情報の漏えいの可能性に関するお詫びとお知らせ | スターバックス コーヒー ジャパン",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-22",
+      "posted_at": "2026-12-22T13:56:37.138271+00:00",
+      "status": "official",
+      "source": "「Discover Your Favorite」への不正アクセスによる、お客様情報の漏えいの可能性に関するお詫びとお知らせ | スターバックス コーヒー ジャパン",
+      "issuer": "「Discover Your Favorite」への不正アクセスによる、お客様情報の漏えいの可能性に関するお詫びとお知らせ | スターバックス コーヒー ジャパン",
+      "reported_org": "「Discover Your Favorite」への不正アクセスによる、お客様情報の漏えいの可能性に関するお詫びとお知らせ | スターバックス コーヒー ジャパン",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "この度、当社が提供する会員向けサービス「My Starbucks」に関連するWebサービス「Discover Your Favorite」（以下「DYF」といいます）において、第三者による不正アクセスが発生し、お客様に関する情報が閲覧、取得された可能性があることが判明いたしました。■漏えいの可能性がある件数 攻撃の時間帯に、延べ約93万件のデータの読み取りがあったことを確認しております。",
+      "source_url": "https://www.starbucks.co.jp/notice/20270101",
+      "official_host": "www.starbucks.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-22T13:56:37.138271+00:00",
+      "updated_at": "2026-12-22T13:56:37.138271+00:00",
+      "reports": [
+        {
+          "title": "「Discover Your Favorite」への不正アクセスによる、お客様情報の漏えいの可能性に関するお詫びとお知らせ | スターバックス コーヒー ジャパン",
+          "date": "2026-12-22",
+          "source": "「Discover Your Favorite」への不正アクセスによる、お客様情報の漏えいの可能性に関するお詫びとお知らせ | スターバックス コーヒー ジャパン",
+          "issuer": "「Discover Your Favorite」への不正アクセスによる、お客様情報の漏えいの可能性に関するお詫びとお知らせ | スターバックス コーヒー ジャパン",
+          "source_url": "https://www.starbucks.co.jp/notice/20270101",
+          "canonical_url": "https://www.starbucks.co.jp/notice/20270101",
+          "official_host": "www.starbucks.co.jp",
+          "first_seen_at": "2026-12-22T13:56:37.138271+00:00",
+          "last_seen_at": "2026-12-22T13:56:37.138271+00:00"
+        }
+      ]
+    },
+    {
+      "id": "080916b552fa2a82d9ca",
+      "event_key": null,
+      "event_scope": "",
+      "name": "Web申込システムへの不正アクセスに伴うお客さま情報漏えいの可能性に関するお詫びとお知らせ｜ペット保険の「PS保険」少額短期保険ペットメディカルサポート株式会社",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-22",
+      "posted_at": "2026-12-22T13:56:37.138271+00:00",
+      "status": "official",
+      "source": "Web申込システムへの不正アクセスに伴うお客さま情報漏えいの可能性に関するお詫びとお知らせ｜ペット保険の「PS保険」少額短期保険ペットメディカルサポート株式会社",
+      "issuer": "Web申込システムへの不正アクセスに伴うお客さま情報漏えいの可能性に関するお詫びとお知らせ｜ペット保険の「PS保険」少額短期保険ペットメディカルサポート株式会社",
+      "reported_org": "Web申込システムへの不正アクセスに伴うお客さま情報漏えいの可能性に関するお詫びとお知らせ｜ペット保険の「PS保険」少額短期保険ペットメディカルサポート株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "この脆弱性を狙った攻撃は、公表直後から国内外で急速に拡大し、当社においても、公表後まもなく12月10日に不正アクセスが記録されました。今回の不正アクセスは、当社の業務委託先が管理するサーバーで発生したものであり、過去に当社WEBサイトから保険のお申込みをいただいたお客さまの個人情報が、外部に漏えいした可能性があることが判明いたしました。",
+      "source_url": "https://pshoken.co.jp/imp/261222.html",
+      "official_host": "pshoken.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-22T13:56:37.138271+00:00",
+      "updated_at": "2026-12-22T13:56:37.138271+00:00",
+      "reports": [
+        {
+          "title": "Web申込システムへの不正アクセスに伴うお客さま情報漏えいの可能性に関するお詫びとお知らせ｜ペット保険の「PS保険」少額短期保険ペットメディカルサポート株式会社",
+          "date": "2026-12-22",
+          "source": "Web申込システムへの不正アクセスに伴うお客さま情報漏えいの可能性に関するお詫びとお知らせ｜ペット保険の「PS保険」少額短期保険ペットメディカルサポート株式会社",
+          "issuer": "Web申込システムへの不正アクセスに伴うお客さま情報漏えいの可能性に関するお詫びとお知らせ｜ペット保険の「PS保険」少額短期保険ペットメディカルサポート株式会社",
+          "source_url": "https://pshoken.co.jp/imp/261222.html",
+          "canonical_url": "https://pshoken.co.jp/imp/261222.html",
+          "official_host": "pshoken.co.jp",
+          "first_seen_at": "2026-12-22T13:56:37.138271+00:00",
+          "last_seen_at": "2026-12-22T13:56:37.138271+00:00"
+        }
+      ]
+    },
+    {
+      "id": "47aff5794696e709aad7",
+      "event_key": null,
+      "event_scope": "",
+      "name": "（記者発表資料）電子バーコード決済サービスへの不正アクセスによる個人情報漏えいの可能性について（調査結果報告） - 下関市",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-22T13:56:37.138271+00:00",
+      "status": "official",
+      "source": "（記者発表資料）電子バーコード決済サービスへの不正アクセスによる個人情報漏えいの可能性について（調査結果報告） - 下関市",
+      "issuer": "（記者発表資料）電子バーコード決済サービスへの不正アクセスによる個人情報漏えいの可能性について（調査結果報告） - 下関市",
+      "reported_org": "（記者発表資料）電子バーコード決済サービスへの不正アクセスによる個人情報漏えいの可能性について（調査結果報告） - 下関市",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 3,
+      "detail": "（記者発表資料）電子バーコード決済サービスへの不正アクセスによる個人情報漏えいの可能性について（調査結果報告） - 下関市 ページの先頭です。） が提供する電子バーコード決済サービスに対し、不正アクセスが判明し、個人情報漏えいの可能性があるため、受託業者において調査が進められてきました。",
+      "source_url": "https://www.city.shimonoseki.lg.jp/site/kisya/167645.html",
+      "official_host": "www.city.shimonoseki.lg.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-22T13:56:37.138271+00:00",
+      "updated_at": "2026-12-22T13:56:37.138271+00:00",
+      "reports": [
+        {
+          "title": "（記者発表資料）電子バーコード決済サービスへの不正アクセスによる個人情報漏えいの可能性について（調査結果報告） - 下関市",
+          "date": "2026-12-21",
+          "source": "（記者発表資料）電子バーコード決済サービスへの不正アクセスによる個人情報漏えいの可能性について（調査結果報告） - 下関市",
+          "issuer": "（記者発表資料）電子バーコード決済サービスへの不正アクセスによる個人情報漏えいの可能性について（調査結果報告） - 下関市",
+          "source_url": "https://www.city.shimonoseki.lg.jp/site/kisya/167645.html",
+          "canonical_url": "https://www.city.shimonoseki.lg.jp/site/kisya/167645.html",
+          "official_host": "www.city.shimonoseki.lg.jp",
+          "first_seen_at": "2026-12-22T13:56:37.138271+00:00",
+          "last_seen_at": "2026-12-22T13:56:37.138271+00:00"
+        }
+      ]
+    },
     {
       "id": "545fb83828eaa99e7522",
       "event_key": null,
@@ -25305,13 +25453,10 @@
     }
   ],
   "discovery_summary": {
-    "roundup_pages_succeeded": 6,
-    "official_links_found": 2495,
-    "official_pages_verified": 3,
-    "new_records": 3,
-    "warnings": [
-      "support.notta.ai: HTTPError: HTTP Error 403: Forbidden",
-      "ScanNetSecurity（発見用）: robots.txt disallows this URL"
-    ]
+    "roundup_pages_succeeded": 7,
+    "official_links_found": 2505,
+    "official_pages_verified": 4,
+    "new_records": 4,
+    "warnings": []
   }
 }
