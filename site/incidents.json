@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T21:00:38.236368+00:00",
+  "updated_at": "2026-12-22T21:09:16.451079+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -25494,6 +25494,8 @@
     "official_links_found": 2514,
     "official_pages_verified": 0,
     "new_records": 0,
-    "warnings": []
+    "warnings": [
+      "www.densan-s.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
+    ]
   }
 }
