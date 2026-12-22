@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:54:41.218925+00:00",
+  "updated_at": "2026-12-22T04:08:28.141914+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,117 @@
     ]
   },
   "incidents": [
+    {
+      "id": "545fb83828eaa99e7522",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社システムへの不正アクセスに伴う情報漏えいについて",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "日付不明",
+      "posted_at": "2026-12-22T04:08:28.141914+00:00",
+      "status": "official",
+      "source": "当社システムへの不正アクセスに伴う情報漏えいについて",
+      "issuer": "当社システムへの不正アクセスに伴う情報漏えいについて",
+      "reported_org": "当社システムへの不正アクセスに伴う情報漏えいについて",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "２０２６年１１月６日 三井住友海上火災保険株式会社 当社システムへの不正アクセスに伴う情報漏えいについて ＭＳ＆ＡＤインシュアランス グループの三井住友海上火災保険株式会社（社長： 海山 裕）は、 ２０２６年１１月４日に当社オフィシャルサイトにてお知らせいたしました※１、 当社システムに対する 第三者からの不正アクセス検知に伴う影響調査の中で、 情報漏えいが発生したことを確認いたしました ので、お知らせいたします。",
+      "source_url": "https://www.ms-ins.com/news/fy2026/pdf/1106_1.pdf",
+      "official_host": "www.ms-ins.com",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-22T04:08:28.141914+00:00",
+      "updated_at": "2026-12-22T04:08:28.141914+00:00",
+      "reports": [
+        {
+          "title": "当社システムへの不正アクセスに伴う情報漏えいについて",
+          "date": "日付不明",
+          "source": "当社システムへの不正アクセスに伴う情報漏えいについて",
+          "issuer": "当社システムへの不正アクセスに伴う情報漏えいについて",
+          "source_url": "https://www.ms-ins.com/news/fy2026/pdf/1106_1.pdf",
+          "canonical_url": "https://www.ms-ins.com/news/fy2026/pdf/1106_1.pdf",
+          "official_host": "www.ms-ins.com",
+          "first_seen_at": "2026-12-22T04:08:28.141914+00:00",
+          "last_seen_at": "2026-12-22T04:08:28.141914+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7e7c2761e317bad02b9e",
+      "event_key": null,
+      "event_scope": "",
+      "name": "取引先ご担当者様等の個人情報を含む管理シートの誤共有に関するお詫びとお知らせ｜株式会社SmartHR",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-22T04:08:28.141914+00:00",
+      "status": "official",
+      "source": "取引先ご担当者様等の個人情報を含む管理シートの誤共有に関するお詫びとお知らせ｜株式会社SmartHR",
+      "issuer": "取引先ご担当者様等の個人情報を含む管理シートの誤共有に関するお詫びとお知らせ｜株式会社SmartHR",
+      "reported_org": "取引先ご担当者様等の個人情報を含む管理シートの誤共有に関するお詫びとお知らせ｜株式会社SmartHR",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026.12.14 カテゴリー お知らせ コーポレート クラウドサービス「Notion」のAI機能委託先への不正アクセスに関するお知らせ（第二報） 2026.12.03 カテゴリー お知らせ コーポレート SmartHRの10周年特設サイト、第14回Webグランプリの「企業グランプリ部門」で 「アクセシビリティ賞 優秀賞」を受賞 2026.12.03 カテゴリー お知らせ コーポレート SmartHR、プロダクトのアクセシビリティ向上に向け、JIS規格に基づく試験を開始 2026.11.26 カテゴリー お知ら。",
+      "source_url": "https://smarthr.co.jp/news/info/20261221",
+      "official_host": "smarthr.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-22T04:08:28.141914+00:00",
+      "updated_at": "2026-12-22T04:08:28.141914+00:00",
+      "reports": [
+        {
+          "title": "取引先ご担当者様等の個人情報を含む管理シートの誤共有に関するお詫びとお知らせ｜株式会社SmartHR",
+          "date": "2026-12-21",
+          "source": "取引先ご担当者様等の個人情報を含む管理シートの誤共有に関するお詫びとお知らせ｜株式会社SmartHR",
+          "issuer": "取引先ご担当者様等の個人情報を含む管理シートの誤共有に関するお詫びとお知らせ｜株式会社SmartHR",
+          "source_url": "https://smarthr.co.jp/news/info/20261221",
+          "canonical_url": "https://smarthr.co.jp/news/info/20261221",
+          "official_host": "smarthr.co.jp",
+          "first_seen_at": "2026-12-22T04:08:28.141914+00:00",
+          "last_seen_at": "2026-12-22T04:08:28.141914+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9c2f7ba4c4545567bf06",
+      "event_key": null,
+      "event_scope": "",
+      "name": "※ 当社システムへの不正アクセスに伴う情報漏えいについて（2026年11月6 日ニュースリリース）",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-11-06",
+      "posted_at": "2026-12-22T04:08:28.141914+00:00",
+      "status": "official",
+      "source": "※ 当社システムへの不正アクセスに伴う情報漏えいについて（2026年11月6 日ニュースリリース）",
+      "issuer": "※ 当社システムへの不正アクセスに伴う情報漏えいについて（2026年11月6 日ニュースリリース）",
+      "reported_org": "※ 当社システムへの不正アクセスに伴う情報漏えいについて（2026年11月6 日ニュースリリース）",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "２０２６年１１月３日 （更新）２０２６年１２月２１日 三井住友海上火災保険株式会社 不正アクセス検知に伴う一部サービスの一時停止について【更新】 現在、当社システムに対する第三者からの不正アクセスを検知したことに伴い、お客さま情報の保護と 被害の拡大防止、ならびに影響調査のため、以下のサービスを一時停止しております。※ 当社システムへの不正アクセスに伴う情報漏えいについて（2026年11月6 日ニュースリリース） ※ 前回掲載時からの更新箇所は、下線で表示しています。",
+      "source_url": "https://www.ms-ins.com/information/2026/information_1103_1.pdf",
+      "official_host": "www.ms-ins.com",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-22T04:08:28.141914+00:00",
+      "updated_at": "2026-12-22T04:08:28.141914+00:00",
+      "reports": [
+        {
+          "title": "※ 当社システムへの不正アクセスに伴う情報漏えいについて（2026年11月6 日ニュースリリース）",
+          "date": "2026-11-06",
+          "source": "※ 当社システムへの不正アクセスに伴う情報漏えいについて（2026年11月6 日ニュースリリース）",
+          "issuer": "※ 当社システムへの不正アクセスに伴う情報漏えいについて（2026年11月6 日ニュースリリース）",
+          "source_url": "https://www.ms-ins.com/information/2026/information_1103_1.pdf",
+          "canonical_url": "https://www.ms-ins.com/information/2026/information_1103_1.pdf",
+          "official_host": "www.ms-ins.com",
+          "first_seen_at": "2026-12-22T04:08:28.141914+00:00",
+          "last_seen_at": "2026-12-22T04:08:28.141914+00:00"
+        }
+      ]
+    },
     {
       "id": "5701f3d81913d564bfb1",
       "event_key": null,
@@ -25196,11 +25307,11 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 6,
     "official_links_found": 2495,
-    "official_pages_verified": 6,
-    "new_records": 6,
+    "official_pages_verified": 3,
+    "new_records": 3,
     "warnings": [
       "support.notta.ai: HTTPError: HTTP Error 403: Forbidden",
-      "ScanNetSecurity（発見用）: TimeoutError: The read operation timed out"
+      "ScanNetSecurity（発見用）: robots.txt disallows this URL"
     ]
   }
 }
