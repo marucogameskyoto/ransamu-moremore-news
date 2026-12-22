@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:02:46.813654+00:00",
+  "updated_at": "2026-12-22T03:54:41.218925+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,228 @@
     ]
   },
   "incidents": [
+    {
+      "id": "5701f3d81913d564bfb1",
+      "event_key": null,
+      "event_scope": "",
+      "name": "外部サービス提供元への不正アクセスによる個⼈情報流出に関するお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "日付不明",
+      "posted_at": "2026-12-22T03:54:41.218925+00:00",
+      "status": "official",
+      "source": "外部サービス提供元への不正アクセスによる個⼈情報流出に関するお詫びとお知らせ",
+      "issuer": "外部サービス提供元への不正アクセスによる個⼈情報流出に関するお詫びとお知らせ",
+      "reported_org": "外部サービス提供元への不正アクセスによる個⼈情報流出に関するお詫びとお知らせ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026 年 11 ⽉ 20 ⽇ お客様・取引先各位 三⾕商事株式会社 外部サービス提供元への不正アクセスによる個⼈情報流出に関するお詫びとお知らせ 当社が運営するオンラインショップの受注管理業務に利⽤している株式会社 GoQSystem（以下、 GoQSystem 社）のシステムが、外部の第三者による不正アクセスを受け、GoQSystem 社が管理する注 ⽂データの⼀部が外部に持ち出され、その中に当社のお客様情報が含まれていることが判明いたしまし た。",
+      "source_url": "https://www.mitani-corp.co.jp/release/%E5%A4%96%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E6%8F%90%E4%BE%9B%E5%85%83%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_2026%E5%B9%B411%E6%9C%8820%E6%97%A5.pdf",
+      "official_host": "www.mitani-corp.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-22T03:54:41.218925+00:00",
+      "updated_at": "2026-12-22T03:54:41.218925+00:00",
+      "reports": [
+        {
+          "title": "外部サービス提供元への不正アクセスによる個⼈情報流出に関するお詫びとお知らせ",
+          "date": "日付不明",
+          "source": "外部サービス提供元への不正アクセスによる個⼈情報流出に関するお詫びとお知らせ",
+          "issuer": "外部サービス提供元への不正アクセスによる個⼈情報流出に関するお詫びとお知らせ",
+          "source_url": "https://www.mitani-corp.co.jp/release/%E5%A4%96%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E6%8F%90%E4%BE%9B%E5%85%83%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_2026%E5%B9%B411%E6%9C%8820%E6%97%A5.pdf",
+          "canonical_url": "https://www.mitani-corp.co.jp/release/%E5%A4%96%E9%83%A8%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E6%8F%90%E4%BE%9B%E5%85%83%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_2026%E5%B9%B411%E6%9C%8820%E6%97%A5.pdf",
+          "official_host": "www.mitani-corp.co.jp",
+          "first_seen_at": "2026-12-22T03:54:41.218925+00:00",
+          "last_seen_at": "2026-12-22T03:54:41.218925+00:00"
+        }
+      ]
+    },
+    {
+      "id": "abfff9fb2f4ac2393a5a",
+      "event_key": null,
+      "event_scope": "",
+      "name": "システムサービス提供事業者へのサイバー攻撃に伴うお客さま情報流出の可能性について （第三報・調査結果および再発防止策について）｜大東ガスコーポレート",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-22",
+      "posted_at": "2026-12-22T03:54:41.218925+00:00",
+      "status": "official",
+      "source": "システムサービス提供事業者へのサイバー攻撃に伴うお客さま情報流出の可能性について （第三報・調査結果および再発防止策について）｜大東ガスコーポレート",
+      "issuer": "システムサービス提供事業者へのサイバー攻撃に伴うお客さま情報流出の可能性について （第三報・調査結果および再発防止策について）｜大東ガスコーポレート",
+      "reported_org": "システムサービス提供事業者へのサイバー攻撃に伴うお客さま情報流出の可能性について （第三報・調査結果および再発防止策について）｜大東ガスコーポレート",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 124000,
+      "detail": "不正アクセスを受けた環境には、過去に両毛システムズが業務上取り扱った当社のお客さま情報を含むファイルが残っていたため、当社のお客さま情報が外部へ流出した可能性を否定できない状況です。２．流出した可能性のある情報とお客さまへのお願い 2023年11月～2024年4月の間で大東ガスをご利用いただいていたお客さま約124,000件の以下の情報が含まれていた可能性があります。",
+      "source_url": "https://www.daitogas.co.jp/info/248",
+      "official_host": "www.daitogas.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-22T03:54:41.218925+00:00",
+      "updated_at": "2026-12-22T03:54:41.218925+00:00",
+      "reports": [
+        {
+          "title": "システムサービス提供事業者へのサイバー攻撃に伴うお客さま情報流出の可能性について （第三報・調査結果および再発防止策について）｜大東ガスコーポレート",
+          "date": "2026-12-22",
+          "source": "システムサービス提供事業者へのサイバー攻撃に伴うお客さま情報流出の可能性について （第三報・調査結果および再発防止策について）｜大東ガスコーポレート",
+          "issuer": "システムサービス提供事業者へのサイバー攻撃に伴うお客さま情報流出の可能性について （第三報・調査結果および再発防止策について）｜大東ガスコーポレート",
+          "source_url": "https://www.daitogas.co.jp/info/248",
+          "canonical_url": "https://www.daitogas.co.jp/info/248",
+          "official_host": "www.daitogas.co.jp",
+          "first_seen_at": "2026-12-22T03:54:41.218925+00:00",
+          "last_seen_at": "2026-12-22T03:54:41.218925+00:00"
+        }
+      ]
+    },
+    {
+      "id": "21927c16fe690ee7d73c",
+      "event_key": null,
+      "event_scope": "",
+      "name": "業務委託先への不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-22T03:54:41.218925+00:00",
+      "status": "official",
+      "source": "業務委託先への不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ",
+      "issuer": "業務委託先への不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ",
+      "reported_org": "業務委託先への不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026 年 12 月 21 日 各 位 株式会社八十二長野銀行 業務委託先への不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ 株式会社八十二長野銀行が業務委託先から提供を受けている WEB システム「諸届 Web 受付システム」に おいて、不正アクセスにより、お客さま情報の一部が第三者に閲覧された可能性があることが判明いたし ました。",
+      "source_url": "https://bank.82group.jp/file.jsp?id=release%2F2026%2Fpdf%2Fnews20261221.pdf",
+      "official_host": "bank.82group.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-22T03:54:41.218925+00:00",
+      "updated_at": "2026-12-22T03:54:41.218925+00:00",
+      "reports": [
+        {
+          "title": "業務委託先への不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ",
+          "date": "2026-12-21",
+          "source": "業務委託先への不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ",
+          "issuer": "業務委託先への不正アクセスによるお客さま情報漏えいに関するお詫びとお知らせ",
+          "source_url": "https://bank.82group.jp/file.jsp?id=release%2F2026%2Fpdf%2Fnews20261221.pdf",
+          "canonical_url": "https://bank.82group.jp/file.jsp?id=release%2F2026%2Fpdf%2Fnews20261221.pdf",
+          "official_host": "bank.82group.jp",
+          "first_seen_at": "2026-12-22T03:54:41.218925+00:00",
+          "last_seen_at": "2026-12-22T03:54:41.218925+00:00"
+        }
+      ]
+    },
+    {
+      "id": "c1ebaf2a7e26a484aab4",
+      "event_key": null,
+      "event_scope": "",
+      "name": "業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ（第二報）｜大切なお知らせ｜ソフト９９",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-22T03:54:41.218925+00:00",
+      "status": "official",
+      "source": "業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ（第二報）｜大切なお知らせ｜ソフト９９",
+      "issuer": "業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ（第二報）｜大切なお知らせ｜ソフト９９",
+      "reported_org": "業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ（第二報）｜大切なお知らせ｜ソフト９９",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ（第二報）｜大切なお知らせ｜ソフト９９ ソフト９９コーポレーション お客様サポート オンラインショップ オンラインショップ ソフト９９公式オンラインショップ ココトリコ公式ショップ Language Select Language 日本語 English 中文（繁体字） Español Português 商品情報 商品情報トップ 洗車 補修 メンテナンス・ アクセサリー 住まいのお手入れ メガネ関連 スポーツ関連 ブランドから探す トラブル・。",
+      "source_url": "https://www.soft99.co.jp/important/detail/261221",
+      "official_host": "www.soft99.co.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-22T03:54:41.218925+00:00",
+      "updated_at": "2026-12-22T03:54:41.218925+00:00",
+      "reports": [
+        {
+          "title": "業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ（第二報）｜大切なお知らせ｜ソフト９９",
+          "date": "2026-12-21",
+          "source": "業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ（第二報）｜大切なお知らせ｜ソフト９９",
+          "issuer": "業務委託企業への不正アクセスによる個人情報流出に関するお詫びとお知らせ（第二報）｜大切なお知らせ｜ソフト９９",
+          "source_url": "https://www.soft99.co.jp/important/detail/261221",
+          "canonical_url": "https://www.soft99.co.jp/important/detail/261221",
+          "official_host": "www.soft99.co.jp",
+          "first_seen_at": "2026-12-22T03:54:41.218925+00:00",
+          "last_seen_at": "2026-12-22T03:54:41.218925+00:00"
+        }
+      ]
+    },
+    {
+      "id": "513a2a7edd655ae502d0",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社子会社における不正アクセスによるシステム障害について｜ニュースリリース｜雪印メグミルク株式会社 - Love Earth. Love Life.",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-21",
+      "posted_at": "2026-12-22T03:54:41.218925+00:00",
+      "status": "official",
+      "source": "当社子会社における不正アクセスによるシステム障害について｜ニュースリリース｜雪印メグミルク株式会社 - Love Earth. Love Life.",
+      "issuer": "当社子会社における不正アクセスによるシステム障害について｜ニュースリリース｜雪印メグミルク株式会社 - Love Earth. Love Life.",
+      "reported_org": "当社子会社における不正アクセスによるシステム障害について｜ニュースリリース｜雪印メグミルク株式会社 - Love Earth. Love Life.",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "コンテンツを探す CM動画 メンバー会員 閉じる レシピ お料理レシピTOP 特集一覧 レシピを選ぶ レシピを選ぶ レシピ動画 栗原はるみのミルクのある生活 チーズクラブ 閉じる サステナビリティ サステナビリティTOP トップメッセージ 雪印メグミルクグループの理念体系 サステナビリティ経営 重要課題（マテリアリティ）特定プロセス 雪印メグミルクレポート （統合報告書） ESGデータ集 Environment（環境） Society（社会） Governance（ガバナンス） 閉じる 会社情報 会社情報TOP 。",
+      "source_url": "https://www.meg-snow.com/news/detail/36173",
+      "official_host": "www.meg-snow.com",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-22T03:54:41.218925+00:00",
+      "updated_at": "2026-12-22T03:54:41.218925+00:00",
+      "reports": [
+        {
+          "title": "当社子会社における不正アクセスによるシステム障害について｜ニュースリリース｜雪印メグミルク株式会社 - Love Earth. Love Life.",
+          "date": "2026-12-21",
+          "source": "当社子会社における不正アクセスによるシステム障害について｜ニュースリリース｜雪印メグミルク株式会社 - Love Earth. Love Life.",
+          "issuer": "当社子会社における不正アクセスによるシステム障害について｜ニュースリリース｜雪印メグミルク株式会社 - Love Earth. Love Life.",
+          "source_url": "https://www.meg-snow.com/news/detail/36173",
+          "canonical_url": "https://www.meg-snow.com/news/detail/36173",
+          "official_host": "www.meg-snow.com",
+          "first_seen_at": "2026-12-22T03:54:41.218925+00:00",
+          "last_seen_at": "2026-12-22T03:54:41.218925+00:00"
+        }
+      ]
+    },
+    {
+      "id": "3d82cda46908c64251c0",
+      "event_key": null,
+      "event_scope": "",
+      "name": "アンケートフォームシステム「i-entry」への不正アクセスによる個人情報流出に関するお詫びとお知らせ | 株式会社スカラコミュニケーションズ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-08",
+      "posted_at": "2026-12-22T03:54:41.218925+00:00",
+      "status": "official",
+      "source": "アンケートフォームシステム「i-entry」への不正アクセスによる個人情報流出に関するお詫びとお知らせ | 株式会社スカラコミュニケーションズ",
+      "issuer": "アンケートフォームシステム「i-entry」への不正アクセスによる個人情報流出に関するお詫びとお知らせ | 株式会社スカラコミュニケーションズ",
+      "reported_org": "アンケートフォームシステム「i-entry」への不正アクセスによる個人情報流出に関するお詫びとお知らせ | 株式会社スカラコミュニケーションズ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "当社は2026年10月6日にFAQシステム「i-ask」（以下「i-ask」）への不正アクセスについて公表し、再発防止策に全社を挙げて取り組んでまいりました。そのような中で再び不正アクセスによる情報流出を招き、利用企業様、お客様ならびに関係者の皆様に重ねて多大なるご迷惑とご心配をおかけしておりますことを、深くお詫び申し上げます。",
+      "source_url": "https://scala-com.jp/news/2026/12-1",
+      "official_host": "scala-com.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-22T03:54:41.218925+00:00",
+      "updated_at": "2026-12-22T03:54:41.218925+00:00",
+      "reports": [
+        {
+          "title": "アンケートフォームシステム「i-entry」への不正アクセスによる個人情報流出に関するお詫びとお知らせ | 株式会社スカラコミュニケーションズ",
+          "date": "2026-12-08",
+          "source": "アンケートフォームシステム「i-entry」への不正アクセスによる個人情報流出に関するお詫びとお知らせ | 株式会社スカラコミュニケーションズ",
+          "issuer": "アンケートフォームシステム「i-entry」への不正アクセスによる個人情報流出に関するお詫びとお知らせ | 株式会社スカラコミュニケーションズ",
+          "source_url": "https://scala-com.jp/news/2026/12-1",
+          "canonical_url": "https://scala-com.jp/news/2026/12-1",
+          "official_host": "scala-com.jp",
+          "first_seen_at": "2026-12-22T03:54:41.218925+00:00",
+          "last_seen_at": "2026-12-22T03:54:41.218925+00:00"
+        }
+      ]
+    },
     {
       "id": "f9cf114ddb49b377b865",
       "event_key": null,
@@ -24972,15 +25194,13 @@
     }
   ],
   "discovery_summary": {
-    "roundup_pages_succeeded": 7,
-    "official_links_found": 2481,
-    "official_pages_verified": 2,
-    "new_records": 2,
+    "roundup_pages_succeeded": 6,
+    "official_links_found": 2495,
+    "official_pages_verified": 6,
+    "new_records": 6,
     "warnings": [
       "support.notta.ai: HTTPError: HTTP Error 403: Forbidden",
-      "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm",
-      "www.holdings.toppan.com: DependencyError: cryptography>=3.1 is required for AES algorithm",
-      "www.densan-s.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
+      "ScanNetSecurity（発見用）: TimeoutError: The read operation timed out"
     ]
   }
 }
