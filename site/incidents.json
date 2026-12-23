@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:12:01.528Z",
+  "updated_at": "2026-12-23T12:13:09.254447+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,117 @@
     ]
   },
   "incidents": [
+    {
+      "id": "ca348a856db600c11ee5",
+      "event_key": null,
+      "event_scope": "",
+      "name": "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ｜日本ケンタッキー・フライド・チキン株式会社 KENTUCKY FRIED CHICKEN JAPAN,LTD",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-23",
+      "posted_at": "2026-12-23T12:13:09.254447+00:00",
+      "status": "official",
+      "source": "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ｜日本ケンタッキー・フライド・チキン株式会社 KENTUCKY FRIED CHICKEN JAPAN,LTD",
+      "issuer": "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ｜日本ケンタッキー・フライド・チキン株式会社 KENTUCKY FRIED CHICKEN JAPAN,LTD",
+      "reported_org": "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ｜日本ケンタッキー・フライド・チキン株式会社 KENTUCKY FRIED CHICKEN JAPAN,LTD",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "このたび、当社が利用する外部事業者のクラウド型データ分析サービスにおいて、第三者による不正アクセスが発生し、当社のお客さまの個人情報の一部が外部に流出した可能性があることが判明いたしました。1. 流出した可能性のある情報について 2026年12月18日、当該サービスにおいて、第三者による不正アクセスが発生し、お客さまの個人情報に対する不正なデータ抽出操作が行われたことが12月19日に判明いたしました。",
+      "source_url": "https://japan.kfc.co.jp/news_release/8208",
+      "official_host": "japan.kfc.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-23T12:13:09.254447+00:00",
+      "updated_at": "2026-12-23T12:13:09.254447+00:00",
+      "reports": [
+        {
+          "title": "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ｜日本ケンタッキー・フライド・チキン株式会社 KENTUCKY FRIED CHICKEN JAPAN,LTD",
+          "date": "2026-12-23",
+          "source": "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ｜日本ケンタッキー・フライド・チキン株式会社 KENTUCKY FRIED CHICKEN JAPAN,LTD",
+          "issuer": "外部事業者クラウドサービスへの不正アクセスに伴う 個人情報流出の可能性に関するお詫びとお知らせ｜日本ケンタッキー・フライド・チキン株式会社 KENTUCKY FRIED CHICKEN JAPAN,LTD",
+          "source_url": "https://japan.kfc.co.jp/news_release/8208",
+          "canonical_url": "https://japan.kfc.co.jp/news_release/8208",
+          "official_host": "japan.kfc.co.jp",
+          "first_seen_at": "2026-12-23T12:13:09.254447+00:00",
+          "last_seen_at": "2026-12-23T12:13:09.254447+00:00"
+        }
+      ]
+    },
+    {
+      "id": "jreast-20261223",
+      "event_key": null,
+      "event_scope": "",
+      "name": "JRE ID漏えいの発生について",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-23",
+      "posted_at": "2026-12-23T12:12:01.528Z",
+      "status": "official",
+      "source": "東日本旅客鉄道株式会社",
+      "issuer": "東日本旅客鉄道株式会社",
+      "reported_org": "東日本旅客鉄道株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": 2022,
+      "leaked_records": null,
+      "detail": "12月18日に公表した事案とは異なる手法による攻撃で、えきねっとのJRE IDが2,022人分漏えいしたことを12月21日に確認。追加対策を実施し、発生経緯を調査中。",
+      "source_url": "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf",
+      "official_host": "www.jreast.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-23T12:12:01.528Z",
+      "updated_at": "2026-12-23T12:12:01.528Z",
+      "reports": [
+        {
+          "title": "JRE ID漏えいの発生について",
+          "date": "2026-12-23",
+          "source": "東日本旅客鉄道株式会社",
+          "issuer": "東日本旅客鉄道株式会社",
+          "source_url": "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf",
+          "canonical_url": "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf",
+          "official_host": "www.jreast.co.jp",
+          "first_seen_at": "2026-12-23T12:12:01.528Z",
+          "last_seen_at": "2026-12-23T12:12:01.528Z"
+        }
+      ]
+    },
+    {
+      "id": "unitedarrows-20261222",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社システムへの不正アクセスに関する個人情報漏えいのお詫びとお知らせ＜第二報＞",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-22",
+      "posted_at": "2026-12-23T12:12:01.528Z",
+      "status": "official",
+      "source": "株式会社ユナイテッドアローズ",
+      "issuer": "株式会社ユナイテッドアローズ",
+      "reported_org": "株式会社ユナイテッドアローズ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": 5420000,
+      "leaked_records": null,
+      "detail": "オンラインストアの管理・分析システムへの不正アクセスで情報の持ち出しを確認。管理システムのみ約131万人、分析システムのみ約275万人、両方約136万人。公表された区分の合計は約542万人。",
+      "source_url": "https://www.united-arrows.co.jp/news/16762/",
+      "official_host": "www.united-arrows.co.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-23T12:12:01.528Z",
+      "updated_at": "2026-12-23T12:12:01.528Z",
+      "reports": [
+        {
+          "title": "当社システムへの不正アクセスに関する個人情報漏えいのお詫びとお知らせ＜第二報＞",
+          "date": "2026-12-22",
+          "source": "株式会社ユナイテッドアローズ",
+          "issuer": "株式会社ユナイテッドアローズ",
+          "source_url": "https://www.united-arrows.co.jp/news/16762/",
+          "canonical_url": "https://www.united-arrows.co.jp/news/16762/",
+          "official_host": "www.united-arrows.co.jp",
+          "first_seen_at": "2026-12-23T12:12:01.528Z",
+          "last_seen_at": "2026-12-23T12:12:01.528Z"
+        }
+      ]
+    },
     {
       "id": "23168358da9a2c6e07be",
       "event_key": null,
@@ -25820,85 +25931,11 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
-    },
-    {
-      "id": "jreast-20261223",
-      "event_key": null,
-      "event_scope": "",
-      "name": "JRE ID漏えいの発生について",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-12-23",
-      "posted_at": "2026-12-23T12:12:01.528Z",
-      "status": "official",
-      "source": "東日本旅客鉄道株式会社",
-      "issuer": "東日本旅客鉄道株式会社",
-      "reported_org": "東日本旅客鉄道株式会社",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": 2022,
-      "leaked_records": null,
-      "detail": "12月18日に公表した事案とは異なる手法による攻撃で、えきねっとのJRE IDが2,022人分漏えいしたことを12月21日に確認。追加対策を実施し、発生経緯を調査中。",
-      "source_url": "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf",
-      "official_host": "www.jreast.co.jp",
-      "discovered_from": "official-disclosure",
-      "last_seen_at": "2026-12-23T12:12:01.528Z",
-      "updated_at": "2026-12-23T12:12:01.528Z",
-      "reports": [
-        {
-          "title": "JRE ID漏えいの発生について",
-          "date": "2026-12-23",
-          "source": "東日本旅客鉄道株式会社",
-          "issuer": "東日本旅客鉄道株式会社",
-          "source_url": "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf",
-          "canonical_url": "https://www.jreast.co.jp/press/2026/20261223_ho01.pdf",
-          "official_host": "www.jreast.co.jp",
-          "first_seen_at": "2026-12-23T12:12:01.528Z",
-          "last_seen_at": "2026-12-23T12:12:01.528Z"
-        }
-      ]
-    },
-    {
-      "id": "unitedarrows-20261222",
-      "event_key": null,
-      "event_scope": "",
-      "name": "当社システムへの不正アクセスに関する個人情報漏えいのお詫びとお知らせ＜第二報＞",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-12-22",
-      "posted_at": "2026-12-23T12:12:01.528Z",
-      "status": "official",
-      "source": "株式会社ユナイテッドアローズ",
-      "issuer": "株式会社ユナイテッドアローズ",
-      "reported_org": "株式会社ユナイテッドアローズ",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": 5420000,
-      "leaked_records": null,
-      "detail": "オンラインストアの管理・分析システムへの不正アクセスで情報の持ち出しを確認。管理システムのみ約131万人、分析システムのみ約275万人、両方約136万人。公表された区分の合計は約542万人。",
-      "source_url": "https://www.united-arrows.co.jp/news/16762/",
-      "official_host": "www.united-arrows.co.jp",
-      "discovered_from": "official-disclosure",
-      "last_seen_at": "2026-12-23T12:12:01.528Z",
-      "updated_at": "2026-12-23T12:12:01.528Z",
-      "reports": [
-        {
-          "title": "当社システムへの不正アクセスに関する個人情報漏えいのお詫びとお知らせ＜第二報＞",
-          "date": "2026-12-22",
-          "source": "株式会社ユナイテッドアローズ",
-          "issuer": "株式会社ユナイテッドアローズ",
-          "source_url": "https://www.united-arrows.co.jp/news/16762/",
-          "canonical_url": "https://www.united-arrows.co.jp/news/16762/",
-          "official_host": "www.united-arrows.co.jp",
-          "first_seen_at": "2026-12-23T12:12:01.528Z",
-          "last_seen_at": "2026-12-23T12:12:01.528Z"
-        }
-      ]
     }
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2535,
+    "official_links_found": 2540,
     "official_pages_verified": 1,
     "new_records": 1,
     "warnings": []
