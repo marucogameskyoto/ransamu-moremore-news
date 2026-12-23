@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:16:17.089967+00:00",
+  "updated_at": "2026-12-23T19:23:27.493745+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -30,7 +30,7 @@
       "incident_count": null,
       "incident_count_label": null,
       "affected_people": null,
-      "leaked_records": null,
+      "leaked_records": 784,
       "detail": "当社では、不正アクセスの事実の判明後、実際に漏えいした可能性のあるデータを調べ、被害範囲の特定を進めておりました。2. 漏えいの可能性のある個人情報について 2026年10月5日から10月24日までの期間において業務の中で取り扱った情報であり、対象は以下の通り、 延べ784件となります。",
       "source_url": "https://cover-corp.com/news/detail/c2026122301",
       "official_host": "cover-corp.com",
@@ -26084,8 +26084,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2545,
-    "official_pages_verified": 2,
-    "new_records": 2,
+    "official_pages_verified": 0,
+    "new_records": 0,
     "warnings": []
   }
 }
