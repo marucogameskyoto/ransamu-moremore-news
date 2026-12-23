@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:59:32.597Z",
+  "updated_at": "2026-12-23T15:00:36.671072+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,80 @@
     ]
   },
   "incidents": [
+    {
+      "id": "13a8bc2d5ab365eada10",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-23",
+      "posted_at": "2026-12-23T15:00:36.671072+00:00",
+      "status": "official",
+      "source": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び",
+      "issuer": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び",
+      "reported_org": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び MENU ご利用ガイド サポート 店舗一覧 注文確認 比較リスト 0 カート 0 法人・個人事業主向け ログイン /会員登録 ご購入前の相談はこちら > 個人 03-4332-9656 法人 03-5294-2041 すべて すべてのカテゴリー パソコン PCパーツ 周辺機器 中古販売 パソコン PCパーツ 周辺機器 中古販売 中古買取 サポート・サービス 法人・個人事業主向け パソコン TOP ■用途・目的から探す ゲーミングPC。",
+      "source_url": "https://www.dospara.co.jp/event/info-261223.html",
+      "official_host": "www.dospara.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-23T15:00:36.671072+00:00",
+      "updated_at": "2026-12-23T15:00:36.671072+00:00",
+      "reports": [
+        {
+          "title": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び",
+          "date": "2026-12-23",
+          "source": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び",
+          "issuer": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び",
+          "source_url": "https://www.dospara.co.jp/event/info-261223.html",
+          "canonical_url": "https://www.dospara.co.jp/event/info-261223.html",
+          "official_host": "www.dospara.co.jp",
+          "first_seen_at": "2026-12-23T15:00:36.671072+00:00",
+          "last_seen_at": "2026-12-23T15:00:36.671072+00:00"
+        }
+      ]
+    },
+    {
+      "id": "jfa-00037203",
+      "event_key": null,
+      "event_scope": "",
+      "name": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-23",
+      "posted_at": "2026-12-23T14:59:32.597Z",
+      "status": "official",
+      "source": "公益財団法人日本サッカー協会",
+      "issuer": "公益財団法人日本サッカー協会",
+      "reported_org": "公益財団法人日本サッカー協会",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "運営サービスへの不正アクセスにより、JFAメディアチャンネル10名、指導者向けEラーニング4件と協力会社メール4件、審判登録番号193件、制作担当者用ツールのメール3件の漏えいを確認。別途、メディアチャンネル約4,200名に漏えいのおそれ。",
+      "source_url": "https://www.jfa.jp/about_jfa/news/00037203/",
+      "official_host": "www.jfa.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-23T14:59:32.597Z",
+      "updated_at": "2026-12-23T14:59:32.597Z",
+      "reports": [
+        {
+          "title": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+          "date": "2026-12-23",
+          "source": "公益財団法人日本サッカー協会",
+          "issuer": "公益財団法人日本サッカー協会",
+          "source_url": "https://www.jfa.jp/about_jfa/news/00037203/",
+          "canonical_url": "https://www.jfa.jp/about_jfa/news/00037203/",
+          "official_host": "www.jfa.jp",
+          "first_seen_at": "2026-12-23T14:59:32.597Z",
+          "last_seen_at": "2026-12-23T14:59:32.597Z"
+        }
+      ]
+    },
     {
       "id": "ca348a856db600c11ee5",
       "event_key": null,
@@ -25931,50 +26005,13 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
-    },
-    {
-      "id": "jfa-00037203",
-      "event_key": null,
-      "event_scope": "",
-      "name": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-12-23",
-      "posted_at": "2026-12-23T14:59:32.597Z",
-      "status": "official",
-      "source": "公益財団法人日本サッカー協会",
-      "issuer": "公益財団法人日本サッカー協会",
-      "reported_org": "公益財団法人日本サッカー協会",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": null,
-      "leaked_records": null,
-      "detail": "運営サービスへの不正アクセスにより、JFAメディアチャンネル10名、指導者向けEラーニング4件と協力会社メール4件、審判登録番号193件、制作担当者用ツールのメール3件の漏えいを確認。別途、メディアチャンネル約4,200名に漏えいのおそれ。",
-      "source_url": "https://www.jfa.jp/about_jfa/news/00037203/",
-      "official_host": "www.jfa.jp",
-      "discovered_from": "official-disclosure",
-      "last_seen_at": "2026-12-23T14:59:32.597Z",
-      "updated_at": "2026-12-23T14:59:32.597Z",
-      "reports": [
-        {
-          "title": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-          "date": "2026-12-23",
-          "source": "公益財団法人日本サッカー協会",
-          "issuer": "公益財団法人日本サッカー協会",
-          "source_url": "https://www.jfa.jp/about_jfa/news/00037203/",
-          "canonical_url": "https://www.jfa.jp/about_jfa/news/00037203/",
-          "official_host": "www.jfa.jp",
-          "first_seen_at": "2026-12-23T14:59:32.597Z",
-          "last_seen_at": "2026-12-23T14:59:32.597Z"
-        }
-      ]
     }
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2540,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_links_found": 2541,
+    "official_pages_verified": 1,
+    "new_records": 1,
     "warnings": []
   }
 }
