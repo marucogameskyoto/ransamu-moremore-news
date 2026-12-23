@@ -37,6 +37,8 @@ def canonical_url(value):
     query = [(key, val) for key, val in parse_qsl(parsed.query, keep_blank_values=True)
              if not key.casefold().startswith("utm_") and key.casefold() not in TRACKING_PARAMS]
     path = parsed.path.rstrip("/") or "/"
+    if parsed.hostname == "www.jfa.jp" and re.fullmatch(r"/news/\d{8}", path):
+        path = "/about_jfa" + path
     return urlunparse((parsed.scheme.lower(), parsed.netloc.lower(), path, "", urlencode(sorted(query)), ""))
 
 
