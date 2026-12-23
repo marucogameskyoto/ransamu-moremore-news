@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:59:25.921Z",
+  "updated_at": "2026-12-23T23:00:28.640468+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,43 @@
     ]
   },
   "incidents": [
+    {
+      "id": "2ee36cd51aef93432479",
+      "event_key": null,
+      "event_scope": "",
+      "name": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2023-12-23",
+      "posted_at": "2026-12-23T23:00:28.640468+00:00",
+      "status": "official",
+      "source": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+      "issuer": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+      "reported_org": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "調査の結果、第三者がシステムの脆弱性を利用して不正アクセスを行い、利用登録されている皆様のうち一部の方々の個人情報の漏えいが確認されました。",
+      "source_url": "https://www.jfa.jp/news/00037203",
+      "official_host": "www.jfa.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-23T23:00:28.640468+00:00",
+      "updated_at": "2026-12-23T23:00:28.640468+00:00",
+      "reports": [
+        {
+          "title": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+          "date": "2023-12-23",
+          "source": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+          "issuer": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+          "source_url": "https://www.jfa.jp/news/00037203",
+          "canonical_url": "https://www.jfa.jp/news/00037203",
+          "official_host": "www.jfa.jp",
+          "first_seen_at": "2026-12-23T23:00:28.640468+00:00",
+          "last_seen_at": "2026-12-23T23:00:28.640468+00:00"
+        }
+      ]
+    },
     {
       "id": "556ebb71d89f6cd93d95",
       "event_key": null,
@@ -7247,43 +7284,6 @@
       ]
     },
     {
-      "id": "275fd28f3a29ae2f5a1c",
-      "event_key": null,
-      "event_scope": "",
-      "name": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-11-25",
-      "posted_at": "2026-12-05T04:21:03.835585+00:00",
-      "status": "official",
-      "source": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
-      "issuer": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
-      "reported_org": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": null,
-      "leaked_records": null,
-      "detail": "2026.11.25 プレスリリース 当社サービスに対する不正アクセスに関するお知らせ 平素より当社サービスをご利用いただき、誠にありがとうございます。２． 情報漏えいの可能性 本件により、健診予約システムをご利用いただいているお客様からお預かりしている個人情報を含む健診予約情報が、外部の第三者に閲覧または取得された可能性があります。",
-      "source_url": "https://www.valuehr.com/news/news_20261125.html",
-      "official_host": "www.valuehr.com",
-      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
-      "last_seen_at": "2026-12-05T04:21:03.835585+00:00",
-      "updated_at": "2026-12-05T04:21:03.835585+00:00",
-      "reports": [
-        {
-          "title": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
-          "date": "2026-11-25",
-          "source": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
-          "issuer": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
-          "source_url": "https://www.valuehr.com/news/news_20261125.html",
-          "canonical_url": "https://www.valuehr.com/news/news_20261125.html",
-          "official_host": "www.valuehr.com",
-          "first_seen_at": "2026-12-05T04:21:03.835585+00:00",
-          "last_seen_at": "2026-12-05T04:21:03.835585+00:00"
-        }
-      ]
-    },
-    {
       "id": "69d4116f4e5b642d1307",
       "event_key": null,
       "event_scope": "",
@@ -7352,6 +7352,43 @@
           "source_url": "https://corporate.resocia.jp/info/news/20261126_info",
           "canonical_url": "https://corporate.resocia.jp/info/news/20261126_info",
           "official_host": "corporate.resocia.jp",
+          "first_seen_at": "2026-12-05T04:21:03.835585+00:00",
+          "last_seen_at": "2026-12-05T04:21:03.835585+00:00"
+        }
+      ]
+    },
+    {
+      "id": "275fd28f3a29ae2f5a1c",
+      "event_key": null,
+      "event_scope": "",
+      "name": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-11-25",
+      "posted_at": "2026-12-05T04:21:03.835585+00:00",
+      "status": "official",
+      "source": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
+      "issuer": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
+      "reported_org": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026.11.25 プレスリリース 当社サービスに対する不正アクセスに関するお知らせ 平素より当社サービスをご利用いただき、誠にありがとうございます。２． 情報漏えいの可能性 本件により、健診予約システムをご利用いただいているお客様からお預かりしている個人情報を含む健診予約情報が、外部の第三者に閲覧または取得された可能性があります。",
+      "source_url": "https://www.valuehr.com/news/news_20261125.html",
+      "official_host": "www.valuehr.com",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-05T04:21:03.835585+00:00",
+      "updated_at": "2026-12-05T04:21:03.835585+00:00",
+      "reports": [
+        {
+          "title": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
+          "date": "2026-11-25",
+          "source": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
+          "issuer": "プレスリリース/お知らせ｜株式会社バリューＨＲ",
+          "source_url": "https://www.valuehr.com/news/news_20261125.html",
+          "canonical_url": "https://www.valuehr.com/news/news_20261125.html",
+          "official_host": "www.valuehr.com",
           "first_seen_at": "2026-12-05T04:21:03.835585+00:00",
           "last_seen_at": "2026-12-05T04:21:03.835585+00:00"
         }
@@ -16662,6 +16699,43 @@
       ]
     },
     {
+      "id": "256c4116799049f84e42",
+      "event_key": null,
+      "event_scope": "",
+      "name": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-11-11",
+      "posted_at": "2026-11-12T03:54:38.833622+00:00",
+      "status": "official",
+      "source": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
+      "issuer": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
+      "reported_org": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "） JFA サッカー活動の再開に向けたガイドライン 日本サッカー協会 100周年特設サイト アクセス・フォー・オール JFA×文京 Dream Project JFA DREAM FUND JFA PARTNERSHIP PROJECT for DREAM JFA/Jリーグ協働事業 女子サッカー フットサル ビーチサッカー ドキュメント JFAへの登録 チケット／グッズ 競技規則 各種規則等 Q & A リンク JFAメールマガジン 公益財団法人 日本サッカー協会（JFA） TOP 会長メッセージ TOP 就任の。",
+      "source_url": "https://www.jfa.jp/about_jfa/news/00037015",
+      "official_host": "www.jfa.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-11-12T03:54:38.833622+00:00",
+      "updated_at": "2026-11-12T03:54:38.833622+00:00",
+      "reports": [
+        {
+          "title": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
+          "date": "2026-11-11",
+          "source": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
+          "issuer": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
+          "source_url": "https://www.jfa.jp/about_jfa/news/00037015",
+          "canonical_url": "https://www.jfa.jp/about_jfa/news/00037015",
+          "official_host": "www.jfa.jp",
+          "first_seen_at": "2026-11-12T03:54:38.833622+00:00",
+          "last_seen_at": "2026-11-12T03:54:38.833622+00:00"
+        }
+      ]
+    },
+    {
       "id": "5edbe3ebe4043a8c7cc6",
       "event_key": null,
       "event_scope": "",
@@ -16730,43 +16804,6 @@
           "source_url": "https://www.qualitysoft.com/product/update/20261104-6148",
           "canonical_url": "https://www.qualitysoft.com/product/update/20261104-6148",
           "official_host": "www.qualitysoft.com",
-          "first_seen_at": "2026-11-12T03:54:38.833622+00:00",
-          "last_seen_at": "2026-11-12T03:54:38.833622+00:00"
-        }
-      ]
-    },
-    {
-      "id": "256c4116799049f84e42",
-      "event_key": null,
-      "event_scope": "",
-      "name": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-11-11",
-      "posted_at": "2026-11-12T03:54:38.833622+00:00",
-      "status": "official",
-      "source": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
-      "issuer": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
-      "reported_org": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": null,
-      "leaked_records": null,
-      "detail": "） JFA サッカー活動の再開に向けたガイドライン 日本サッカー協会 100周年特設サイト アクセス・フォー・オール JFA×文京 Dream Project JFA DREAM FUND JFA PARTNERSHIP PROJECT for DREAM JFA/Jリーグ協働事業 女子サッカー フットサル ビーチサッカー ドキュメント JFAへの登録 チケット／グッズ 競技規則 各種規則等 Q & A リンク JFAメールマガジン 公益財団法人 日本サッカー協会（JFA） TOP 会長メッセージ TOP 就任の。",
-      "source_url": "https://www.jfa.jp/about_jfa/news/00037015",
-      "official_host": "www.jfa.jp",
-      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
-      "last_seen_at": "2026-11-12T03:54:38.833622+00:00",
-      "updated_at": "2026-11-12T03:54:38.833622+00:00",
-      "reports": [
-        {
-          "title": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
-          "date": "2026-11-11",
-          "source": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
-          "issuer": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
-          "source_url": "https://www.jfa.jp/about_jfa/news/00037015",
-          "canonical_url": "https://www.jfa.jp/about_jfa/news/00037015",
-          "official_host": "www.jfa.jp",
           "first_seen_at": "2026-11-12T03:54:38.833622+00:00",
           "last_seen_at": "2026-11-12T03:54:38.833622+00:00"
         }
@@ -26047,8 +26084,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2545,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_pages_verified": 1,
+    "new_records": 1,
     "warnings": []
   }
 }
