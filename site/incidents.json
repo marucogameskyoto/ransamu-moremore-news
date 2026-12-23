@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:13:09.254447+00:00",
+  "updated_at": "2026-12-23T13:42:25.436951+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -25936,8 +25936,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2540,
-    "official_pages_verified": 1,
-    "new_records": 1,
+    "official_pages_verified": 0,
+    "new_records": 0,
     "warnings": []
   }
 }
