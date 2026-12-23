@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:00:28.640468+00:00",
+  "updated_at": "2026-12-23T23:02:56.411Z",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,43 +14,6 @@
     ]
   },
   "incidents": [
-    {
-      "id": "2ee36cd51aef93432479",
-      "event_key": null,
-      "event_scope": "",
-      "name": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2023-12-23",
-      "posted_at": "2026-12-23T23:00:28.640468+00:00",
-      "status": "official",
-      "source": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-      "issuer": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-      "reported_org": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": null,
-      "leaked_records": null,
-      "detail": "調査の結果、第三者がシステムの脆弱性を利用して不正アクセスを行い、利用登録されている皆様のうち一部の方々の個人情報の漏えいが確認されました。",
-      "source_url": "https://www.jfa.jp/news/00037203",
-      "official_host": "www.jfa.jp",
-      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
-      "last_seen_at": "2026-12-23T23:00:28.640468+00:00",
-      "updated_at": "2026-12-23T23:00:28.640468+00:00",
-      "reports": [
-        {
-          "title": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-          "date": "2023-12-23",
-          "source": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-          "issuer": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-          "source_url": "https://www.jfa.jp/news/00037203",
-          "canonical_url": "https://www.jfa.jp/news/00037203",
-          "official_host": "www.jfa.jp",
-          "first_seen_at": "2026-12-23T23:00:28.640468+00:00",
-          "last_seen_at": "2026-12-23T23:00:28.640468+00:00"
-        }
-      ]
-    },
     {
       "id": "556ebb71d89f6cd93d95",
       "event_key": null,
