@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:39:35.453332+00:00",
+  "updated_at": "2026-12-23T22:59:25.921Z",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -46,43 +46,6 @@
           "source_url": "https://cover-corp.com/news/detail/c2026122301",
           "canonical_url": "https://cover-corp.com/news/detail/c2026122301",
           "official_host": "cover-corp.com",
-          "first_seen_at": "2026-12-23T19:16:17.089967+00:00",
-          "last_seen_at": "2026-12-23T19:16:17.089967+00:00"
-        }
-      ]
-    },
-    {
-      "id": "2ee36cd51aef93432479",
-      "event_key": null,
-      "event_scope": "",
-      "name": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2023-12-23",
-      "posted_at": "2026-12-23T19:16:17.089967+00:00",
-      "status": "official",
-      "source": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-      "issuer": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-      "reported_org": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": null,
-      "leaked_records": null,
-      "detail": "調査の結果、第三者がシステムの脆弱性を利用して不正アクセスを行い、利用登録されている皆様のうち一部の方々の個人情報の漏えいが確認されました。",
-      "source_url": "https://www.jfa.jp/news/00037203",
-      "official_host": "www.jfa.jp",
-      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
-      "last_seen_at": "2026-12-23T19:16:17.089967+00:00",
-      "updated_at": "2026-12-23T19:16:17.089967+00:00",
-      "reports": [
-        {
-          "title": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-          "date": "2023-12-23",
-          "source": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-          "issuer": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
-          "source_url": "https://www.jfa.jp/news/00037203",
-          "canonical_url": "https://www.jfa.jp/news/00037203",
-          "official_host": "www.jfa.jp",
           "first_seen_at": "2026-12-23T19:16:17.089967+00:00",
           "last_seen_at": "2026-12-23T19:16:17.089967+00:00"
         }
@@ -7327,7 +7290,7 @@
       "name": "＜第二報＞健診予約システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び",
       "sector": "公式発表",
       "region": "日本",
-      "date": "2020-04-01",
+      "date": "2026-12-01",
       "posted_at": "2026-12-05T04:21:03.835585+00:00",
       "status": "official",
       "source": "＜第二報＞健診予約システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び",
@@ -7335,7 +7298,7 @@
       "reported_org": "＜第二報＞健診予約システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び",
       "incident_count": null,
       "incident_count_label": null,
-      "affected_people": null,
+      "affected_people": 45,
       "leaked_records": null,
       "detail": "記 1． 漏えいが確認された個人情報の件数 当社にて2019年度に同予約システムを利用して実施した健康診断において、計45名の派遣スタッフを含む従業員等（退職者を含みます）の健診予約情報が不正にダウンロードされたことが確認されました。2．漏えいした情報の項目 一部の予約情報ダウンロード機能を通じて、以下の項目（空欄を含む）が流出いたしました。",
       "source_url": "https://corporate.resocia.jp/info/news/20261201_info",
@@ -7346,7 +7309,7 @@
       "reports": [
         {
           "title": "＜第二報＞健診予約システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び",
-          "date": "2020-04-01",
+          "date": "2026-12-01",
           "source": "＜第二報＞健診予約システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び",
           "issuer": "＜第二報＞健診予約システムへの不正アクセスによる個人情報漏えいに関するお知らせとお詫び",
           "source_url": "https://corporate.resocia.jp/info/news/20261201_info",
@@ -7364,7 +7327,7 @@
       "name": "＜第一報＞健診予約システムへの不正アクセスに関するお知らせとお詫び",
       "sector": "公式発表",
       "region": "日本",
-      "date": "2020-04-01",
+      "date": "2026-11-26",
       "posted_at": "2026-12-05T04:21:03.835585+00:00",
       "status": "official",
       "source": "＜第一報＞健診予約システムへの不正アクセスに関するお知らせとお詫び",
@@ -7383,7 +7346,7 @@
       "reports": [
         {
           "title": "＜第一報＞健診予約システムへの不正アクセスに関するお知らせとお詫び",
-          "date": "2020-04-01",
+          "date": "2026-11-26",
           "source": "＜第一報＞健診予約システムへの不正アクセスに関するお知らせとお詫び",
           "issuer": "＜第一報＞健診予約システムへの不正アクセスに関するお知らせとお詫び",
           "source_url": "https://corporate.resocia.jp/info/news/20261126_info",
@@ -16779,7 +16742,7 @@
       "name": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
       "sector": "公式発表",
       "region": "日本",
-      "date": "2023-12-23",
+      "date": "2026-11-11",
       "posted_at": "2026-11-12T03:54:38.833622+00:00",
       "status": "official",
       "source": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
@@ -16798,7 +16761,7 @@
       "reports": [
         {
           "title": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
-          "date": "2023-12-23",
+          "date": "2026-11-11",
           "source": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
           "issuer": "JFA STOREで「GMO後払い」をご利用のお客様の情報への不正アクセスに関するご報告",
           "source_url": "https://www.jfa.jp/about_jfa/news/00037015",
