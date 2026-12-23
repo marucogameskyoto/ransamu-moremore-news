@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:42:25.436951+00:00",
+  "updated_at": "2026-12-23T14:59:32.597Z",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -25931,6 +25931,43 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
+    },
+    {
+      "id": "jfa-00037203",
+      "event_key": null,
+      "event_scope": "",
+      "name": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-23",
+      "posted_at": "2026-12-23T14:59:32.597Z",
+      "status": "official",
+      "source": "公益財団法人日本サッカー協会",
+      "issuer": "公益財団法人日本サッカー協会",
+      "reported_org": "公益財団法人日本サッカー協会",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "運営サービスへの不正アクセスにより、JFAメディアチャンネル10名、指導者向けEラーニング4件と協力会社メール4件、審判登録番号193件、制作担当者用ツールのメール3件の漏えいを確認。別途、メディアチャンネル約4,200名に漏えいのおそれ。",
+      "source_url": "https://www.jfa.jp/about_jfa/news/00037203/",
+      "official_host": "www.jfa.jp",
+      "discovered_from": "official-disclosure",
+      "last_seen_at": "2026-12-23T14:59:32.597Z",
+      "updated_at": "2026-12-23T14:59:32.597Z",
+      "reports": [
+        {
+          "title": "JFAが運営するサービスに対する不正アクセスに伴う個人情報についてのお詫びとご報告",
+          "date": "2026-12-23",
+          "source": "公益財団法人日本サッカー協会",
+          "issuer": "公益財団法人日本サッカー協会",
+          "source_url": "https://www.jfa.jp/about_jfa/news/00037203/",
+          "canonical_url": "https://www.jfa.jp/about_jfa/news/00037203/",
+          "official_host": "www.jfa.jp",
+          "first_seen_at": "2026-12-23T14:59:32.597Z",
+          "last_seen_at": "2026-12-23T14:59:32.597Z"
+        }
+      ]
     }
   ],
   "discovery_summary": {
