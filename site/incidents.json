@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:04:02.625876+00:00",
+  "updated_at": "2026-12-24T03:14:22.624142+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,117 @@
     ]
   },
   "incidents": [
+    {
+      "id": "94296916a54cb5be7a09",
+      "event_key": null,
+      "event_scope": "",
+      "name": "神戸市：大型ごみインターネット受付の一時停止",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-23",
+      "posted_at": "2026-12-24T03:14:22.624142+00:00",
+      "status": "official",
+      "source": "神戸市：大型ごみインターネット受付の一時停止",
+      "issuer": "神戸市：大型ごみインターネット受付の一時停止",
+      "reported_org": "神戸市：大型ごみインターネット受付の一時停止",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "記者資料提供（2026年12月23日） 神戸市環境局業務課 12月22日、大型ごみ受付業務の受託事業者である株式会社エスプールグローカルからデータベースサーバへの不正アクセスがあり、情報が漏洩した可能性があるとの報告がありました。",
+      "source_url": "https://www.city.kobe.lg.jp/a04164/395371918854.html",
+      "official_host": "www.city.kobe.lg.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-24T03:14:22.624142+00:00",
+      "updated_at": "2026-12-24T03:14:22.624142+00:00",
+      "reports": [
+        {
+          "title": "神戸市：大型ごみインターネット受付の一時停止",
+          "date": "2026-12-23",
+          "source": "神戸市：大型ごみインターネット受付の一時停止",
+          "issuer": "神戸市：大型ごみインターネット受付の一時停止",
+          "source_url": "https://www.city.kobe.lg.jp/a04164/395371918854.html",
+          "canonical_url": "https://www.city.kobe.lg.jp/a04164/395371918854.html",
+          "official_host": "www.city.kobe.lg.jp",
+          "first_seen_at": "2026-12-24T03:14:22.624142+00:00",
+          "last_seen_at": "2026-12-24T03:14:22.624142+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7ad95618f66603869abf",
+      "event_key": null,
+      "event_scope": "",
+      "name": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 免疫力向上生活イミュテラス",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-23",
+      "posted_at": "2026-12-24T03:14:22.624142+00:00",
+      "status": "official",
+      "source": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 免疫力向上生活イミュテラス",
+      "issuer": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 免疫力向上生活イミュテラス",
+      "reported_org": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 免疫力向上生活イミュテラス",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026年10月に、当社が商品の配送等を委託している佐川急便株式会社（以下、「佐川急便」）のWebサイト「お荷物問い合わせサービス」に対する第三者からの不正アクセスにより、利用者の個人情報が外部に流出した可能性があるという発表がございましたが、2026年12月21日、佐川急便より、当社が委託したお客様の情報が本件の対象に含まれるとの連絡がございました。佐川急便の発表によると、流出した可能性のある情報は最大約5,323万件（重複含む）であり、この中に当社が委託した情報も含まれるとのことです。",
+      "source_url": "https://www.immuterrace.jp/apps/note/info20261223",
+      "official_host": "www.immuterrace.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-24T03:14:22.624142+00:00",
+      "updated_at": "2026-12-24T03:14:22.624142+00:00",
+      "reports": [
+        {
+          "title": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 免疫力向上生活イミュテラス",
+          "date": "2026-12-23",
+          "source": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 免疫力向上生活イミュテラス",
+          "issuer": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 免疫力向上生活イミュテラス",
+          "source_url": "https://www.immuterrace.jp/apps/note/info20261223",
+          "canonical_url": "https://www.immuterrace.jp/apps/note/info20261223",
+          "official_host": "www.immuterrace.jp",
+          "first_seen_at": "2026-12-24T03:14:22.624142+00:00",
+          "last_seen_at": "2026-12-24T03:14:22.624142+00:00"
+        }
+      ]
+    },
+    {
+      "id": "70d6b632fa04aa287faa",
+      "event_key": null,
+      "event_scope": "",
+      "name": "佐川急便における不正アクセス事案に伴う、当社コマースサービスご利用者さまの個人情報漏えいの可能性について | 株式会社メディアジーン",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-23",
+      "posted_at": "2026-12-24T03:14:22.624142+00:00",
+      "status": "official",
+      "source": "佐川急便における不正アクセス事案に伴う、当社コマースサービスご利用者さまの個人情報漏えいの可能性について | 株式会社メディアジーン",
+      "issuer": "佐川急便における不正アクセス事案に伴う、当社コマースサービスご利用者さまの個人情報漏えいの可能性について | 株式会社メディアジーン",
+      "reported_org": "佐川急便における不正アクセス事案に伴う、当社コマースサービスご利用者さまの個人情報漏えいの可能性について | 株式会社メディアジーン",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "1．事案の概要 佐川急便の発表によれば、2026年9月30日に同社のWebサイト「お荷物問い合わせサービス」への第三者による不正アクセスが確認され、その後の調査により、同社が取り扱う送り状に係る個人情報が外部に漏えいした可能性があることが判明したとのことです。",
+      "source_url": "https://www.mediagene.co.jp/news/20261223-sagawa-security-incident",
+      "official_host": "www.mediagene.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-24T03:14:22.624142+00:00",
+      "updated_at": "2026-12-24T03:14:22.624142+00:00",
+      "reports": [
+        {
+          "title": "佐川急便における不正アクセス事案に伴う、当社コマースサービスご利用者さまの個人情報漏えいの可能性について | 株式会社メディアジーン",
+          "date": "2026-12-23",
+          "source": "佐川急便における不正アクセス事案に伴う、当社コマースサービスご利用者さまの個人情報漏えいの可能性について | 株式会社メディアジーン",
+          "issuer": "佐川急便における不正アクセス事案に伴う、当社コマースサービスご利用者さまの個人情報漏えいの可能性について | 株式会社メディアジーン",
+          "source_url": "https://www.mediagene.co.jp/news/20261223-sagawa-security-incident",
+          "canonical_url": "https://www.mediagene.co.jp/news/20261223-sagawa-security-incident",
+          "official_host": "www.mediagene.co.jp",
+          "first_seen_at": "2026-12-24T03:14:22.624142+00:00",
+          "last_seen_at": "2026-12-24T03:14:22.624142+00:00"
+        }
+      ]
+    },
     {
       "id": "556ebb71d89f6cd93d95",
       "event_key": null,
@@ -26046,9 +26157,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2545,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_links_found": 2569,
+    "official_pages_verified": 3,
+    "new_records": 3,
     "warnings": []
   }
 }
