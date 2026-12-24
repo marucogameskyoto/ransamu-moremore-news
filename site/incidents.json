@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:22:32.338706+00:00",
+  "updated_at": "2026-12-24T11:07:20.673974+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,154 @@
     ]
   },
   "incidents": [
+    {
+      "id": "c0d59e9643b1093525d2",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社委託先の採用候補者管理システム「MyTalent CRM」への不正アクセスによる応募者情報の漏えいについて - ニュース｜中部電力",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-24",
+      "posted_at": "2026-12-24T11:07:20.673974+00:00",
+      "status": "official",
+      "source": "当社委託先の採用候補者管理システム「MyTalent CRM」への不正アクセスによる応募者情報の漏えいについて - ニュース｜中部電力",
+      "issuer": "当社委託先の採用候補者管理システム「MyTalent CRM」への不正アクセスによる応募者情報の漏えいについて - ニュース｜中部電力",
+      "reported_org": "当社委託先の採用候補者管理システム「MyTalent CRM」への不正アクセスによる応募者情報の漏えいについて - ニュース｜中部電力",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 3914,
+      "detail": "当社委託先の採用候補者管理システム「MyTalent CRM」への不正アクセスによる応募者情報の漏えいについて - ニュース｜中部電力 持株会社サイト MENU エネルギー・原子力 エネルギー・原子力 中部電力グループの再生可能エネルギー 原子力発電 グローバル事業 エネルギーについて 閉じる CSR・サステナビリティ CSR・サステナビリティ 中部電力グループ CSR宣言 浜岡原子力発電所に関する不適切事案について E:環境 脱炭素社会の実現 自然との共生 循環型社会の実現 環境意識の向上 その他関連情報 S:。",
+      "source_url": "https://www.chuden.co.jp/publicity/press/1218896_3273.html",
+      "official_host": "www.chuden.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-24T11:07:20.673974+00:00",
+      "updated_at": "2026-12-24T11:07:20.673974+00:00",
+      "reports": [
+        {
+          "title": "当社委託先の採用候補者管理システム「MyTalent CRM」への不正アクセスによる応募者情報の漏えいについて - ニュース｜中部電力",
+          "date": "2026-12-24",
+          "source": "当社委託先の採用候補者管理システム「MyTalent CRM」への不正アクセスによる応募者情報の漏えいについて - ニュース｜中部電力",
+          "issuer": "当社委託先の採用候補者管理システム「MyTalent CRM」への不正アクセスによる応募者情報の漏えいについて - ニュース｜中部電力",
+          "source_url": "https://www.chuden.co.jp/publicity/press/1218896_3273.html",
+          "canonical_url": "https://www.chuden.co.jp/publicity/press/1218896_3273.html",
+          "official_host": "www.chuden.co.jp",
+          "first_seen_at": "2026-12-24T11:07:20.673974+00:00",
+          "last_seen_at": "2026-12-24T11:07:20.673974+00:00"
+        }
+      ]
+    },
+    {
+      "id": "784cbcb04f2087964228",
+      "event_key": null,
+      "event_scope": "",
+      "name": "名古屋鉄道",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-23",
+      "posted_at": "2026-12-24T11:07:20.673974+00:00",
+      "status": "official",
+      "source": "名古屋鉄道",
+      "issuer": "名古屋鉄道",
+      "reported_org": "名古屋鉄道",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "紛失したとき 使えなくなったとき 券面文字が見えにくくなったとき 不要になったとき 利用履歴を確認したいとき manacaのQ＆A 用語の説明 約款／manacaご利用ガイド 個人情報保護について 名鉄ミューズポイント お買物＆フード 法人・店舗のお客様 名鉄グループ English 簡体中文 繁体中文 한국어 ภาษาไทย メニュー 閉じる HOME お知らせ 【重要】外部システムにおける個人情報漏えいの可能性に関するお詫びとお知らせ 【重要】外部システムにおける個人情報漏えいの可能性に関するお詫びとお知らせ。",
+      "source_url": "https://www.meitetsu.co.jp/info/1289588_8009.html",
+      "official_host": "www.meitetsu.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-24T11:07:20.673974+00:00",
+      "updated_at": "2026-12-24T11:07:20.673974+00:00",
+      "reports": [
+        {
+          "title": "名古屋鉄道",
+          "date": "2026-12-23",
+          "source": "名古屋鉄道",
+          "issuer": "名古屋鉄道",
+          "source_url": "https://www.meitetsu.co.jp/info/1289588_8009.html",
+          "canonical_url": "https://www.meitetsu.co.jp/info/1289588_8009.html",
+          "official_host": "www.meitetsu.co.jp",
+          "first_seen_at": "2026-12-24T11:07:20.673974+00:00",
+          "last_seen_at": "2026-12-24T11:07:20.673974+00:00"
+        }
+      ]
+    },
+    {
+      "id": "68606b1c840135854d73",
+      "event_key": null,
+      "event_scope": "",
+      "name": "柏崎市が利用するメール配信サービスにおいて情報漏えいが確認されました（第三報）|柏崎市公式ホームページ",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-08",
+      "posted_at": "2026-12-24T11:07:20.673974+00:00",
+      "status": "official",
+      "source": "柏崎市が利用するメール配信サービスにおいて情報漏えいが確認されました（第三報）|柏崎市公式ホームページ",
+      "issuer": "柏崎市が利用するメール配信サービスにおいて情報漏えいが確認されました（第三報）|柏崎市公式ホームページ",
+      "reported_org": "柏崎市が利用するメール配信サービスにおいて情報漏えいが確認されました（第三報）|柏崎市公式ホームページ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 4703,
+      "detail": "柏崎市が利用するメール配信サービスにおいて情報漏えいが確認されました（第三報）／柏崎市公式ホームページ 本文へ 組織から探す 文字サイズ 背景色変更 Select Language 音声読み上げ 柏崎市公式SNS くらし・手続き くらし・手続き 防災・防犯・消防 防災・防犯・消防 子育て・教育 子育て・教育 健康・福祉・介護 健康・福祉・介護 観光・文化・スポーツ 観光・文化・スポーツ 産業・ビジネス 産業・ビジネス 市政情報 市政情報 原子力 原子力 メニュー 場面別で探す イベントを探す 組織で探す キーワー。",
+      "source_url": "https://www.city.kashiwazaki.lg.jp/daijinaoshirase/50458.html",
+      "official_host": "www.city.kashiwazaki.lg.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-24T11:07:20.673974+00:00",
+      "updated_at": "2026-12-24T11:07:20.673974+00:00",
+      "reports": [
+        {
+          "title": "柏崎市が利用するメール配信サービスにおいて情報漏えいが確認されました（第三報）|柏崎市公式ホームページ",
+          "date": "2026-12-08",
+          "source": "柏崎市が利用するメール配信サービスにおいて情報漏えいが確認されました（第三報）|柏崎市公式ホームページ",
+          "issuer": "柏崎市が利用するメール配信サービスにおいて情報漏えいが確認されました（第三報）|柏崎市公式ホームページ",
+          "source_url": "https://www.city.kashiwazaki.lg.jp/daijinaoshirase/50458.html",
+          "canonical_url": "https://www.city.kashiwazaki.lg.jp/daijinaoshirase/50458.html",
+          "official_host": "www.city.kashiwazaki.lg.jp",
+          "first_seen_at": "2026-12-24T11:07:20.673974+00:00",
+          "last_seen_at": "2026-12-24T11:07:20.673974+00:00"
+        }
+      ]
+    },
+    {
+      "id": "ff17e6146f86daa75a25",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社が利用するメール配信サービスへの不正アクセスによるお客様情報の漏えいについて ｜純国産の法人向けオンラインストレージ Fleekdrive",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-11-09",
+      "posted_at": "2026-12-24T11:07:20.673974+00:00",
+      "status": "official",
+      "source": "当社が利用するメール配信サービスへの不正アクセスによるお客様情報の漏えいについて ｜純国産の法人向けオンラインストレージ Fleekdrive",
+      "issuer": "当社が利用するメール配信サービスへの不正アクセスによるお客様情報の漏えいについて ｜純国産の法人向けオンラインストレージ Fleekdrive",
+      "reported_org": "当社が利用するメール配信サービスへの不正アクセスによるお客様情報の漏えいについて ｜純国産の法人向けオンラインストレージ Fleekdrive",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 91374,
+      "detail": "■ 個人情報保護委員会への報告日時 2026/12/7 9:30 ■ 受付番号 071161564853 ■「確報」および「続報」にて報告した内容 Fleekdrive において不正アクセスの対象となったアララ株式会社のメール配信サービスの利用を停止（解約）し、2026年11月22日（日） に新たなメール配信サービス基盤への移行が完了した旨を報告しております。",
+      "source_url": "https://www.fleekdrive.com/news/261109",
+      "official_host": "www.fleekdrive.com",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/",
+      "last_seen_at": "2026-12-24T11:07:20.673974+00:00",
+      "updated_at": "2026-12-24T11:07:20.673974+00:00",
+      "reports": [
+        {
+          "title": "当社が利用するメール配信サービスへの不正アクセスによるお客様情報の漏えいについて ｜純国産の法人向けオンラインストレージ Fleekdrive",
+          "date": "2026-11-09",
+          "source": "当社が利用するメール配信サービスへの不正アクセスによるお客様情報の漏えいについて ｜純国産の法人向けオンラインストレージ Fleekdrive",
+          "issuer": "当社が利用するメール配信サービスへの不正アクセスによるお客様情報の漏えいについて ｜純国産の法人向けオンラインストレージ Fleekdrive",
+          "source_url": "https://www.fleekdrive.com/news/261109",
+          "canonical_url": "https://www.fleekdrive.com/news/261109",
+          "official_host": "www.fleekdrive.com",
+          "first_seen_at": "2026-12-24T11:07:20.673974+00:00",
+          "last_seen_at": "2026-12-24T11:07:20.673974+00:00"
+        }
+      ]
+    },
     {
       "id": "7c2ceb99d824cb97e6b7",
       "event_key": null,
@@ -26417,8 +26565,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2606,
-    "official_pages_verified": 7,
-    "new_records": 7,
+    "official_pages_verified": 4,
+    "new_records": 4,
     "warnings": []
   }
 }
