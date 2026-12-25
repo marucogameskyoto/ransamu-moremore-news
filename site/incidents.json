@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:42:04.397555+00:00",
+  "updated_at": "2026-12-25T19:06:58.752185+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -27416,8 +27416,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2747,
-    "official_pages_verified": 5,
-    "new_records": 5,
+    "official_pages_verified": 0,
+    "new_records": 0,
     "warnings": [
       "www.energia.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
