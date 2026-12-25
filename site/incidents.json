@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:25:26.609113+00:00",
+  "updated_at": "2026-12-25T11:00:57.809780+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,80 @@
     ]
   },
   "incidents": [
+    {
+      "id": "f98dee413a0d7b59ac57",
+      "event_key": null,
+      "event_scope": "",
+      "name": "",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T11:00:57.809780+00:00",
+      "status": "official",
+      "source": "",
+      "issuer": "",
+      "reported_org": "",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026年12月25日 各 位 フジッコ株式会社 当社通信販売サイトへの不正アクセスによる 個人情報の漏えいに関するお知らせとお詫び このたび、当社の通信販売サイトのサーバーが外部から不正アクセスを受け、お客様の個人情報 の一部が外部に漏えいし、そのほかの情報にも漏えいのおそれがあることが判明いたしました。",
+      "source_url": "https://www.fujicco.co.jp/upload/pr_261225.pdf",
+      "official_host": "www.fujicco.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T11:00:57.809780+00:00",
+      "updated_at": "2026-12-25T11:00:57.809780+00:00",
+      "reports": [
+        {
+          "title": "",
+          "date": "2026-12-25",
+          "source": "",
+          "issuer": "",
+          "source_url": "https://www.fujicco.co.jp/upload/pr_261225.pdf",
+          "canonical_url": "https://www.fujicco.co.jp/upload/pr_261225.pdf",
+          "official_host": "www.fujicco.co.jp",
+          "first_seen_at": "2026-12-25T11:00:57.809780+00:00",
+          "last_seen_at": "2026-12-25T11:00:57.809780+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b51613dccfe29b12776c",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【お詫び】佐川急便株式会社への不正アクセスによるお客様情報の漏えいの可能性について | St.Cousair",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-24",
+      "posted_at": "2026-12-25T11:00:57.809780+00:00",
+      "status": "official",
+      "source": "【お詫び】佐川急便株式会社への不正アクセスによるお客様情報の漏えいの可能性について | St.Cousair",
+      "issuer": "【お詫び】佐川急便株式会社への不正アクセスによるお客様情報の漏えいの可能性について | St.Cousair",
+      "reported_org": "【お詫び】佐川急便株式会社への不正アクセスによるお客様情報の漏えいの可能性について | St.Cousair",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "1. 概要 2026年9月30日、佐川急便の「お荷物問い合わせサービス」で、第三者による不正アクセスが確認されました。2. 漏えいした可能性のある情報 •対象： 当社のオンラインショップなどでご注文いただいた商品のうち、2026年6月21日から9月30日までに佐川急便がお預かりしたお荷物の、ご依頼主とお届け先の方 •内容： 送り状に記載された氏名、住所、電話番号 •件数： 確認中 佐川急便の発表によると、クレジットカード情報、銀行口座情報、パスワードは含まれていません。",
+      "source_url": "https://www.stcousair.co.jp/company/news/37234",
+      "official_host": "www.stcousair.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T11:00:57.809780+00:00",
+      "updated_at": "2026-12-25T11:00:57.809780+00:00",
+      "reports": [
+        {
+          "title": "【お詫び】佐川急便株式会社への不正アクセスによるお客様情報の漏えいの可能性について | St.Cousair",
+          "date": "2026-12-24",
+          "source": "【お詫び】佐川急便株式会社への不正アクセスによるお客様情報の漏えいの可能性について | St.Cousair",
+          "issuer": "【お詫び】佐川急便株式会社への不正アクセスによるお客様情報の漏えいの可能性について | St.Cousair",
+          "source_url": "https://www.stcousair.co.jp/company/news/37234",
+          "canonical_url": "https://www.stcousair.co.jp/company/news/37234",
+          "official_host": "www.stcousair.co.jp",
+          "first_seen_at": "2026-12-25T11:00:57.809780+00:00",
+          "last_seen_at": "2026-12-25T11:00:57.809780+00:00"
+        }
+      ]
+    },
     {
       "id": "450bfa33e38bb14b3542",
       "event_key": null,
@@ -27156,9 +27230,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2736,
-    "official_pages_verified": 7,
-    "new_records": 7,
+    "official_links_found": 2737,
+    "official_pages_verified": 2,
+    "new_records": 2,
     "warnings": [
       "www.energia.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
