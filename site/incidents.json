@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:03:45.102581+00:00",
+  "updated_at": "2026-12-25T10:25:26.609113+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,265 @@
     ]
   },
   "incidents": [
+    {
+      "id": "450bfa33e38bb14b3542",
+      "event_key": null,
+      "event_scope": "",
+      "name": "配送委託先の佐川急便への不正アクセスに伴うお客様情報漏えいの可能性について | ホームセンターのCAINZ 公式企業サイト",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T10:25:26.609113+00:00",
+      "status": "official",
+      "source": "配送委託先の佐川急便への不正アクセスに伴うお客様情報漏えいの可能性について | ホームセンターのCAINZ 公式企業サイト",
+      "issuer": "配送委託先の佐川急便への不正アクセスに伴うお客様情報漏えいの可能性について | ホームセンターのCAINZ 公式企業サイト",
+      "reported_org": "配送委託先の佐川急便への不正アクセスに伴うお客様情報漏えいの可能性について | ホームセンターのCAINZ 公式企業サイト",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "配送委託先の佐川急便への不正アクセスに伴うお客様情報漏えいの可能性について | ホームセンターのCAINZ 公式企業サイト カインズオンラインショップ となりのカインズさん くらシェア サイト一覧 ニュースリリース コンテンツ 企業情報 企業情報 COMPANY INFO トップメッセージ 企業理念 会社概要 アクセス 役員一覧・組織図 沿革 ベイシアグループについて 企業情報トップ カインズについて カインズについて ABOUT CAINZ 商品戦略 「安さ」への取り組み 店舗について ロジスティクス 品質管理。",
+      "source_url": "https://www.cainz.co.jp/news/19480",
+      "official_host": "www.cainz.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T10:25:26.609113+00:00",
+      "updated_at": "2026-12-25T10:25:26.609113+00:00",
+      "reports": [
+        {
+          "title": "配送委託先の佐川急便への不正アクセスに伴うお客様情報漏えいの可能性について | ホームセンターのCAINZ 公式企業サイト",
+          "date": "2026-12-25",
+          "source": "配送委託先の佐川急便への不正アクセスに伴うお客様情報漏えいの可能性について | ホームセンターのCAINZ 公式企業サイト",
+          "issuer": "配送委託先の佐川急便への不正アクセスに伴うお客様情報漏えいの可能性について | ホームセンターのCAINZ 公式企業サイト",
+          "source_url": "https://www.cainz.co.jp/news/19480",
+          "canonical_url": "https://www.cainz.co.jp/news/19480",
+          "official_host": "www.cainz.co.jp",
+          "first_seen_at": "2026-12-25T10:25:26.609113+00:00",
+          "last_seen_at": "2026-12-25T10:25:26.609113+00:00"
+        }
+      ]
+    },
+    {
+      "id": "bac1f9aa094830791d36",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社システムへの不正アクセスによる個人情報の漏えいのおそれに関するお詫びとお知らせ – USAEL",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T10:25:26.609113+00:00",
+      "status": "official",
+      "source": "当社システムへの不正アクセスによる個人情報の漏えいのおそれに関するお詫びとお知らせ – USAEL",
+      "issuer": "当社システムへの不正アクセスによる個人情報の漏えいのおそれに関するお詫びとお知らせ – USAEL",
+      "reported_org": "当社システムへの不正アクセスによる個人情報の漏えいのおそれに関するお詫びとお知らせ – USAEL",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "当社システムへの不正アクセスによる個人情報の漏えいのおそれに関するお詫びとお知らせ – USAEL TRIPHOO COMPANY お知らせ HOME 当社システムへの不正アクセスによる個人情報の漏えいのおそれに関するお詫びとお知らせ 2026年12月25日 株式会社USAEL 当社システムへの不正アクセスによる 個人情報の漏えいのおそれに関するお詫びとお知らせ このたび、当社が旅行会社様向けに提供している予約・販売・管理システム「TRIPHOO」のサーバーが第三者による不正アクセスを受け、システムに保存されてい。",
+      "source_url": "https://www.usael.co.jp/news/incident-202612",
+      "official_host": "www.usael.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T10:25:26.609113+00:00",
+      "updated_at": "2026-12-25T10:25:26.609113+00:00",
+      "reports": [
+        {
+          "title": "当社システムへの不正アクセスによる個人情報の漏えいのおそれに関するお詫びとお知らせ – USAEL",
+          "date": "2026-12-25",
+          "source": "当社システムへの不正アクセスによる個人情報の漏えいのおそれに関するお詫びとお知らせ – USAEL",
+          "issuer": "当社システムへの不正アクセスによる個人情報の漏えいのおそれに関するお詫びとお知らせ – USAEL",
+          "source_url": "https://www.usael.co.jp/news/incident-202612",
+          "canonical_url": "https://www.usael.co.jp/news/incident-202612",
+          "official_host": "www.usael.co.jp",
+          "first_seen_at": "2026-12-25T10:25:26.609113+00:00",
+          "last_seen_at": "2026-12-25T10:25:26.609113+00:00"
+        }
+      ]
+    },
+    {
+      "id": "59b6f0941269fd27452b",
+      "event_key": null,
+      "event_scope": "",
+      "name": "委託先システムへの不正アクセスによるお客さま情報漏えいに関する お詫びとお知らせ │ニュース一覧｜住友生命",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T10:25:26.609113+00:00",
+      "status": "official",
+      "source": "委託先システムへの不正アクセスによるお客さま情報漏えいに関する お詫びとお知らせ │ニュース一覧｜住友生命",
+      "issuer": "委託先システムへの不正アクセスによるお客さま情報漏えいに関する お詫びとお知らせ │ニュース一覧｜住友生命",
+      "reported_org": "委託先システムへの不正アクセスによるお客さま情報漏えいに関する お詫びとお知らせ │ニュース一覧｜住友生命",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "委託先システムへの不正アクセスによるお客さま情報漏えいに関する お詫びとお知らせ │ニュース一覧｜住友生命 ニュース お問合わせ よくあるご質問 ご来店窓口 English ログイン ご契約者さま ご契約者さま お手続き一覧 死亡保険金、入院・手術給付金などのご請求 満期保険金・年金・生存給付金などのご請求 入金・出金に関するお手続き 保険料等の払込方法の変更 生命保険料控除証明書のご案内 支払調書のマイナポータル連携 お客さま情報の登録・変更 その他 ライフイベントごとのお手続き一覧 お手続きに関するYouTu。",
+      "source_url": "https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html",
+      "official_host": "www.sumitomolife.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T10:25:26.609113+00:00",
+      "updated_at": "2026-12-25T10:25:26.609113+00:00",
+      "reports": [
+        {
+          "title": "委託先システムへの不正アクセスによるお客さま情報漏えいに関する お詫びとお知らせ │ニュース一覧｜住友生命",
+          "date": "2026-12-25",
+          "source": "委託先システムへの不正アクセスによるお客さま情報漏えいに関する お詫びとお知らせ │ニュース一覧｜住友生命",
+          "issuer": "委託先システムへの不正アクセスによるお客さま情報漏えいに関する お詫びとお知らせ │ニュース一覧｜住友生命",
+          "source_url": "https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html",
+          "canonical_url": "https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html",
+          "official_host": "www.sumitomolife.co.jp",
+          "first_seen_at": "2026-12-25T10:25:26.609113+00:00",
+          "last_seen_at": "2026-12-25T10:25:26.609113+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9f207b50a4a6c8be672d",
+      "event_key": null,
+      "event_scope": "",
+      "name": "佐川急便株式会社への不正アクセスに伴うお客様情報流出の可能性について | バッファロー",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T10:25:26.609113+00:00",
+      "status": "official",
+      "source": "佐川急便株式会社への不正アクセスに伴うお客様情報流出の可能性について | バッファロー",
+      "issuer": "佐川急便株式会社への不正アクセスに伴うお客様情報流出の可能性について | バッファロー",
+      "reported_org": "佐川急便株式会社への不正アクセスに伴うお客様情報流出の可能性について | バッファロー",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "佐川急便株式会社への不正アクセスに伴うお客様情報流出の可能性について | バッファロー 個人のお客様 法人のお客様 特集 サービス サポート カタログ 会社情報 IR・投資家情報 採用 ログイン 検索 個人のお客様 Wi-Fi(無線LAN) 有線LAN HDD(ハードディスク)・NAS SSD ブルーレイ/DVD/CDドライブ メモリー USBメモリー メモリーカード・カードリーダー/ライター 映像/音響機器 ケーブル マウス・キーボード・入力機器 Webカメラ・ヘッドセット スマートフォンアクセサリー タブレッ。",
+      "source_url": "https://www.buffalo.jp/news/detail/20261225-01.html",
+      "official_host": "www.buffalo.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T10:25:26.609113+00:00",
+      "updated_at": "2026-12-25T10:25:26.609113+00:00",
+      "reports": [
+        {
+          "title": "佐川急便株式会社への不正アクセスに伴うお客様情報流出の可能性について | バッファロー",
+          "date": "2026-12-25",
+          "source": "佐川急便株式会社への不正アクセスに伴うお客様情報流出の可能性について | バッファロー",
+          "issuer": "佐川急便株式会社への不正アクセスに伴うお客様情報流出の可能性について | バッファロー",
+          "source_url": "https://www.buffalo.jp/news/detail/20261225-01.html",
+          "canonical_url": "https://www.buffalo.jp/news/detail/20261225-01.html",
+          "official_host": "www.buffalo.jp",
+          "first_seen_at": "2026-12-25T10:25:26.609113+00:00",
+          "last_seen_at": "2026-12-25T10:25:26.609113+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0d2198aeaf085efb1d27",
+      "event_key": null,
+      "event_scope": "",
+      "name": "シャープ株式会社",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T10:25:26.609113+00:00",
+      "status": "official",
+      "source": "シャープ株式会社",
+      "issuer": "シャープ株式会社",
+      "reported_org": "シャープ株式会社",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 17269,
+      "detail": "佐川急便「お荷物問い合わせサービス」への不正アクセスに伴うお客様情報流出の可能性に関するお詫びとお知らせ｜お知らせ｜会社情報：シャープ ホーム 会社情報 会社概要 お知らせ 佐川急便「お荷物問い合わせサービス」への不正アクセスに伴うお客様情報流出の可能性に関するお詫びとお知らせ 2026年12月25日 このたび、シャープ（以下、当社）の公式通販「COCORO STORE」で取り扱う商品の配送について、物流業務委託先のシャープジャスダロジスティクス株式会社（以下、SJL社）を通じて利用している佐川急便株式会社（以下。",
+      "source_url": "https://corporate.jp.sharp/info/notices/261225-a.html",
+      "official_host": "corporate.jp.sharp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T10:25:26.609113+00:00",
+      "updated_at": "2026-12-25T10:25:26.609113+00:00",
+      "reports": [
+        {
+          "title": "シャープ株式会社",
+          "date": "2026-12-25",
+          "source": "シャープ株式会社",
+          "issuer": "シャープ株式会社",
+          "source_url": "https://corporate.jp.sharp/info/notices/261225-a.html",
+          "canonical_url": "https://corporate.jp.sharp/info/notices/261225-a.html",
+          "official_host": "corporate.jp.sharp",
+          "first_seen_at": "2026-12-25T10:25:26.609113+00:00",
+          "last_seen_at": "2026-12-25T10:25:26.609113+00:00"
+        }
+      ]
+    },
+    {
+      "id": "eb9598865a91047ffc7d",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【第一報】当社システムへの不正アクセスに伴う お客さま情報の漏えいに関するお詫びとお知らせ | チューリッヒ生命",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T10:25:26.609113+00:00",
+      "status": "official",
+      "source": "【第一報】当社システムへの不正アクセスに伴う お客さま情報の漏えいに関するお詫びとお知らせ | チューリッヒ生命",
+      "issuer": "【第一報】当社システムへの不正アクセスに伴う お客さま情報の漏えいに関するお詫びとお知らせ | チューリッヒ生命",
+      "reported_org": "【第一報】当社システムへの不正アクセスに伴う お客さま情報の漏えいに関するお詫びとお知らせ | チューリッヒ生命",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "なお、口座情報やクレジットカード情報、マイナンバー（個人番号）、お客さまの健康情報等の機微情報の漏えいは、確認されておりません。",
+      "source_url": "https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225",
+      "official_host": "www.zurichlife.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T10:25:26.609113+00:00",
+      "updated_at": "2026-12-25T10:25:26.609113+00:00",
+      "reports": [
+        {
+          "title": "【第一報】当社システムへの不正アクセスに伴う お客さま情報の漏えいに関するお詫びとお知らせ | チューリッヒ生命",
+          "date": "2026-12-25",
+          "source": "【第一報】当社システムへの不正アクセスに伴う お客さま情報の漏えいに関するお詫びとお知らせ | チューリッヒ生命",
+          "issuer": "【第一報】当社システムへの不正アクセスに伴う お客さま情報の漏えいに関するお詫びとお知らせ | チューリッヒ生命",
+          "source_url": "https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225",
+          "canonical_url": "https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225",
+          "official_host": "www.zurichlife.co.jp",
+          "first_seen_at": "2026-12-25T10:25:26.609113+00:00",
+          "last_seen_at": "2026-12-25T10:25:26.609113+00:00"
+        }
+      ]
+    },
+    {
+      "id": "a94cd52b819174e09ee7",
+      "event_key": null,
+      "event_scope": "",
+      "name": "ApeosPlus Cards Rへの不正アクセスに関するご報告とお詫び | 富士フイルムビジネスイノベーション",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T10:25:26.609113+00:00",
+      "status": "official",
+      "source": "ApeosPlus Cards Rへの不正アクセスに関するご報告とお詫び | 富士フイルムビジネスイノベーション",
+      "issuer": "ApeosPlus Cards Rへの不正アクセスに関するご報告とお詫び | 富士フイルムビジネスイノベーション",
+      "reported_org": "ApeosPlus Cards Rへの不正アクセスに関するご報告とお詫び | 富士フイルムビジネスイノベーション",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "ApeosPlus Cards Rへの不正アクセスに関するご報告とお詫び | 富士フイルムビジネスイノベーション 富士フイルムビジネスイノベーション 日本語 English テーマからソリューションを探す 業種からソリューションを探す 部門からソリューションを探す 豊富なソリューション 複合機 プリンター ソフトウェア・クラウドサービス ITサービス 印刷 インクジェットコンポーネント 複合機 プリンター ソフトウェア・クラウドサービス ITサービス 印刷 インクジェットコンポーネント 富士フイルムビジネスイノベ。",
+      "source_url": "https://www.fujifilm.com/fb/ja/news/14962",
+      "official_host": "www.fujifilm.com",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T10:25:26.609113+00:00",
+      "updated_at": "2026-12-25T10:25:26.609113+00:00",
+      "reports": [
+        {
+          "title": "ApeosPlus Cards Rへの不正アクセスに関するご報告とお詫び | 富士フイルムビジネスイノベーション",
+          "date": "2026-12-25",
+          "source": "ApeosPlus Cards Rへの不正アクセスに関するご報告とお詫び | 富士フイルムビジネスイノベーション",
+          "issuer": "ApeosPlus Cards Rへの不正アクセスに関するご報告とお詫び | 富士フイルムビジネスイノベーション",
+          "source_url": "https://www.fujifilm.com/fb/ja/news/14962",
+          "canonical_url": "https://www.fujifilm.com/fb/ja/news/14962",
+          "official_host": "www.fujifilm.com",
+          "first_seen_at": "2026-12-25T10:25:26.609113+00:00",
+          "last_seen_at": "2026-12-25T10:25:26.609113+00:00"
+        }
+      ]
+    },
     {
       "id": "30c32ada7017adbaa00f",
       "event_key": null,
@@ -26897,9 +27156,11 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2676,
-    "official_pages_verified": 6,
-    "new_records": 6,
-    "warnings": []
+    "official_links_found": 2736,
+    "official_pages_verified": 7,
+    "new_records": 7,
+    "warnings": [
+      "www.energia.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
+    ]
   }
 }
