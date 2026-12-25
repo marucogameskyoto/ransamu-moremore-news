@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:00:57.809780+00:00",
+  "updated_at": "2026-12-25T18:42:04.397555+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,191 @@
     ]
   },
   "incidents": [
+    {
+      "id": "f452aff6ab0bdda082d2",
+      "event_key": null,
+      "event_scope": "",
+      "name": "佐川急便株式会社への不正アクセスに伴う見守りサービス「Qottaby」の お客さま情報の漏えいの可能性について｜Qottaby（キューオッタバイ）",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T18:42:04.397555+00:00",
+      "status": "official",
+      "source": "佐川急便株式会社への不正アクセスに伴う見守りサービス「Qottaby」の お客さま情報の漏えいの可能性について｜Qottaby（キューオッタバイ）",
+      "issuer": "佐川急便株式会社への不正アクセスに伴う見守りサービス「Qottaby」の お客さま情報の漏えいの可能性について｜Qottaby（キューオッタバイ）",
+      "reported_org": "佐川急便株式会社への不正アクセスに伴う見守りサービス「Qottaby」の お客さま情報の漏えいの可能性について｜Qottaby（キューオッタバイ）",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 130,
+      "detail": "佐川急便によると、漏えいの可能性がある情報は最大約 5,323 万件（重複含む）で、この中には、当社の委託先を通じて佐川急便に配送を委託した Qottaby の見守り端末等に関する情報も含まれるとのことです。２．漏えいの可能性がある情報 件数 ：約130 件 ( 注 ) 対象となるお客さまおよび正確な件数については、現在確認中です。",
+      "source_url": "https://www.qottaby.jp/category/202612250600",
+      "official_host": "www.qottaby.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T18:42:04.397555+00:00",
+      "updated_at": "2026-12-25T18:42:04.397555+00:00",
+      "reports": [
+        {
+          "title": "佐川急便株式会社への不正アクセスに伴う見守りサービス「Qottaby」の お客さま情報の漏えいの可能性について｜Qottaby（キューオッタバイ）",
+          "date": "2026-12-25",
+          "source": "佐川急便株式会社への不正アクセスに伴う見守りサービス「Qottaby」の お客さま情報の漏えいの可能性について｜Qottaby（キューオッタバイ）",
+          "issuer": "佐川急便株式会社への不正アクセスに伴う見守りサービス「Qottaby」の お客さま情報の漏えいの可能性について｜Qottaby（キューオッタバイ）",
+          "source_url": "https://www.qottaby.jp/category/202612250600",
+          "canonical_url": "https://www.qottaby.jp/category/202612250600",
+          "official_host": "www.qottaby.jp",
+          "first_seen_at": "2026-12-25T18:42:04.397555+00:00",
+          "last_seen_at": "2026-12-25T18:42:04.397555+00:00"
+        }
+      ]
+    },
+    {
+      "id": "8300081808155c0a7d76",
+      "event_key": null,
+      "event_scope": "",
+      "name": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 音声認識のアドバンスト・メディア",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T18:42:04.397555+00:00",
+      "status": "official",
+      "source": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 音声認識のアドバンスト・メディア",
+      "issuer": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 音声認識のアドバンスト・メディア",
+      "reported_org": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 音声認識のアドバンスト・メディア",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "当社および当社の出荷業務委託先が商品などの配送を委託している佐川急便株式会社（以下、佐川急便）のWebサイト「お荷物問い合わせサービス」が第三者から不正アクセスを受け、利用者の個人情報が外部に流出した可能性があることが判明しました。1．事案の概要 2026年9月30日（水）、佐川急便のWebサイト「お荷物問い合わせサービス」で、第三者による不正アクセスが確認されました。",
+      "source_url": "https://www.advanced-media.co.jp/newsrelease/13258",
+      "official_host": "www.advanced-media.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T18:42:04.397555+00:00",
+      "updated_at": "2026-12-25T18:42:04.397555+00:00",
+      "reports": [
+        {
+          "title": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 音声認識のアドバンスト・メディア",
+          "date": "2026-12-25",
+          "source": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 音声認識のアドバンスト・メディア",
+          "issuer": "佐川急便株式会社における不正アクセスに伴う個人情報漏えいの可能性について | 音声認識のアドバンスト・メディア",
+          "source_url": "https://www.advanced-media.co.jp/newsrelease/13258",
+          "canonical_url": "https://www.advanced-media.co.jp/newsrelease/13258",
+          "official_host": "www.advanced-media.co.jp",
+          "first_seen_at": "2026-12-25T18:42:04.397555+00:00",
+          "last_seen_at": "2026-12-25T18:42:04.397555+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cfb73b0678e04c773ac2",
+      "event_key": null,
+      "event_scope": "",
+      "name": "佐川急便株式会社で発生した不正アクセスに伴う個人情報流出の可能性について - 埼玉県",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T18:42:04.397555+00:00",
+      "status": "official",
+      "source": "佐川急便株式会社で発生した不正アクセスに伴う個人情報流出の可能性について - 埼玉県",
+      "issuer": "佐川急便株式会社で発生した不正アクセスに伴う個人情報流出の可能性について - 埼玉県",
+      "reported_org": "佐川急便株式会社で発生した不正アクセスに伴う個人情報流出の可能性について - 埼玉県",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "トップページ > 県政情報・統計 > 県政資料・県報 > 県政ニュース（報道発表資料） > 2026年度 > 2026年12月 > 佐川急便株式会社で発生した不正アクセスに伴う個人情報流出の可能性について ページ番号：291941 発表日：2026年12月25日15時 ここから本文です。",
+      "source_url": "https://www.pref.saitama.lg.jp/a0206/news/page/news2026122503.html",
+      "official_host": "www.pref.saitama.lg.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T18:42:04.397555+00:00",
+      "updated_at": "2026-12-25T18:42:04.397555+00:00",
+      "reports": [
+        {
+          "title": "佐川急便株式会社で発生した不正アクセスに伴う個人情報流出の可能性について - 埼玉県",
+          "date": "2026-12-25",
+          "source": "佐川急便株式会社で発生した不正アクセスに伴う個人情報流出の可能性について - 埼玉県",
+          "issuer": "佐川急便株式会社で発生した不正アクセスに伴う個人情報流出の可能性について - 埼玉県",
+          "source_url": "https://www.pref.saitama.lg.jp/a0206/news/page/news2026122503.html",
+          "canonical_url": "https://www.pref.saitama.lg.jp/a0206/news/page/news2026122503.html",
+          "official_host": "www.pref.saitama.lg.jp",
+          "first_seen_at": "2026-12-25T18:42:04.397555+00:00",
+          "last_seen_at": "2026-12-25T18:42:04.397555+00:00"
+        }
+      ]
+    },
+    {
+      "id": "6e6f76ccf511488d5e7f",
+      "event_key": null,
+      "event_scope": "",
+      "name": "【重要なお知らせ】配送委託先（佐川急便株式会社）への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ | CYBIRD(サイバード)",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T18:42:04.397555+00:00",
+      "status": "official",
+      "source": "【重要なお知らせ】配送委託先（佐川急便株式会社）への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ | CYBIRD(サイバード)",
+      "issuer": "【重要なお知らせ】配送委託先（佐川急便株式会社）への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ | CYBIRD(サイバード)",
+      "reported_org": "【重要なお知らせ】配送委託先（佐川急便株式会社）への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ | CYBIRD(サイバード)",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "1．流出した可能性のある情報 対象期間：2026年6月21日～9月30日 対象情報：氏名、住所、電話番号 対象となる可能性のあるお客様：上記期間中に、当社が提供するサービスにおいて、佐川急便による商品の配送が行われたお客様 本件は、佐川急便の「お荷物問い合わせサービス」への不正アクセスによるものであり、現時点では、当社のお客様に関する情報が実際に流出したかどうかについては確認できておりません。",
+      "source_url": "https://www.cybird.co.jp/news/2026122501",
+      "official_host": "www.cybird.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T18:42:04.397555+00:00",
+      "updated_at": "2026-12-25T18:42:04.397555+00:00",
+      "reports": [
+        {
+          "title": "【重要なお知らせ】配送委託先（佐川急便株式会社）への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ | CYBIRD(サイバード)",
+          "date": "2026-12-25",
+          "source": "【重要なお知らせ】配送委託先（佐川急便株式会社）への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ | CYBIRD(サイバード)",
+          "issuer": "【重要なお知らせ】配送委託先（佐川急便株式会社）への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ | CYBIRD(サイバード)",
+          "source_url": "https://www.cybird.co.jp/news/2026122501",
+          "canonical_url": "https://www.cybird.co.jp/news/2026122501",
+          "official_host": "www.cybird.co.jp",
+          "first_seen_at": "2026-12-25T18:42:04.397555+00:00",
+          "last_seen_at": "2026-12-25T18:42:04.397555+00:00"
+        }
+      ]
+    },
+    {
+      "id": "2484834ea7113b1c2d66",
+      "event_key": null,
+      "event_scope": "",
+      "name": "「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について－ゆうちょ銀行",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-25T18:42:04.397555+00:00",
+      "status": "official",
+      "source": "「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について－ゆうちょ銀行",
+      "issuer": "「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について－ゆうちょ銀行",
+      "reported_org": "「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について－ゆうちょ銀行",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "ヘッダの先頭です メニュー 金融機関コード：9900 メインメニューの先頭です ログイン 文字サイズ変更 小 中 大 閉じる ホーム ＞ 企業情報 ＞ プレスリリース（2026年度） ＞ 「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について サイドメニューの先頭です ゆうちょダイレクト ログイン 新規申込・サービス内容 本文の先頭です プレスリリース 重要なお知らせ 2026年12月25日 「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫び。",
+      "source_url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/abt_prs_id002150.html",
+      "official_host": "www.jp-bank.japanpost.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-25T18:42:04.397555+00:00",
+      "updated_at": "2026-12-25T18:42:04.397555+00:00",
+      "reports": [
+        {
+          "title": "「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について－ゆうちょ銀行",
+          "date": "2026-12-25",
+          "source": "「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について－ゆうちょ銀行",
+          "issuer": "「ゆうちょの国際送金」webサイトへの不正アクセスに伴う情報漏えいに関するお詫びとご報告について－ゆうちょ銀行",
+          "source_url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/abt_prs_id002150.html",
+          "canonical_url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/abt_prs_id002150.html",
+          "official_host": "www.jp-bank.japanpost.jp",
+          "first_seen_at": "2026-12-25T18:42:04.397555+00:00",
+          "last_seen_at": "2026-12-25T18:42:04.397555+00:00"
+        }
+      ]
+    },
     {
       "id": "f98dee413a0d7b59ac57",
       "event_key": null,
@@ -27230,9 +27415,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2737,
-    "official_pages_verified": 2,
-    "new_records": 2,
+    "official_links_found": 2747,
+    "official_pages_verified": 5,
+    "new_records": 5,
     "warnings": [
       "www.energia.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
