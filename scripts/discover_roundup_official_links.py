@@ -391,6 +391,8 @@ for event in events:
     for report in reports:
         if report.get("source_url"):
             by_url[canonical_url(report["source_url"])] = event
+    if event.get("source_url"):
+        by_url[canonical_url(event["source_url"])] = event
     if event.get("incident_count") is None and event.get("leaked_records") is None:
         count = extract_record_count(event.get("detail", ""))
         if count is not None:
