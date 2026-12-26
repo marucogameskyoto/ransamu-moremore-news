@@ -397,22 +397,26 @@ for event in events:
         existing = event
         merged_events.append(existing)
     else:
+        prior_reports = existing.get("reports") or []
+        incoming_reports = event.get("reports") or []
         existing_score = (sum(existing.get(key) is not None for key in ("incident_count", "leaked_records", "affected_people")),
                           len(existing.get("detail") or ""))
         event_score = (sum(event.get(key) is not None for key in ("incident_count", "leaked_records", "affected_people")),
                        len(event.get("detail") or ""))
         if event_score > existing_score:
-            reports = existing.get("reports") or []
             existing.update(event)
-            event = existing
-            event["reports"] = reports
-        reports = existing.setdefault("reports", [])
-        known_reports = {canonical_url(report["source_url"]) for report in reports if report.get("source_url")}
-        for report in event.get("reports") or []:
+            existing["reports"] = prior_reports + incoming_reports
+        else:
+            existing["reports"] = prior_reports + incoming_reports
+        reports = existing["reports"]
+        known_reports = set()
+        unique_reports = []
+        for report in reports:
             key = canonical_url(report["source_url"]) if report.get("source_url") else None
             if key and key not in known_reports:
-                reports.append(report)
+                unique_reports.append(report)
                 known_reports.add(key)
+        existing["reports"] = unique_reports
     for url in urls:
         owner_by_url[url] = existing
 events = merged_events
