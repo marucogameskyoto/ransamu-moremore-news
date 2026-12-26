@@ -383,6 +383,40 @@ try:
 except (OSError, json.JSONDecodeError, TypeError):
     payload, events = {}, []
 
+# Merge records that refer to the same official source URL before discovery.
+# This keeps manually enriched summaries and counts while removing crawler duplicates.
+merged_events = []
+owner_by_url = {}
+for event in events:
+    urls = {canonical_url(event["source_url"])} if event.get("source_url") else set()
+    for report in event.get("reports") or []:
+        if report.get("source_url"):
+            urls.add(canonical_url(report["source_url"]))
+    existing = next((owner_by_url[url] for url in urls if url in owner_by_url), None)
+    if existing is None:
+        existing = event
+        merged_events.append(existing)
+    else:
+        existing_score = (sum(existing.get(key) is not None for key in ("incident_count", "leaked_records", "affected_people")),
+                          len(existing.get("detail") or ""))
+        event_score = (sum(event.get(key) is not None for key in ("incident_count", "leaked_records", "affected_people")),
+                       len(event.get("detail") or ""))
+        if event_score > existing_score:
+            reports = existing.get("reports") or []
+            existing.update(event)
+            event = existing
+            event["reports"] = reports
+        reports = existing.setdefault("reports", [])
+        known_reports = {canonical_url(report["source_url"]) for report in reports if report.get("source_url")}
+        for report in event.get("reports") or []:
+            key = canonical_url(report["source_url"]) if report.get("source_url") else None
+            if key and key not in known_reports:
+                reports.append(report)
+                known_reports.add(key)
+    for url in urls:
+        owner_by_url[url] = existing
+events = merged_events
+
 by_url = {}
 for event in events:
     reports = event.get("reports") or []
