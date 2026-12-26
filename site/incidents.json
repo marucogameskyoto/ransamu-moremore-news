@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:58:00+00:00",
+  "updated_at": "2026-12-26T15:00:49.057356+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,91 @@
     ]
   },
   "incidents": [
+    {
+      "id": "9ad7f0a37c1d9bb1b1bf",
+      "event_key": null,
+      "event_scope": "",
+      "name": "WEB応募システム不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | キッコーマン豆乳",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-26T15:00:49.057356+00:00",
+      "status": "official",
+      "source": "WEB応募システム不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | キッコーマン豆乳",
+      "issuer": "WEB応募システム不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | キッコーマン豆乳",
+      "reported_org": "WEB応募システム不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | キッコーマン豆乳",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "WEB応募システム不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | キッコーマン豆乳 MENU CLOSE トップページ 商品情報 新商品 NEW 豆乳（無調整） 調製豆乳 豆乳飲料 豆乳おからパウダー その他 業務用商品 レシピ レシピ検索 おうちで夏豆乳 キャンペーン キャンペーン情報 知る・楽しむ 健康・安心 サステナブル お知らせ・CM情報 お知らせ CM情報 企業情報 SNS公式 アカウント X Instagram LINE SNS公式アカウント トップページ お知らせ・CM情報 ２０２６年。",
+      "source_url": "https://www.k-tounyu.jp/news/9336",
+      "official_host": "www.k-tounyu.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-26T15:00:49.057356+00:00",
+      "updated_at": "2026-12-26T15:00:49.057356+00:00",
+      "reports": [
+        {
+          "title": "WEB応募システム不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | キッコーマン豆乳",
+          "date": "2026-12-25",
+          "source": "WEB応募システム不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | キッコーマン豆乳",
+          "issuer": "WEB応募システム不正アクセスによる個人情報漏えいに関するお詫びとお知らせ | キッコーマン豆乳",
+          "source_url": "https://www.k-tounyu.jp/news/9336",
+          "canonical_url": "https://www.k-tounyu.jp/news/9336",
+          "official_host": "www.k-tounyu.jp",
+          "first_seen_at": "2026-12-26T15:00:49.057356+00:00",
+          "last_seen_at": "2026-12-26T15:00:49.057356+00:00"
+        }
+      ]
+    },
+    {
+      "id": "9f24f994730da774c28c",
+      "event_key": null,
+      "event_scope": "",
+      "name": "「はてなブログ」の脆弱性を悪用した不正アクセスによる情報漏えいおよびアカウント不正利用のお詫びとご報告（第二報）",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-22",
+      "posted_at": "2026-12-11T12:00:55.642708+00:00",
+      "status": "official",
+      "source": "株式会社はてな",
+      "issuer": "株式会社はてな",
+      "reported_org": "はてなブログ",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": 18893,
+      "leaked_records": null,
+      "detail": "株式会社はてなは、はてなブログの外部URL取得機能の脆弱性を悪用した不正アクセスについて、12月22日に第二報を公表。通信に関する情報が読み取られたおそれのある利用者は最大18,893名、なりすまし利用が確認された利用者は129名。管理画面の新規登録者一覧に表示された方は119名、購読ブログの関係を閲覧された方は約6,700名、下書き記事を検索用データベースから読み出された方は2,175名（本文を読み出された方は217名）。コメント投稿者はHatena IDあり24名、なし最大13名。公表された区分は重複するため人数を単純合算しない。12月23日に共有用URLを全ブログ対象にリセットしたと追記。",
+      "source_url": "https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000",
+      "official_host": "hatena-announce.hatenastaff.com",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-26T14:58:00+00:00",
+      "updated_at": "2026-12-26T14:58:00+00:00",
+      "reports": [
+        {
+          "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告",
+          "date": "2026-12-11",
+          "source": "株式会社はてな",
+          "issuer": "株式会社はてな",
+          "source_url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
+          "canonical_url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
+          "official_host": "hatena-announce.hatenastaff.com",
+          "first_seen_at": "2026-12-11T12:00:55.642708+00:00",
+          "last_seen_at": "2026-12-26T14:58:00+00:00"
+        },
+        {
+          "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる情報漏えいおよびアカウントの不正利用に関するお詫びとご報告（第二報）",
+          "date": "2026-12-22",
+          "source": "株式会社はてな",
+          "issuer": "株式会社はてな",
+          "source_url": "https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000",
+          "canonical_url": "https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000",
+          "official_host": "hatena-announce.hatenastaff.com",
+          "first_seen_at": "2026-12-26T14:58:00+00:00",
+          "last_seen_at": "2026-12-26T14:58:00+00:00"
+        }
+      ]
+    },
     {
       "id": "8a0f3539989af1c1181a",
       "event_key": null,
@@ -7206,54 +7291,6 @@
           "official_host": "nhn-techorus.com",
           "first_seen_at": "2026-12-11T12:00:55.642708+00:00",
           "last_seen_at": "2026-12-11T12:00:55.642708+00:00"
-        }
-      ]
-    },
-    {
-      "id": "9f24f994730da774c28c",
-      "event_key": null,
-      "event_scope": "",
-      "name": "「はてなブログ」の脆弱性を悪用した不正アクセスによる情報漏えいおよびアカウント不正利用のお詫びとご報告（第二報）",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-12-22",
-      "posted_at": "2026-12-11T12:00:55.642708+00:00",
-      "status": "official",
-      "source": "株式会社はてな",
-      "issuer": "株式会社はてな",
-      "reported_org": "はてなブログ",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": 18893,
-      "leaked_records": null,
-      "detail": "株式会社はてなは、はてなブログの外部URL取得機能の脆弱性を悪用した不正アクセスについて、12月22日に第二報を公表。通信に関する情報が読み取られたおそれのある利用者は最大18,893名、なりすまし利用が確認された利用者は129名。管理画面の新規登録者一覧に表示された方は119名、購読ブログの関係を閲覧された方は約6,700名、下書き記事を検索用データベースから読み出された方は2,175名（本文を読み出された方は217名）。コメント投稿者はHatena IDあり24名、なし最大13名。公表された区分は重複するため人数を単純合算しない。12月23日に共有用URLを全ブログ対象にリセットしたと追記。",
-      "source_url": "https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000",
-      "official_host": "hatena-announce.hatenastaff.com",
-      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
-      "last_seen_at": "2026-12-26T14:58:00+00:00",
-      "updated_at": "2026-12-26T14:58:00+00:00",
-      "reports": [
-        {
-          "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告",
-          "date": "2026-12-11",
-          "source": "株式会社はてな",
-          "issuer": "株式会社はてな",
-          "source_url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
-          "canonical_url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
-          "official_host": "hatena-announce.hatenastaff.com",
-          "first_seen_at": "2026-12-11T12:00:55.642708+00:00",
-          "last_seen_at": "2026-12-26T14:58:00+00:00"
-        },
-        {
-          "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる情報漏えいおよびアカウントの不正利用に関するお詫びとご報告（第二報）",
-          "date": "2026-12-22",
-          "source": "株式会社はてな",
-          "issuer": "株式会社はてな",
-          "source_url": "https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000",
-          "canonical_url": "https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000",
-          "official_host": "hatena-announce.hatenastaff.com",
-          "first_seen_at": "2026-12-26T14:58:00+00:00",
-          "last_seen_at": "2026-12-26T14:58:00+00:00"
         }
       ]
     },
@@ -28019,9 +28056,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2864,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_links_found": 2872,
+    "official_pages_verified": 1,
+    "new_records": 1,
     "warnings": [
       "www.energia.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
