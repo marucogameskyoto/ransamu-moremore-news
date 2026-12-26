@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:05:37.073500+00:00",
+  "updated_at": "2026-12-26T03:06:30+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -18,48 +18,11 @@
       "id": "c21906ba3a2f4d0a03ca",
       "event_key": null,
       "event_scope": "",
-      "name": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
-      "sector": "公式発表",
-      "region": "日本",
-      "date": "2026-12-25",
-      "posted_at": "2026-12-26T03:05:37.073500+00:00",
-      "status": "official",
-      "source": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
-      "issuer": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
-      "reported_org": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": null,
-      "leaked_records": null,
-      "detail": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会 2026年12月25日 個人情報の流出に関するお詫びとお知らせ このたび、当協会のホームページのサーバが第三者による不正アクセスを受け、競技運営システムに登録されている選手の皆様の個人情報が外部に流出したことが判明いたしました。1．本件の概要 2026年12月10日、外部のセキュリティ専門会社から情報提供を受け、当協会のホームページのサーバへの不正アクセスを確認したため、直ちにホームページの公開を停止いたしました。",
-      "source_url": "https://www.jga.or.jp/index.html",
-      "official_host": "www.jga.or.jp",
-      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
-      "last_seen_at": "2026-12-26T03:05:37.073500+00:00",
-      "updated_at": "2026-12-26T03:05:37.073500+00:00",
-      "reports": [
-        {
-          "title": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
-          "date": "2026-12-25",
-          "source": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
-          "issuer": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
-          "source_url": "https://www.jga.or.jp/index.html",
-          "canonical_url": "https://www.jga.or.jp/index.html",
-          "official_host": "www.jga.or.jp",
-          "first_seen_at": "2026-12-26T03:05:37.073500+00:00",
-          "last_seen_at": "2026-12-26T03:05:37.073500+00:00"
-        }
-      ]
-    },
-    {
-      "id": "c21906ba3a2f4d0a03ca",
-      "event_key": null,
-      "event_scope": "",
       "name": "個人情報の流出に関するお詫びとお知らせ｜公益財団法人日本ゴルフ協会",
       "sector": "公式発表",
       "region": "日本",
       "date": "2026-12-25",
-      "posted_at": "2026-12-26T02:58:03.080845+00:00",
+      "posted_at": "2026-12-26T03:05:37.073500+00:00",
       "status": "official",
       "source": "公益財団法人日本ゴルフ協会",
       "issuer": "公益財団法人日本ゴルフ協会",
@@ -69,11 +32,11 @@
       "affected_people": 12400,
       "leaked_records": null,
       "detail": "日本ゴルフ協会は、ホームページサーバへの不正アクセスを受け、競技運営システムに登録された選手の個人情報が第三者に不正取得されたと公表。対象となる選手はプロ・アマチュア約12,400人。氏名、性別、生年月日、住所、電話番号、メールアドレス、会員ID、競技登録状況などが含まれ、一部は賞金等の振込先口座情報も対象。クレジットカード情報とパスワードは含まれない。",
-      "source_url": "https://www.jga.or.jp/championship/2026/13/",
+      "source_url": "https://www.jga.or.jp/index.html",
       "official_host": "www.jga.or.jp",
       "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
-      "last_seen_at": "2026-12-26T03:03:00+00:00",
-      "updated_at": "2026-12-26T03:03:00+00:00",
+      "last_seen_at": "2026-12-26T03:06:30+00:00",
+      "updated_at": "2026-12-26T03:06:30+00:00",
       "reports": [
         {
           "title": "個人情報の流出に関するお詫びとお知らせ｜公益財団法人日本ゴルフ協会",
@@ -84,7 +47,7 @@
           "canonical_url": "https://www.jga.or.jp/championship/2026/13/",
           "official_host": "www.jga.or.jp",
           "first_seen_at": "2026-12-26T02:58:03.080845+00:00",
-          "last_seen_at": "2026-12-26T03:03:00+00:00"
+          "last_seen_at": "2026-12-26T03:06:30+00:00"
         }
       ]
     },
