@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:39:39.948534+00:00",
+  "updated_at": "2026-12-26T02:58:03.080845+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,80 @@
     ]
   },
   "incidents": [
+    {
+      "id": "c21906ba3a2f4d0a03ca",
+      "event_key": null,
+      "event_scope": "",
+      "name": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-26T02:58:03.080845+00:00",
+      "status": "official",
+      "source": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
+      "issuer": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
+      "reported_org": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会 2026年12月25日 個人情報の流出に関するお詫びとお知らせ このたび、当協会のホームページのサーバが第三者による不正アクセスを受け、競技運営システムに登録されている選手の皆様の個人情報が外部に流出したことが判明いたしました。1．本件の概要 2026年12月10日、外部のセキュリティ専門会社から情報提供を受け、当協会のホームページのサーバへの不正アクセスを確認したため、直ちにホームページの公開を停止いたしました。",
+      "source_url": "https://www.jga.or.jp/index.html",
+      "official_host": "www.jga.or.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-26T02:58:03.080845+00:00",
+      "updated_at": "2026-12-26T02:58:03.080845+00:00",
+      "reports": [
+        {
+          "title": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
+          "date": "2026-12-25",
+          "source": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
+          "issuer": "個人情報の流出に関するお詫びとお知らせ | 公益財団法人日本ゴルフ協会",
+          "source_url": "https://www.jga.or.jp/index.html",
+          "canonical_url": "https://www.jga.or.jp/index.html",
+          "official_host": "www.jga.or.jp",
+          "first_seen_at": "2026-12-26T02:58:03.080845+00:00",
+          "last_seen_at": "2026-12-26T02:58:03.080845+00:00"
+        }
+      ]
+    },
+    {
+      "id": "b73885dc95527e594252",
+      "event_key": null,
+      "event_scope": "",
+      "name": "「スーパー英語 Academic Express 3」への不正アクセスに伴う個人情報漏えいのおそれについて | お知らせ | ニュース | 新潟大学",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-25",
+      "posted_at": "2026-12-26T02:58:03.080845+00:00",
+      "status": "official",
+      "source": "「スーパー英語 Academic Express 3」への不正アクセスに伴う個人情報漏えいのおそれについて | お知らせ | ニュース | 新潟大学",
+      "issuer": "「スーパー英語 Academic Express 3」への不正アクセスに伴う個人情報漏えいのおそれについて | お知らせ | ニュース | 新潟大学",
+      "reported_org": "「スーパー英語 Academic Express 3」への不正アクセスに伴う個人情報漏えいのおそれについて | お知らせ | ニュース | 新潟大学",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 25027,
+      "detail": "学部・大学院 研究所・センター・施設一覧 医歯学総合病院 附属図書館 脳研究所 災害・復興科学研究所 アジア連携研究センター 佐渡自然共生科学センター 日本酒学センター ビッグデータアクティベーション研究センター 駅南キャンパスときめいと 旭町学術資料展示館 閉じる 「スーパー英語 Academic Express 3」への不正アクセスに伴う個人情報漏えいのおそれについて ホーム ニュース 「スーパー英語 Academic Express 3」への不正アクセスに伴う個人情報漏えいのおそれについて 2026年12月。",
+      "source_url": "https://www.niigata-u.ac.jp/news/2026/1312237",
+      "official_host": "www.niigata-u.ac.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-26T02:58:03.080845+00:00",
+      "updated_at": "2026-12-26T02:58:03.080845+00:00",
+      "reports": [
+        {
+          "title": "「スーパー英語 Academic Express 3」への不正アクセスに伴う個人情報漏えいのおそれについて | お知らせ | ニュース | 新潟大学",
+          "date": "2026-12-25",
+          "source": "「スーパー英語 Academic Express 3」への不正アクセスに伴う個人情報漏えいのおそれについて | お知らせ | ニュース | 新潟大学",
+          "issuer": "「スーパー英語 Academic Express 3」への不正アクセスに伴う個人情報漏えいのおそれについて | お知らせ | ニュース | 新潟大学",
+          "source_url": "https://www.niigata-u.ac.jp/news/2026/1312237",
+          "canonical_url": "https://www.niigata-u.ac.jp/news/2026/1312237",
+          "official_host": "www.niigata-u.ac.jp",
+          "first_seen_at": "2026-12-26T02:58:03.080845+00:00",
+          "last_seen_at": "2026-12-26T02:58:03.080845+00:00"
+        }
+      ]
+    },
     {
       "id": "ea7a20550284e8c46b71",
       "event_key": null,
@@ -27600,9 +27674,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2764,
-    "official_pages_verified": 4,
-    "new_records": 4,
+    "official_links_found": 2827,
+    "official_pages_verified": 2,
+    "new_records": 2,
     "warnings": [
       "www.energia.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
