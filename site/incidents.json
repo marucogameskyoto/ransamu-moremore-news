@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:12:44.429219+00:00",
+  "updated_at": "2026-12-27T18:02:38.507703+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,43 @@
     ]
   },
   "incidents": [
+    {
+      "id": "0b9d15f9bb3f95da2c75",
+      "event_key": null,
+      "event_scope": "",
+      "name": "NHK学園高等学校における個人情報漏えいの可能性について | お知らせ | 学校法人 NHK学園",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-27",
+      "posted_at": "2026-12-27T18:02:38.507703+00:00",
+      "status": "official",
+      "source": "NHK学園高等学校における個人情報漏えいの可能性について | お知らせ | 学校法人 NHK学園",
+      "issuer": "NHK学園高等学校における個人情報漏えいの可能性について | お知らせ | 学校法人 NHK学園",
+      "reported_org": "NHK学園高等学校における個人情報漏えいの可能性について | お知らせ | 学校法人 NHK学園",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "1 ．漏えいした可能性がある個人情報 漏えいした可能性があるのは、以下の個人情報です。2 ．経緯 2026 年12月27日（日）午前0時すぎ、システムの保守業者から当学園に対し、26日23時ごろ不審なアクセスが検知されたためシステムを停止し、情報が漏えいした可能性があると連絡がありました。",
+      "source_url": "https://www.n-gaku.jp/news/nhk%E5%AD%A6%E5%9C%92%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+      "official_host": "www.n-gaku.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-27T18:02:38.507703+00:00",
+      "updated_at": "2026-12-27T18:02:38.507703+00:00",
+      "reports": [
+        {
+          "title": "NHK学園高等学校における個人情報漏えいの可能性について | お知らせ | 学校法人 NHK学園",
+          "date": "2026-12-27",
+          "source": "NHK学園高等学校における個人情報漏えいの可能性について | お知らせ | 学校法人 NHK学園",
+          "issuer": "NHK学園高等学校における個人情報漏えいの可能性について | お知らせ | 学校法人 NHK学園",
+          "source_url": "https://www.n-gaku.jp/news/nhk%E5%AD%A6%E5%9C%92%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+          "canonical_url": "https://www.n-gaku.jp/news/nhk%E5%AD%A6%E5%9C%92%E9%AB%98%E7%AD%89%E5%AD%A6%E6%A0%A1%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E3%81%88%E3%81%84%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+          "official_host": "www.n-gaku.jp",
+          "first_seen_at": "2026-12-27T18:02:38.507703+00:00",
+          "last_seen_at": "2026-12-27T18:02:38.507703+00:00"
+        }
+      ]
+    },
     {
       "id": "0cfc7ff9d00b80fc7de4",
       "event_key": null,
@@ -28474,9 +28511,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2894,
-    "official_pages_verified": 2,
-    "new_records": 2,
+    "official_links_found": 2897,
+    "official_pages_verified": 1,
+    "new_records": 1,
     "warnings": [
       "www.energia.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
