@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:33:21.304502+00:00",
+  "updated_at": "2026-12-27T03:07:19.603523+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -178,7 +178,7 @@
       "incident_count": null,
       "incident_count_label": null,
       "affected_people": null,
-      "leaked_records": null,
+      "leaked_records": 10000,
       "detail": "【セキュリティ関連】不正アクセスに伴うサービス一時停止および情報流出に関するご報告（第二報） | 株式会社アルファ 「買いたい」をつくり続ける。（１）応募者様における個人情報の流出確認 ・第一報では個人情報について「流出のおそれ（現在調査中）」としておりましたが、現時点の調査により、応募もしくは当選者入力フォームの入力内容を記録したログファイルから「247キャンペーン・23,548名分」の個人情報が読み出されたと判断されたほか、特定1キャンペーンの応募データ（10,000件）の流出が確認されました。",
       "source_url": "https://www.popalpha.co.jp/news/post-5335",
       "official_host": "www.popalpha.co.jp",
@@ -215,7 +215,7 @@
       "incident_count": null,
       "incident_count_label": null,
       "affected_people": null,
-      "leaked_records": null,
+      "leaked_records": 28824,
       "detail": "【本お知らせの要点】 現時点で確認できている範囲では、流出した個人情報は、重複を除いて28,824件です。",
       "source_url": "https://corp.teamspirit.com/news/information/2026/12/2026_1218_01",
       "official_host": "corp.teamspirit.com",
@@ -28401,8 +28401,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 2892,
-    "official_pages_verified": 8,
-    "new_records": 8,
+    "official_pages_verified": 0,
+    "new_records": 0,
     "warnings": [
       "www.energia.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
