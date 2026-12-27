@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:07:19.603523+00:00",
+  "updated_at": "2026-12-27T10:12:44.429219+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,80 @@
     ]
   },
   "incidents": [
+    {
+      "id": "0cfc7ff9d00b80fc7de4",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社システムへの不正アクセスに伴う個人情報の漏えいのおそれに関するお知らせとお詫び | クレジットカードはセゾンカード",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-27",
+      "posted_at": "2026-12-27T10:12:44.429219+00:00",
+      "status": "official",
+      "source": "当社システムへの不正アクセスに伴う個人情報の漏えいのおそれに関するお知らせとお詫び | クレジットカードはセゾンカード",
+      "issuer": "当社システムへの不正アクセスに伴う個人情報の漏えいのおそれに関するお知らせとお詫び | クレジットカードはセゾンカード",
+      "reported_org": "当社システムへの不正アクセスに伴う個人情報の漏えいのおそれに関するお知らせとお詫び | クレジットカードはセゾンカード",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "当社システムへの不正アクセスに伴う個人情報の漏えいのおそれに関するお知らせとお詫び | クレジットカードはセゾンカード 重要なお知らせ 2026 年 12 月 27 日 当社システムへの不正アクセスに伴う個人情報の漏えいのおそれに関するお知らせとお詫び サイト全体をキーワードで検索 検索する # ポイント交換 # タッチ決済 # プラチナカード # ローズアメックス # セゾンのふるさと納税 # 暗証番号 # 明細をLINEで確認 # 明細をWebで確認 # 名字を変更 # 限度額増やしたい # 住所変わったら 。",
+      "source_url": "https://www.saisoncard.co.jp/customer-support/information/20261227",
+      "official_host": "www.saisoncard.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-27T10:12:44.429219+00:00",
+      "updated_at": "2026-12-27T10:12:44.429219+00:00",
+      "reports": [
+        {
+          "title": "当社システムへの不正アクセスに伴う個人情報の漏えいのおそれに関するお知らせとお詫び | クレジットカードはセゾンカード",
+          "date": "2026-12-27",
+          "source": "当社システムへの不正アクセスに伴う個人情報の漏えいのおそれに関するお知らせとお詫び | クレジットカードはセゾンカード",
+          "issuer": "当社システムへの不正アクセスに伴う個人情報の漏えいのおそれに関するお知らせとお詫び | クレジットカードはセゾンカード",
+          "source_url": "https://www.saisoncard.co.jp/customer-support/information/20261227",
+          "canonical_url": "https://www.saisoncard.co.jp/customer-support/information/20261227",
+          "official_host": "www.saisoncard.co.jp",
+          "first_seen_at": "2026-12-27T10:12:44.429219+00:00",
+          "last_seen_at": "2026-12-27T10:12:44.429219+00:00"
+        }
+      ]
+    },
+    {
+      "id": "d4be630b3586697a8ca6",
+      "event_key": null,
+      "event_scope": "",
+      "name": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ | 【中学受験】最難関・難関合格者、国内最大規模の浜学園",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-27",
+      "posted_at": "2026-12-27T10:12:44.429219+00:00",
+      "status": "official",
+      "source": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ | 【中学受験】最難関・難関合格者、国内最大規模の浜学園",
+      "issuer": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ | 【中学受験】最難関・難関合格者、国内最大規模の浜学園",
+      "reported_org": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ | 【中学受験】最難関・難関合格者、国内最大規模の浜学園",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "同日中に、不正アクセスに使われた箇所を修正し、あわせて不正に使われたアカウントを停止しました。２．漏えいした情報 ・最大で約27万人分、電話番号と続柄の情報が漏えいいたしました。",
+      "source_url": "https://www.hamagakuen.co.jp/member/press/press-39837",
+      "official_host": "www.hamagakuen.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-27T10:12:44.429219+00:00",
+      "updated_at": "2026-12-27T10:12:44.429219+00:00",
+      "reports": [
+        {
+          "title": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ | 【中学受験】最難関・難関合格者、国内最大規模の浜学園",
+          "date": "2026-12-27",
+          "source": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ | 【中学受験】最難関・難関合格者、国内最大規模の浜学園",
+          "issuer": "不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ | 【中学受験】最難関・難関合格者、国内最大規模の浜学園",
+          "source_url": "https://www.hamagakuen.co.jp/member/press/press-39837",
+          "canonical_url": "https://www.hamagakuen.co.jp/member/press/press-39837",
+          "official_host": "www.hamagakuen.co.jp",
+          "first_seen_at": "2026-12-27T10:12:44.429219+00:00",
+          "last_seen_at": "2026-12-27T10:12:44.429219+00:00"
+        }
+      ]
+    },
     {
       "id": "26b6296e9273dcc15e64",
       "event_key": null,
@@ -28400,9 +28474,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 2892,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_links_found": 2894,
+    "official_pages_verified": 2,
+    "new_records": 2,
     "warnings": [
       "www.energia.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
     ]
