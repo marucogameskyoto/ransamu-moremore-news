@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:05:28.161192+00:00",
+  "updated_at": "2026-12-29T04:38:43.953837+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,43 @@
     ]
   },
   "incidents": [
+    {
+      "id": "bdb21185e15bbeff2083",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社の一部システムへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第一報：12月28日 17時時点） - 株式会社グロービス",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-28",
+      "posted_at": "2026-12-29T04:38:43.953837+00:00",
+      "status": "official",
+      "source": "当社の一部システムへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第一報：12月28日 17時時点） - 株式会社グロービス",
+      "issuer": "当社の一部システムへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第一報：12月28日 17時時点） - 株式会社グロービス",
+      "reported_org": "当社の一部システムへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第一報：12月28日 17時時点） - 株式会社グロービス",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "■概要 （1）経緯 2026年12月24日、当社サーバーに対し、外部から不正アクセスが行われた可能性が高いと判断いたしました。その後の調査により、当社の出願システムへの不正アクセスおよび個人情報の漏えいが確認されました。",
+      "source_url": "https://globis.co.jp/security-news/14017",
+      "official_host": "globis.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-29T04:38:43.953837+00:00",
+      "updated_at": "2026-12-29T04:38:43.953837+00:00",
+      "reports": [
+        {
+          "title": "当社の一部システムへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第一報：12月28日 17時時点） - 株式会社グロービス",
+          "date": "2026-12-28",
+          "source": "当社の一部システムへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第一報：12月28日 17時時点） - 株式会社グロービス",
+          "issuer": "当社の一部システムへの不正アクセスによる個人情報の漏えいに関するお詫びとお知らせ（第一報：12月28日 17時時点） - 株式会社グロービス",
+          "source_url": "https://globis.co.jp/security-news/14017",
+          "canonical_url": "https://globis.co.jp/security-news/14017",
+          "official_host": "globis.co.jp",
+          "first_seen_at": "2026-12-29T04:38:43.953837+00:00",
+          "last_seen_at": "2026-12-29T04:38:43.953837+00:00"
+        }
+      ]
+    },
     {
       "id": "346d89fde3b44676b89f",
       "event_key": null,
@@ -28659,11 +28696,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 1547,
-    "official_pages_verified": 0,
-    "new_records": 0,
-    "warnings": [
-      "www.energia.co.jp: DependencyError: cryptography>=3.1 is required for AES algorithm"
-    ]
+    "official_links_found": 1552,
+    "official_pages_verified": 1,
+    "new_records": 1,
+    "warnings": []
   }
 }
