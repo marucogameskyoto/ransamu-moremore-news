@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:31:08.776565+00:00",
+  "updated_at": "2026-12-30T06:03:30.603577+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,90 @@
     ]
   },
   "incidents": [
+    {
+      "id": "sagawa-tracking-20261001",
+      "event_key": null,
+      "event_scope": "",
+      "name": "佐川急便、荷物問い合わせサービスへの不正アクセスで個人情報流出の可能性",
+      "sector": "運輸・物流",
+      "region": "日本",
+      "date": "2026-10-23",
+      "status": "official",
+      "source": "佐川急便株式会社",
+      "issuer": "佐川急便株式会社",
+      "reported_org": "荷物問い合わせサービス利用者・荷主等",
+      "incident_count": null,
+      "incident_count_label": null,
+      "leaked_records": 53230000,
+      "affected_people": null,
+      "detail": "佐川急便は、Webサイト「お荷物問い合わせサービス」への不正アクセスに関する第5報で、流出した可能性のある個人情報を最大約5,323万件（重複を含む）と公表。送り状データ、運賃契約者の契約者情報、スマートクラブ会員情報を含む。一定程度名寄せした後も重複が残り、実人数ではなく、すべての情報が実際に流出したことを確認した件数でもない。対象期間は2026年6月21日から9月30日。クレジットカード情報とパスワードは対象外。",
+      "source_url": "https://www2.sagawa-exp.co.jp/information/detail/420/",
+      "official_host": "www2.sagawa-exp.co.jp",
+      "last_seen_at": "2026-12-30T06:05:00+09:00",
+      "updated_at": "2026-12-30T06:05:00+09:00",
+      "reports": [
+        {
+          "title": "「お荷物問い合わせサービス」への不正アクセスによる個人情報流出の可能性について（第2報）",
+          "date": "2026-10-01",
+          "source": "佐川急便株式会社",
+          "issuer": "佐川急便株式会社",
+          "source_url": "https://www2.sagawa-exp.co.jp/information/detail/420/",
+          "canonical_url": "https://www2.sagawa-exp.co.jp/information/detail/420/",
+          "official_host": "www2.sagawa-exp.co.jp",
+          "first_seen_at": "2026-10-19T22:31:00+09:00",
+          "last_seen_at": "2026-10-19T22:31:00+09:00"
+        },
+        {
+          "title": "「お荷物問い合わせサービス」の再開および個人情報の流出に関する調査状況について（第5報）",
+          "date": "2026-10-23",
+          "source": "佐川急便株式会社",
+          "issuer": "佐川急便株式会社",
+          "source_url": "https://www2.sagawa-exp.co.jp/information/detail/430/",
+          "canonical_url": "https://www2.sagawa-exp.co.jp/information/detail/430/",
+          "official_host": "www2.sagawa-exp.co.jp",
+          "first_seen_at": "2026-12-30T06:05:00+09:00",
+          "last_seen_at": "2026-12-30T06:05:00+09:00"
+        }
+      ],
+      "posted_at": "2026-10-19T22:31:00+09:00"
+    },
+    {
+      "id": "734c6423f3f79d2dfba1",
+      "event_key": null,
+      "event_scope": "",
+      "name": "機構が所有する情報サーバーへの不正アクセスによる情報漏えいについて | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-28",
+      "posted_at": "2026-12-30T06:03:30.603577+00:00",
+      "status": "official",
+      "source": "機構が所有する情報サーバーへの不正アクセスによる情報漏えいについて | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+      "issuer": "機構が所有する情報サーバーへの不正アクセスによる情報漏えいについて | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+      "reported_org": "機構が所有する情報サーバーへの不正アクセスによる情報漏えいについて | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 118,
+      "detail": "機構が所有する情報サーバーへの不正アクセスによる情報漏えいについて | JAMSTEC | 海洋研究開発機構 | ジャムステック TOP プレスリリース 機構が所有する情報サーバーへの不正アクセスによる情報漏えいについて 機構が所有する情報サーバーへの不正アクセスによる情報漏えいについて Press Release プレスリリース 2026.12.28 国立研究開発法人海洋研究開発機構 国立研究開発法人海洋研究開発機構（理事長 河村知彦、以下「JAMSTEC」という。",
+      "source_url": "https://www.jamstec.go.jp/j/about/press_release/20261228",
+      "official_host": "www.jamstec.go.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-30T06:03:30.603577+00:00",
+      "updated_at": "2026-12-30T06:03:30.603577+00:00",
+      "reports": [
+        {
+          "title": "機構が所有する情報サーバーへの不正アクセスによる情報漏えいについて | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+          "date": "2026-12-28",
+          "source": "機構が所有する情報サーバーへの不正アクセスによる情報漏えいについて | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+          "issuer": "機構が所有する情報サーバーへの不正アクセスによる情報漏えいについて | JAMSTEC | 海洋研究開発機構 | ジャムステック",
+          "source_url": "https://www.jamstec.go.jp/j/about/press_release/20261228",
+          "canonical_url": "https://www.jamstec.go.jp/j/about/press_release/20261228",
+          "official_host": "www.jamstec.go.jp",
+          "first_seen_at": "2026-12-30T06:03:30.603577+00:00",
+          "last_seen_at": "2026-12-30T06:03:30.603577+00:00"
+        }
+      ]
+    },
     {
       "id": "754feea0c67a1a1e61fc",
       "event_key": null,
@@ -27557,53 +27641,6 @@
       "posted_at": "2026-10-19T22:31:00+09:00"
     },
     {
-      "id": "sagawa-tracking-20261001",
-      "event_key": null,
-      "event_scope": "",
-      "name": "佐川急便、荷物問い合わせサービスへの不正アクセスで個人情報流出の可能性",
-      "sector": "運輸・物流",
-      "region": "日本",
-      "date": "2026-10-23",
-      "status": "official",
-      "source": "佐川急便株式会社",
-      "issuer": "佐川急便株式会社",
-      "reported_org": "荷物問い合わせサービス利用者・荷主等",
-      "incident_count": null,
-      "incident_count_label": null,
-      "leaked_records": 53230000,
-      "affected_people": null,
-      "detail": "佐川急便は、Webサイト「お荷物問い合わせサービス」への不正アクセスに関する第5報で、流出した可能性のある個人情報を最大約5,323万件（重複を含む）と公表。送り状データ、運賃契約者の契約者情報、スマートクラブ会員情報を含む。一定程度名寄せした後も重複が残り、実人数ではなく、すべての情報が実際に流出したことを確認した件数でもない。対象期間は2026年6月21日から9月30日。クレジットカード情報とパスワードは対象外。",
-      "source_url": "https://www2.sagawa-exp.co.jp/information/detail/420/",
-      "official_host": "www2.sagawa-exp.co.jp",
-      "last_seen_at": "2026-12-30T06:05:00+09:00",
-      "updated_at": "2026-12-30T06:05:00+09:00",
-      "reports": [
-        {
-          "title": "「お荷物問い合わせサービス」への不正アクセスによる個人情報流出の可能性について（第2報）",
-          "date": "2026-10-01",
-          "source": "佐川急便株式会社",
-          "issuer": "佐川急便株式会社",
-          "source_url": "https://www2.sagawa-exp.co.jp/information/detail/420/",
-          "canonical_url": "https://www2.sagawa-exp.co.jp/information/detail/420/",
-          "official_host": "www2.sagawa-exp.co.jp",
-          "first_seen_at": "2026-10-19T22:31:00+09:00",
-          "last_seen_at": "2026-10-19T22:31:00+09:00"
-        },
-        {
-          "title": "「お荷物問い合わせサービス」の再開および個人情報の流出に関する調査状況について（第5報）",
-          "date": "2026-10-23",
-          "source": "佐川急便株式会社",
-          "issuer": "佐川急便株式会社",
-          "source_url": "https://www2.sagawa-exp.co.jp/information/detail/430/",
-          "canonical_url": "https://www2.sagawa-exp.co.jp/information/detail/430/",
-          "official_host": "www2.sagawa-exp.co.jp",
-          "first_seen_at": "2026-12-30T06:05:00+09:00",
-          "last_seen_at": "2026-12-30T06:05:00+09:00"
-        }
-      ],
-      "posted_at": "2026-10-19T22:31:00+09:00"
-    },
-    {
       "id": "digital-agency-gss-20260911",
       "event_key": null,
       "event_scope": "",
@@ -29002,10 +29039,12 @@
     }
   ],
   "discovery_summary": {
-    "roundup_pages_succeeded": 7,
-    "official_links_found": 1566,
-    "official_pages_verified": 3,
-    "new_records": 3,
-    "warnings": []
+    "roundup_pages_succeeded": 6,
+    "official_links_found": 1567,
+    "official_pages_verified": 1,
+    "new_records": 1,
+    "warnings": [
+      "Rocket Boys 情報漏えい事案まとめ: TimeoutError: The read operation timed out"
+    ]
   }
 }
