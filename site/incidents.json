@@ -27563,20 +27563,20 @@
       "name": "佐川急便、荷物問い合わせサービスへの不正アクセスで個人情報流出の可能性",
       "sector": "運輸・物流",
       "region": "日本",
-      "date": "2026-10-01",
+      "date": "2026-10-23",
       "status": "official",
       "source": "佐川急便株式会社",
       "issuer": "佐川急便株式会社",
       "reported_org": "荷物問い合わせサービス利用者・荷主等",
       "incident_count": null,
       "incident_count_label": null,
-      "leaked_records": null,
+      "leaked_records": 53230000,
       "affected_people": null,
-      "detail": "「お荷物問い合わせサービス（インターネット貨物システム）」への第三者による不正アクセスにより、個人情報が外部に流出した可能性を公表。10月9日時点で対象件数・範囲を調査中としており、件数は未公表。",
+      "detail": "佐川急便は、Webサイト「お荷物問い合わせサービス」への不正アクセスに関する第5報で、流出した可能性のある個人情報を最大約5,323万件（重複を含む）と公表。送り状データ、運賃契約者の契約者情報、スマートクラブ会員情報を含む。一定程度名寄せした後も重複が残り、実人数ではなく、すべての情報が実際に流出したことを確認した件数でもない。対象期間は2026年6月21日から9月30日。クレジットカード情報とパスワードは対象外。",
       "source_url": "https://www2.sagawa-exp.co.jp/information/detail/420/",
       "official_host": "www2.sagawa-exp.co.jp",
-      "last_seen_at": "2026-10-19T22:31:00+09:00",
-      "updated_at": "2026-10-19T22:31:00+09:00",
+      "last_seen_at": "2026-12-30T06:05:00+09:00",
+      "updated_at": "2026-12-30T06:05:00+09:00",
       "reports": [
         {
           "title": "「お荷物問い合わせサービス」への不正アクセスによる個人情報流出の可能性について（第2報）",
@@ -27588,6 +27588,17 @@
           "official_host": "www2.sagawa-exp.co.jp",
           "first_seen_at": "2026-10-19T22:31:00+09:00",
           "last_seen_at": "2026-10-19T22:31:00+09:00"
+        },
+        {
+          "title": "「お荷物問い合わせサービス」の再開および個人情報の流出に関する調査状況について（第5報）",
+          "date": "2026-10-23",
+          "source": "佐川急便株式会社",
+          "issuer": "佐川急便株式会社",
+          "source_url": "https://www2.sagawa-exp.co.jp/information/detail/430/",
+          "canonical_url": "https://www2.sagawa-exp.co.jp/information/detail/430/",
+          "official_host": "www2.sagawa-exp.co.jp",
+          "first_seen_at": "2026-12-30T06:05:00+09:00",
+          "last_seen_at": "2026-12-30T06:05:00+09:00"
         }
       ],
       "posted_at": "2026-10-19T22:31:00+09:00"
