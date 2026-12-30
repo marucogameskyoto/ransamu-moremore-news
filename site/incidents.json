@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:49:51.597767+00:00",
+  "updated_at": "2026-12-30T03:31:08.776565+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,117 @@
     ]
   },
   "incidents": [
+    {
+      "id": "754feea0c67a1a1e61fc",
+      "event_key": null,
+      "event_scope": "",
+      "name": "不正アクセスによる個人情報漏えいのおそれについて | 小学館",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-29",
+      "posted_at": "2026-12-30T03:31:08.776565+00:00",
+      "status": "official",
+      "source": "不正アクセスによる個人情報漏えいのおそれについて | 小学館",
+      "issuer": "不正アクセスによる個人情報漏えいのおそれについて | 小学館",
+      "reported_org": "不正アクセスによる個人情報漏えいのおそれについて | 小学館",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "公式発表ページで不正アクセスまたは情報漏えいに関する事案を公表。",
+      "source_url": "https://www.shogakukan.co.jp/news/477810",
+      "official_host": "www.shogakukan.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-30T03:31:08.776565+00:00",
+      "updated_at": "2026-12-30T03:31:08.776565+00:00",
+      "reports": [
+        {
+          "title": "不正アクセスによる個人情報漏えいのおそれについて | 小学館",
+          "date": "2026-12-29",
+          "source": "不正アクセスによる個人情報漏えいのおそれについて | 小学館",
+          "issuer": "不正アクセスによる個人情報漏えいのおそれについて | 小学館",
+          "source_url": "https://www.shogakukan.co.jp/news/477810",
+          "canonical_url": "https://www.shogakukan.co.jp/news/477810",
+          "official_host": "www.shogakukan.co.jp",
+          "first_seen_at": "2026-12-30T03:31:08.776565+00:00",
+          "last_seen_at": "2026-12-30T03:31:08.776565+00:00"
+        }
+      ]
+    },
+    {
+      "id": "7cb70b24388e992f72c3",
+      "event_key": null,
+      "event_scope": "",
+      "name": "トレファク公式ファッション通販【TREFAC FASHION】｜ブランド品や人気の古着を販売",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-29",
+      "posted_at": "2026-12-30T03:31:08.776565+00:00",
+      "status": "official",
+      "source": "トレファク公式ファッション通販【TREFAC FASHION】｜ブランド品や人気の古着を販売",
+      "issuer": "トレファク公式ファッション通販【TREFAC FASHION】｜ブランド品や人気の古着を販売",
+      "reported_org": "トレファク公式ファッション通販【TREFAC FASHION】｜ブランド品や人気の古着を販売",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "ログイン 新規会員登録 お気に入り カート すべての特集を見る 性別 メンズ (179,821) レディース (129,286) キッズ すべてのキッズ (486) ボーイズ (388) ガールズ (260) カテゴリ トップス すべてのトップス (66,066) Tシャツ/半袖カットソー (13,170) ロングスリーブカットソー (3,340) ノースリーブカットソー (690) スウェット (5,854) パーカー (6,842) ニット (7,648) カーディガン (4,665) ラグランスリーブトップ。",
+      "source_url": "https://www.trefac.jp/",
+      "official_host": "www.trefac.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-30T03:31:08.776565+00:00",
+      "updated_at": "2026-12-30T03:31:08.776565+00:00",
+      "reports": [
+        {
+          "title": "トレファク公式ファッション通販【TREFAC FASHION】｜ブランド品や人気の古着を販売",
+          "date": "2026-12-29",
+          "source": "トレファク公式ファッション通販【TREFAC FASHION】｜ブランド品や人気の古着を販売",
+          "issuer": "トレファク公式ファッション通販【TREFAC FASHION】｜ブランド品や人気の古着を販売",
+          "source_url": "https://www.trefac.jp/",
+          "canonical_url": "https://www.trefac.jp/",
+          "official_host": "www.trefac.jp",
+          "first_seen_at": "2026-12-30T03:31:08.776565+00:00",
+          "last_seen_at": "2026-12-30T03:31:08.776565+00:00"
+        }
+      ]
+    },
+    {
+      "id": "0e0a36b1f1cdf1943b52",
+      "event_key": null,
+      "event_scope": "",
+      "name": "「WebARENA VPSクラウド」への不正アクセスに関するお詫びとお知らせ｜インフォメーション｜ニュースリリース｜【公式】NTTPC",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-29",
+      "posted_at": "2026-12-30T03:31:08.776565+00:00",
+      "status": "official",
+      "source": "「WebARENA VPSクラウド」への不正アクセスに関するお詫びとお知らせ｜インフォメーション｜ニュースリリース｜【公式】NTTPC",
+      "issuer": "「WebARENA VPSクラウド」への不正アクセスに関するお詫びとお知らせ｜インフォメーション｜ニュースリリース｜【公式】NTTPC",
+      "reported_org": "「WebARENA VPSクラウド」への不正アクセスに関するお詫びとお知らせ｜インフォメーション｜ニュースリリース｜【公式】NTTPC",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "現在、不正アクセスにより外部漏えいの可能性がある情報の詳細や影響範囲、原因について調査を進めております。",
+      "source_url": "https://www.nttpc.co.jp/press/info/2026/12/202612291000.html",
+      "official_host": "www.nttpc.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-30T03:31:08.776565+00:00",
+      "updated_at": "2026-12-30T03:31:08.776565+00:00",
+      "reports": [
+        {
+          "title": "「WebARENA VPSクラウド」への不正アクセスに関するお詫びとお知らせ｜インフォメーション｜ニュースリリース｜【公式】NTTPC",
+          "date": "2026-12-29",
+          "source": "「WebARENA VPSクラウド」への不正アクセスに関するお詫びとお知らせ｜インフォメーション｜ニュースリリース｜【公式】NTTPC",
+          "issuer": "「WebARENA VPSクラウド」への不正アクセスに関するお詫びとお知らせ｜インフォメーション｜ニュースリリース｜【公式】NTTPC",
+          "source_url": "https://www.nttpc.co.jp/press/info/2026/12/202612291000.html",
+          "canonical_url": "https://www.nttpc.co.jp/press/info/2026/12/202612291000.html",
+          "official_host": "www.nttpc.co.jp",
+          "first_seen_at": "2026-12-30T03:31:08.776565+00:00",
+          "last_seen_at": "2026-12-30T03:31:08.776565+00:00"
+        }
+      ]
+    },
     {
       "id": "3f63880838534f1428ee",
       "event_key": null,
@@ -28881,9 +28992,9 @@
   ],
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
-    "official_links_found": 1559,
-    "official_pages_verified": 0,
-    "new_records": 0,
+    "official_links_found": 1566,
+    "official_pages_verified": 3,
+    "new_records": 3,
     "warnings": []
   }
 }
