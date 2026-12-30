@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:03:30.603577+00:00",
+  "updated_at": "2026-12-30T11:34:16.244323+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,117 @@
     ]
   },
   "incidents": [
+    {
+      "id": "a3d5cb86934931d4dcd5",
+      "event_key": null,
+      "event_scope": "",
+      "name": "本件の判明後、当社は不正アクセスを受けたサーバーへの外部からのアクセスを遮断し、漏えいし",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-30",
+      "posted_at": "2026-12-30T11:34:16.244323+00:00",
+      "status": "official",
+      "source": "本件の判明後、当社は不正アクセスを受けたサーバーへの外部からのアクセスを遮断し、漏えいし",
+      "issuer": "本件の判明後、当社は不正アクセスを受けたサーバーへの外部からのアクセスを遮断し、漏えいし",
+      "reported_org": "本件の判明後、当社は不正アクセスを受けたサーバーへの外部からのアクセスを遮断し、漏えいし",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": 10831,
+      "detail": "1 2026 年 12 月 30 日 マツダ株式会社 当社システムへの不正アクセスによる 個人情報漏えいの可能性に関するお詫びとお知らせ マツダ株式会社（以下、「当社」）が社内で運用している認証システムのサーバーにおいて、外部の第 三者による不正アクセスが発生しました。■当社の対応 本件の判明後、当社は不正アクセスを受けたサーバーへの外部からのアクセスを遮断し、漏えいし た可能性があるすべてのアカウントについてパスワードの初期化を実施しました。",
+      "source_url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261230a.pdf",
+      "official_host": "newsroom.mazda.com",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-30T11:34:16.244323+00:00",
+      "updated_at": "2026-12-30T11:34:16.244323+00:00",
+      "reports": [
+        {
+          "title": "本件の判明後、当社は不正アクセスを受けたサーバーへの外部からのアクセスを遮断し、漏えいし",
+          "date": "2026-12-30",
+          "source": "本件の判明後、当社は不正アクセスを受けたサーバーへの外部からのアクセスを遮断し、漏えいし",
+          "issuer": "本件の判明後、当社は不正アクセスを受けたサーバーへの外部からのアクセスを遮断し、漏えいし",
+          "source_url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261230a.pdf",
+          "canonical_url": "https://newsroom.mazda.com/ja/publicity/release/2026/202612/261230a.pdf",
+          "official_host": "newsroom.mazda.com",
+          "first_seen_at": "2026-12-30T11:34:16.244323+00:00",
+          "last_seen_at": "2026-12-30T11:34:16.244323+00:00"
+        }
+      ]
+    },
+    {
+      "id": "4302614e1679641b0155",
+      "event_key": null,
+      "event_scope": "",
+      "name": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお詫びとお知らせ｜ニュース｜株式会社TOKIUM（トキウム）",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-30",
+      "posted_at": "2026-12-30T11:34:16.244323+00:00",
+      "status": "official",
+      "source": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお詫びとお知らせ｜ニュース｜株式会社TOKIUM（トキウム）",
+      "issuer": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお詫びとお知らせ｜ニュース｜株式会社TOKIUM（トキウム）",
+      "reported_org": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお詫びとお知らせ｜ニュース｜株式会社TOKIUM（トキウム）",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお詫びとお知らせ｜ニュース｜株式会社TOKIUM（トキウム） お知らせ 2026.12.30 当社アップロードサイトへの不正アクセスによる情報漏洩に関するお詫びとお知らせ 印刷する このたび、当社が提供する「TOKIUMインボイス」および「TOKIUM電子帳簿保存」において、請求書等をアップロードするためのサイト（以下「アップロードサイト」）が第三者による不正アクセスを受け、本サービスを利用する請求書受領企業様および請求書送付企業様に関する情報の一部が漏。",
+      "source_url": "https://corp.tokium.jp/news/91-ei6pzav",
+      "official_host": "corp.tokium.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-30T11:34:16.244323+00:00",
+      "updated_at": "2026-12-30T11:34:16.244323+00:00",
+      "reports": [
+        {
+          "title": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお詫びとお知らせ｜ニュース｜株式会社TOKIUM（トキウム）",
+          "date": "2026-12-30",
+          "source": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお詫びとお知らせ｜ニュース｜株式会社TOKIUM（トキウム）",
+          "issuer": "当社アップロードサイトへの不正アクセスによる情報漏洩に関するお詫びとお知らせ｜ニュース｜株式会社TOKIUM（トキウム）",
+          "source_url": "https://corp.tokium.jp/news/91-ei6pzav",
+          "canonical_url": "https://corp.tokium.jp/news/91-ei6pzav",
+          "official_host": "corp.tokium.jp",
+          "first_seen_at": "2026-12-30T11:34:16.244323+00:00",
+          "last_seen_at": "2026-12-30T11:34:16.244323+00:00"
+        }
+      ]
+    },
+    {
+      "id": "eedf20b2989074d5b45b",
+      "event_key": null,
+      "event_scope": "",
+      "name": "不正アクセスに伴う個人情報の流出について",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-30",
+      "posted_at": "2026-12-30T11:34:16.244323+00:00",
+      "status": "official",
+      "source": "不正アクセスに伴う個人情報の流出について",
+      "issuer": "不正アクセスに伴う個人情報の流出について",
+      "reported_org": "不正アクセスに伴う個人情報の流出について",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "）に おいて、第三者による不正アクセスが確認され、当社及び関係機関の個人情報 192 件が流出いたしました。・当社社員：姓、役職及びメールアドレス（ 141 件） ・関係機関職員：姓、所属組織名称、役職及びメールアドレス（ 51 件） ※個人情報に該当しないが、関係機関の名称及びメールアドレスが流出（ 238 件） 3．当社の対応 不正アクセスを確認後、直ちに、当該システムへの外部からのアクセスを遮断する措置を講じました。",
+      "source_url": "https://www.jb-honshi.co.jp/corp_index/news/pdf/2026/261230news-1.pdf",
+      "official_host": "www.jb-honshi.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-30T11:34:16.244323+00:00",
+      "updated_at": "2026-12-30T11:34:16.244323+00:00",
+      "reports": [
+        {
+          "title": "不正アクセスに伴う個人情報の流出について",
+          "date": "2026-12-30",
+          "source": "不正アクセスに伴う個人情報の流出について",
+          "issuer": "不正アクセスに伴う個人情報の流出について",
+          "source_url": "https://www.jb-honshi.co.jp/corp_index/news/pdf/2026/261230news-1.pdf",
+          "canonical_url": "https://www.jb-honshi.co.jp/corp_index/news/pdf/2026/261230news-1.pdf",
+          "official_host": "www.jb-honshi.co.jp",
+          "first_seen_at": "2026-12-30T11:34:16.244323+00:00",
+          "last_seen_at": "2026-12-30T11:34:16.244323+00:00"
+        }
+      ]
+    },
     {
       "id": "sagawa-tracking-20261001",
       "event_key": null,
@@ -29039,12 +29150,10 @@
     }
   ],
   "discovery_summary": {
-    "roundup_pages_succeeded": 6,
-    "official_links_found": 1567,
-    "official_pages_verified": 1,
-    "new_records": 1,
-    "warnings": [
-      "Rocket Boys 情報漏えい事案まとめ: TimeoutError: The read operation timed out"
-    ]
+    "roundup_pages_succeeded": 7,
+    "official_links_found": 1570,
+    "official_pages_verified": 3,
+    "new_records": 3,
+    "warnings": []
   }
 }
