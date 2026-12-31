@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:28:23.281774+00:00",
+  "updated_at": "2026-12-31T21:23:31.716842+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,80 @@
     ]
   },
   "incidents": [
+    {
+      "id": "065d876e351618bb5968",
+      "event_key": null,
+      "event_scope": "",
+      "name": "登録会員制ポータルサイト「my Murata」への不正アクセスに関するお知らせ | 村田製作所",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-29",
+      "posted_at": "2026-12-31T21:23:31.716842+00:00",
+      "status": "official",
+      "source": "登録会員制ポータルサイト「my Murata」への不正アクセスに関するお知らせ | 村田製作所",
+      "issuer": "登録会員制ポータルサイト「my Murata」への不正アクセスに関するお知らせ | 村田製作所",
+      "reported_org": "登録会員制ポータルサイト「my Murata」への不正アクセスに関するお知らせ | 村田製作所",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2 ．影響範囲 今回不正アクセスが疑われる事象を確認したのは本サービスのみであり、他のシステムへの影響は確認されていません。4 ．2026年3月に公表した不正アクセスとの関連性 本事象は、2026年3月にお知らせした当社のIT環境への不正アクセスとは別の事案であり、現時点で両事案の関連性を示す事実は確認されておりません。",
+      "source_url": "https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1229",
+      "official_host": "corporate.murata.com",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-31T21:23:31.716842+00:00",
+      "updated_at": "2026-12-31T21:23:31.716842+00:00",
+      "reports": [
+        {
+          "title": "登録会員制ポータルサイト「my Murata」への不正アクセスに関するお知らせ | 村田製作所",
+          "date": "2026-12-29",
+          "source": "登録会員制ポータルサイト「my Murata」への不正アクセスに関するお知らせ | 村田製作所",
+          "issuer": "登録会員制ポータルサイト「my Murata」への不正アクセスに関するお知らせ | 村田製作所",
+          "source_url": "https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1229",
+          "canonical_url": "https://corporate.murata.com/ja-jp/newsroom/news/company/general/2026/1229",
+          "official_host": "corporate.murata.com",
+          "first_seen_at": "2026-12-31T21:23:31.716842+00:00",
+          "last_seen_at": "2026-12-31T21:23:31.716842+00:00"
+        }
+      ]
+    },
+    {
+      "id": "34fae30fcffc9b5615db",
+      "event_key": null,
+      "event_scope": "",
+      "name": "",
+      "sector": "公式発表",
+      "region": "日本",
+      "date": "2026-12-28",
+      "posted_at": "2026-12-31T21:23:31.716842+00:00",
+      "status": "official",
+      "source": "",
+      "issuer": "",
+      "reported_org": "",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": null,
+      "leaked_records": null,
+      "detail": "2026年12月28日 関係者各位 株式会社ラストワンマイル 配送委託先への不正アクセスによる お客様情報流出のおそれに関するお知らせとお詫び このたび、弊社の提供するウォーターサーバーサービス「まるっとウォーター」において、商品の 配送を担う佐川急便株式会社(以下「佐川急便」といいます。その後、2026年 12月 25日にプレミアムウォーター社から、流出し た可能性のある情報に弊社のお客様情報も含まれる可能性がある旨の連絡を受けました。",
+      "source_url": "https://lomgrp.co.jp/wp-content/uploads/2026/12/Informationleak_261228.pdf",
+      "official_host": "lomgrp.co.jp",
+      "discovered_from": "https://smartscope.blog/blog/japan-data-breach-list-tier-2026-09-10/",
+      "last_seen_at": "2026-12-31T21:23:31.716842+00:00",
+      "updated_at": "2026-12-31T21:23:31.716842+00:00",
+      "reports": [
+        {
+          "title": "",
+          "date": "2026-12-28",
+          "source": "",
+          "issuer": "",
+          "source_url": "https://lomgrp.co.jp/wp-content/uploads/2026/12/Informationleak_261228.pdf",
+          "canonical_url": "https://lomgrp.co.jp/wp-content/uploads/2026/12/Informationleak_261228.pdf",
+          "official_host": "lomgrp.co.jp",
+          "first_seen_at": "2026-12-31T21:23:31.716842+00:00",
+          "last_seen_at": "2026-12-31T21:23:31.716842+00:00"
+        }
+      ]
+    },
     {
       "id": "a806fe8c4fe73e394577",
       "event_key": null,
@@ -29263,8 +29337,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 1580,
-    "official_pages_verified": 3,
-    "new_records": 3,
+    "official_pages_verified": 2,
+    "new_records": 2,
     "warnings": [
       "prtimes.jp: ValueError: Redirect left the source host"
     ]
