@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:04:26.558810+00:00",
+  "updated_at": "2027-01-01T14:54:38.714729+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -29409,13 +29409,12 @@
     }
   ],
   "discovery_summary": {
-    "roundup_pages_succeeded": 6,
-    "official_links_found": 1580,
+    "roundup_pages_succeeded": 7,
+    "official_links_found": 1581,
     "official_pages_verified": 0,
     "new_records": 0,
     "warnings": [
-      "prtimes.jp: ValueError: Redirect left the source host",
-      "Rocket Boys 情報漏えい事案まとめ: TimeoutError: The read operation timed out"
+      "prtimes.jp: ValueError: Redirect left the source host"
     ]
   }
 }
