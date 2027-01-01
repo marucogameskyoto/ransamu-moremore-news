@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T04:22:04.197084+00:00",
+  "updated_at": "2027-01-01T09:04:26.558810+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -14,6 +14,43 @@
     ]
   },
   "incidents": [
+    {
+      "id": "urlounge-refista-20270101",
+      "event_key": null,
+      "event_scope": "",
+      "name": "不正アクセスによるお客様情報の漏えいに関するお詫びとお知らせ｜リファスタ",
+      "sector": "小売・買取",
+      "region": "日本",
+      "date": "2027-01-01",
+      "posted_at": "2027-01-01T12:03:00+09:00",
+      "status": "official",
+      "source": "ラウンジデザイナーズ株式会社",
+      "issuer": "ラウンジデザイナーズ株式会社",
+      "reported_org": "リファスタ顧客情報",
+      "incident_count": null,
+      "incident_count_label": null,
+      "affected_people": 92978,
+      "leaked_records": null,
+      "detail": "ラウンジデザイナーズ株式会社は、運営するリファスタのデータベースへの不正アクセスについて、2026年12月30日に顧客情報の漏えいを確認したと公表。2026年3月28日および12月3日に第三者が情報を読み出した。会員情報、店頭受付情報、取引顧客情報、メール、買取実績などが対象で、各区分に重複がある。重複を除いた対象人数は最大92,978人。メール本文600件に口座番号の記載があり、そのうち顧客宛ては266件と訂正。",
+      "source_url": "https://kinkaimasu.jp/information/detail/?id=1312",
+      "official_host": "kinkaimasu.jp",
+      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/2027-01/",
+      "last_seen_at": "2027-01-01T12:03:00+09:00",
+      "updated_at": "2027-01-01T12:03:00+09:00",
+      "reports": [
+        {
+          "title": "不正アクセスによるお客様情報の漏えいに関するお詫びとお知らせ",
+          "date": "2026-12-31",
+          "source": "ラウンジデザイナーズ株式会社",
+          "issuer": "ラウンジデザイナーズ株式会社",
+          "source_url": "https://kinkaimasu.jp/information/detail/?id=1312",
+          "canonical_url": "https://kinkaimasu.jp/information/detail/?id=1312",
+          "official_host": "kinkaimasu.jp",
+          "first_seen_at": "2027-01-01T12:03:00+09:00",
+          "last_seen_at": "2027-01-01T12:03:00+09:00"
+        }
+      ]
+    },
     {
       "id": "e79456042260a12325d2",
       "event_key": null,
@@ -29369,52 +29406,16 @@
         }
       ],
       "posted_at": "2026-10-19T12:30:00Z"
-    },
-    {
-      "id": "urlounge-refista-20270101",
-      "event_key": null,
-      "event_scope": "",
-      "name": "不正アクセスによるお客様情報の漏えいに関するお詫びとお知らせ｜リファスタ",
-      "sector": "小売・買取",
-      "region": "日本",
-      "date": "2027-01-01",
-      "posted_at": "2027-01-01T12:03:00+09:00",
-      "status": "official",
-      "source": "ラウンジデザイナーズ株式会社",
-      "issuer": "ラウンジデザイナーズ株式会社",
-      "reported_org": "リファスタ顧客情報",
-      "incident_count": null,
-      "incident_count_label": null,
-      "affected_people": 92978,
-      "leaked_records": null,
-      "detail": "ラウンジデザイナーズ株式会社は、運営するリファスタのデータベースへの不正アクセスについて、2026年12月30日に顧客情報の漏えいを確認したと公表。2026年3月28日および12月3日に第三者が情報を読み出した。会員情報、店頭受付情報、取引顧客情報、メール、買取実績などが対象で、各区分に重複がある。重複を除いた対象人数は最大92,978人。メール本文600件に口座番号の記載があり、そのうち顧客宛ては266件と訂正。",
-      "source_url": "https://kinkaimasu.jp/information/detail/?id=1312",
-      "official_host": "kinkaimasu.jp",
-      "discovered_from": "https://legalagent.co.jp/legal-lab/security-incidents/2027-01/",
-      "last_seen_at": "2027-01-01T12:03:00+09:00",
-      "updated_at": "2027-01-01T12:03:00+09:00",
-      "reports": [
-        {
-          "title": "不正アクセスによるお客様情報の漏えいに関するお詫びとお知らせ",
-          "date": "2026-12-31",
-          "source": "ラウンジデザイナーズ株式会社",
-          "issuer": "ラウンジデザイナーズ株式会社",
-          "source_url": "https://kinkaimasu.jp/information/detail/?id=1312",
-          "canonical_url": "https://kinkaimasu.jp/information/detail/?id=1312",
-          "official_host": "kinkaimasu.jp",
-          "first_seen_at": "2027-01-01T12:03:00+09:00",
-          "last_seen_at": "2027-01-01T12:03:00+09:00"
-        }
-      ]
     }
   ],
   "discovery_summary": {
-    "roundup_pages_succeeded": 7,
+    "roundup_pages_succeeded": 6,
     "official_links_found": 1580,
     "official_pages_verified": 0,
     "new_records": 0,
     "warnings": [
-      "prtimes.jp: ValueError: Redirect left the source host"
+      "prtimes.jp: ValueError: Redirect left the source host",
+      "Rocket Boys 情報漏えい事案まとめ: TimeoutError: The read operation timed out"
     ]
   }
 }
