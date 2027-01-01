@@ -1,13 +1,12 @@
 {
-  "updated_at": "2027-01-01T03:47:17.702637+00:00",
+  "updated_at": "2027-01-01T04:22:04.197084+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
-    "sources_succeeded": 2,
+    "sources_succeeded": 3,
     "new_records": 0,
     "warnings": [
       "日本酒類販売株式会社: robots.txt disallows this URL",
-      "ワシントンホテル株式会社: robots.txt disallows this URL",
       "株式会社日本資産総研: robots.txt disallows this URL",
       "長野都市ガス株式会社: robots.txt disallows this URL",
       "クリプトン・フューチャー・メディア株式会社: robots.txt disallows this URL",
@@ -29373,13 +29372,12 @@
     }
   ],
   "discovery_summary": {
-    "roundup_pages_succeeded": 6,
+    "roundup_pages_succeeded": 7,
     "official_links_found": 1580,
-    "official_pages_verified": 1,
-    "new_records": 1,
+    "official_pages_verified": 0,
+    "new_records": 0,
     "warnings": [
-      "prtimes.jp: ValueError: Redirect left the source host",
-      "Rocket Boys 情報漏えい事案まとめ: TimeoutError: The read operation timed out"
+      "prtimes.jp: ValueError: Redirect left the source host"
     ]
   }
 }
