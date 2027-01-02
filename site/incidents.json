@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:27:33.115029+00:00",
+  "updated_at": "2027-01-02T10:58:54.033121+00:00",
   "demo": false,
   "automation": "official-source-verified-roundup-discovery",
   "crawl_summary": {
@@ -29485,8 +29485,8 @@
   "discovery_summary": {
     "roundup_pages_succeeded": 7,
     "official_links_found": 1586,
-    "official_pages_verified": 2,
-    "new_records": 2,
+    "official_pages_verified": 0,
+    "new_records": 0,
     "warnings": [
       "prtimes.jp: ValueError: Redirect left the source host"
     ]
